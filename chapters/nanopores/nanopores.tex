@@ -38,7 +38,7 @@ Parts of this chapter were adapted from:
 %
 This chapter serves as a comprehensive introduction to the primary concepts required to understand the
 objectives and relevance of the work performed in this dissertation. In particular, the reader will be
-familiarized with biological nanopores as single-molecular sensors, the physical mechanisms that govern
+familiarized with biological nanopores as single-molecule sensors, the physical mechanisms that govern
 nanopore sensing, and the current approaches for the modeling of nanopores.
 %
 
@@ -104,7 +104,7 @@ context. Nanopores, and in particular \emph{biological} ones, belong to the clas
 biosensors. Here, the `bio' reflects that one or more biological components comprise an integral part of the
 sensing process, usually as the transducing element for the property of interest. These transducers can either
 be tissues or cells, or be parts thereof, such as organelles, enzymes, antibodies, or \gls{dna} molecules. In
-this section we will introduce the concept of single-molecular sensing, together with the most prominent
+this section we will introduce the concept of single-molecule sensing, together with the most prominent
 techniques.
 
 \subsection{From bulk to single-molecule}
@@ -235,25 +235,24 @@ limited throughput (all), the complexity of the instrumentation (all), and the h
 %
 
 
-This (finally) brings us to back to the technique at hand, nanopore-based
-sensing~\cite{Howorka-2009,Wang-2018}. Conceptually, single-molecule nanopore measurements
-(\cref{fig:nanopores_concept}) are perhaps the easiest to understand of all the techniques discussed in this
-section. A nanopore device consists of a nanoscopic aperture (\SIrange{1}{100}{\nm} in diameter) in an
-otherwise impermeable membrane. This opening serves as the sole liquid connection between two reservoirs
-filled with a saline solution (\ie~the electrolyte). When an electrical potential difference is applied
-between the two reservoirs (\ie~the \cisi{} and \transi{} sides), a strong directional electric field is
-formed within the nanopore that sets into motion the charged ions contained within. This opposing stream of
-cations and anions towards their respective electrode polarities results in a steady-state ionic current. For
-example, a bias voltage of \SI{0.1}{\volt} applied across a nanopore with a typical conductivity of
-\SI{1}{\nS} yields a current of \SI{100}{\pA}, which is equivalent to the passage of \num{600} \emph{million}
-ions through the pore every second. Hence, the large number of ions enable the real-time measurement of the
-ionic current at high sampling frequencies up to \SI{1}{\mega\hertz}~\cite{Rosenstein-2012}. If the
-characteristic diameter of the nanopore is comparable to that of the molecule of interest, its entry into the
-pore will temporarily and significantly disrupt the regular `open pore' ionic current, resulting in a
-so-called `blocked-pore' signal. Here, the depth of the current blockade and its duration yield information on
-the properties of the molecule, whereas the inter-event time correlates with its concentration. Finally,
-because the interior of the pore is so small, typically only a single molecule can fit inside, making
-nanopores intrinsically well-suited as single-molecule sensors.
+This brings us to back to the technique at hand, nanopore-based sensing~\cite{Howorka-2009,Wang-2018}.
+Conceptually, single-molecule nanopore measurements (\cref{fig:nanopores_concept}) are perhaps the easiest to
+understand of all the techniques discussed in this section. A nanopore device consists of a nanoscopic
+aperture (\SIrange{1}{100}{\nm} in diameter) in an otherwise impermeable membrane. This opening serves as the
+sole liquid connection between two reservoirs filled with a saline solution (\ie~the electrolyte). When an
+electrical potential difference is applied between the two reservoirs (\ie~the \cisi{} and \transi{} sides), a
+strong directional electric field is formed within the nanopore that sets into motion the charged ions
+contained within. This opposing stream of cations and anions towards their respective electrode polarities
+results in a steady-state ionic current. For example, a bias voltage of \SI{0.1}{\volt} applied across a
+nanopore with a typical conductivity of \SI{1}{\nS} yields a current of \SI{100}{\pA}, which is equivalent to
+the passage of \num{600} \emph{million} ions through the pore every second. Hence, the large number of ions
+enable the real-time measurement of the ionic current at high sampling frequencies up to
+\SI{1}{\mega\hertz}~\cite{Rosenstein-2012}. If the characteristic diameter of the nanopore is comparable to
+that of the molecule of interest, its entry into the pore will temporarily and significantly disrupt the
+regular `open pore' ionic current, resulting in a so-called `blocked-pore' signal. Here, the depth of the
+current blockade and its duration yield information on the properties of the molecule, whereas the inter-event
+time correlates with its concentration. Finally, because the interior of the pore is so small, typically only
+a single molecule can fit inside, making nanopores intrinsically well-suited as single-molecule sensors.
 
 Over the past 24 years, the primary driving force behind the development of nanopores has been, and perhaps
 still is, single-molecule \gls{dna} sequencing~\cite{Deamer-2016}. This application has now been successfully
@@ -360,7 +359,7 @@ its exterior surface is covered with hydrophobic residues. This double nature al
 stable, water-filled channel into an otherwise water-impermeable membrane. \Gls{clya} from \textit{E. coli} or
 \textit{S. typhi}~\cite{Mueller-2009} (also known as HlyE) and \gls{frac} from \text{Actinia
 fragacea}~\cite{Tanaka-2015} are the most well-studied nanopores from this class. The \gls{tmd} of
-\tb-\glspl{pft} consists of a amphiphatic \tb-barrel fold, which is typically a perfect cylinder. The most
+\tb-\glspl{pft} consists of an amphiphatic \tb-barrel fold, which is typically a perfect cylinder. The most
 well-known \tb-\gls{pft} that are also used as nanopores are \gls{ahl} from \textit{Staphylococcus
 aureus}~\cite{Song-1996}, aerolysin from \textit{Aeromonas hydrophila}~\cite{Iacovache-2016}, and the recently
 characterized \gls{plyab} from \textit{Pleurotus ostreatus}~\cite{Lukoyanova-Kondos-2015}. Notable non-toxin
@@ -412,30 +411,30 @@ transistor~\cite{Ren-2020}.
 
 Because they are made of either proteins or \gls{dna}, \glspl{bnp} can be produced using well-established
 bacterial expression systems, making them relatively inexpensive to work with. This same proteinaceous nature
-also provides a straightforward method for tailoring the surface properties of \glspl{bnp} with atomistic
+also provides a straightforward method for tailoring the surface properties of \glspl{bnp} with atomic
 precision, using molecular biology techniques such as site-directed
-mutagenesis~\cite{Howorka-2001,RinconRestrepo-2011}. Additionally, \glspl{bnp} typically have superior
-signal-to-noise ratios~\cite{Fragasso-2020}. However, the fragility of the lipid bilayer severely limits the
-lifetime of a \gls{bnp}, preventing one to store any \emph{individual} \gls{bnp} for longer than a few hours,
-or use it at harsh experimental conditions (\eg~elevated temperatures). Further, the stochastic nature of
-formation process dictates that neither the time nor location of the nanopore's insertion into the lipid
-bilayer can be easily controlled, making experiments often exceedingly tedious. The top-down approach taken
-with \glspl{ssnp}, on the other hand, provides significantly more flexibility regarding the nanopore's size
-and material properties. Additionally, their solid-state nature makes them both physically and chemically
-robust, resisting even harsh processes such as Piranha cleaning. However, the expertise and equipment required
-to fabricate \glspl{ssnp} (\ie~a cleanroom with micromachining tools) can be prohibitively expensive. Without
-a proper protective layer, such as \ce{HfO2}, the size of a \ce{Si3N4} pore is known to `drift' due slow
-chemical etching, either during measurements or when improperly stored~\cite{Chou-2020}. Additionally, the
-stochastic nature of the fabrication process makes precise control of the pore's shape hard to
+mutagenesis~\cite{Howorka-2001,RinconRestrepo-2011}. Even though \glspl{bnp} typically have superior
+signal-to-noise ratios~\cite{Fragasso-2020}, the fragility of the lipid bilayer severely limits the lifetime
+of a \gls{bnp}, preventing one to store any \emph{individual} \gls{bnp} for longer than a few hours, or use it
+at harsh experimental conditions (\eg~elevated temperatures). The stochastic nature of formation process
+dictates that neither the time nor location of the nanopore's insertion into the lipid bilayer can be easily
+controlled, making experiments often exceedingly tedious. The top-down approach taken with \glspl{ssnp}, on
+the other hand, provides significantly more flexibility regarding the nanopore's size and material properties
+and their solid-state nature makes them both physically and chemically robust, resisting even harsh processes
+such as Piranha cleaning. However, the expertise and equipment required to fabricate \glspl{ssnp} (\ie~a
+cleanroom with micromachining tools) can be prohibitively expensive. Without a proper protective layer, such
+as \ce{HfO2}, the size of a \ce{Si3N4} pore is known to `drift' due slow chemical etching, either during
+measurements or when improperly stored~\cite{Chou-2020}. The destructive nature of the fabrication process
+(\eg~\textit{via} ion beam milling or dielectric breakdown) makes precise control of the pore's shape hard to
 achieve~\cite{vandenHout-2010}. Finally, without an appropriate, bio-compatible coating, the intrinsic
 `stickiness' of their surfaces leads to the physisorption of most
-biomolecules~\cite{Eggenberger-2019,Awasthi-2020}. In turn, this results into the denaturing of analytes of
-interest at best, and the rapid clogging of the pore at worst~\cite{Yusko-2011}. At this moment, the
-biological pores still trump their artificial counterparts both in terms of performance and applications.
-However, the field is rapidly working to close this gap, and the intrinsic scalability (\eg~parallelization),
-the possibilities of integration with other devices (\eg~transistors), and the mass-manufacturability of
-\glspl{ssnp} remain intriguing advantages. As with many competing concepts, it is likely that the optimal
-solution lies somewhere in the middle, with `hybrid nanopores' that combine the best of both
+biomolecules~\cite{Eggenberger-2019,Awasthi-2020}. This results into the denaturing of analytes of interest at
+best, and the rapid clogging of the pore at worst~\cite{Yusko-2011}. At this moment, the biological pores
+still trump their artificial counterparts both in terms of performance and applications. However, the field is
+rapidly working to close this gap, and the intrinsic scalability (\eg~parallelization), the possibilities of
+integration with other devices (\eg~transistors), and the mass-manufacturability of \glspl{ssnp} remain
+intriguing advantages. As with many competing concepts, it is likely that the optimal solution may lie
+somewhere in the middle with so-called `hybrid nanopores', which attempt to combine the best of both
 worlds~\cite{Hall-2010,Im-2010,Cai-2018}.
 
 %
@@ -2592,7 +2591,7 @@ study of its nanofluidic properties.
 \section{In summary}
 %
 
-The field of single-molecular sensing has grown tremendously over the past two decades. Nanopores have
+The field of single-molecule sensing has grown tremendously over the past two decades. Nanopores have
 established themselves as a powerful, label-free single-molecule sensing technology, providing both
 confirmatory and complementary data relative to the traditional techniques of force spectroscopy and
 fluorescence microscopy. Whereas initial research was driven by nanopore-based \gls{dna} sequencing, a goal
