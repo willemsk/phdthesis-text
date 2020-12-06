@@ -372,7 +372,7 @@ the tag, respectively.
     coarse-grained \DHFR{4}{S} bead model is moved along the central axis of the pore. The distances $\dxcis$
     and $\dxtrans$ refer to the distances between the energy minimum near the bottom of the \lumen{}
     ($z_{\rm{body}} = \mSI{3}{\nm}$) and the maximum at, respectively, \cisi{} ($z_{\rm{body}} =
-    \mSI{5.7}{\nm}$) and \transi{} ($z_{\rm{body}} = \mSI{-0.6}{\nm}$).
+    \mSI{5.7}{\nm}$) and \transi{} ($z_{\rm{body}} = \mSI{-0.6}{\nm}$)
     %
     %
     (\subref{fig:trapping_apbs_barrier_body})
@@ -430,7 +430,9 @@ moves through the constriction of the pore. Moreover, we observed a second small
 $\barrier^{\cis}_{\rm{es}}$, toward the \cisi{} side so that an energetic minimum exists inside \gls{clya} in
 which the molecule can reside. The size difference between these two barriers clearly suggests that in the
 absence of an external force (\ie~at \SI{0}{\mV} bias) the molecule will exit toward \cisi{} with overwhelming
-probability.
+probability. Nevertheless, the multiple distinct blockade current levels observed experimentally
+(see~\cref{fig:trapping_traces}) suggest the presence of multiple energy minima within the pore, of which the
+equilibrium energy landscape might provide a potential physical location.
 
 To estimate how the charges on \gls{dhfr} impact its dwell time, we modified the number of charges in the body
 from \SIrange{-10}{-13}{\ec} and recomputed the energy landscape using \gls{apbs}
@@ -1274,6 +1276,12 @@ protein of \SI{0.178}{\pico\newton\per\milli\volt} (\eg~\SI{9}{\pN} at \SI{-50}{
 model for the molecule are directly related to the independently fitted parameters of the double barrier
 model. In conclusion, this means that it should be possible to predict the dwell times of similar experiments
 by obtaining parameters directly from these types of \gls{apbs} simulations.
+
+Interestingly, some \DHFRt{} variants showed several well-defined current blockade levels, indicating the
+presence of several stable energy minima within the pore. Even though we did not investigate this phenomena in
+detail, we did observe the presence multiple minima in the electrostatic energy landscape of \DHFRt{}. These
+findings suggest that the distinct current blockades observed experimentally might correspond to different
+physical locations of the protein along the length of \gls{clya}/
 
 The double barrier model of \cref{eq:double_barrier_complex} in its current form does not adequately describe
 mutations that modify the body charge distribution of \gls{dhfr}\@. This is most likely because body charge

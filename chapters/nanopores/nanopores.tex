@@ -67,16 +67,15 @@ Arguably, this extensive tool usage also set in motion a process of rapid enceph
 brain-to-body mass ratio), further improving the human clade's capability to process, interpret and
 communicate information. Even though many other species are active tool-users, to date, only the \textit{Homo}
 genus appears to employ tools to fabricate more complex ones. This behavior has been observed as far back as
-2.6~million years, but the advances brought forth by scientific and industrial revolutions truly ushered in a
-new era of complexity, which was topped only by the invention of the modern computer and the internet, which
-have led us into the present day's information age.
+2.6~million years, but the advances brought forth by the scientific and industrial revolutions truly ushered
+in a new era of complexity, which was topped only by the invention of the modern computer and the internet,
+which have led us into the present day's information age.
 
 Just as we shaped our tools, so have they shaped us. They have impacted virtually all aspects of our society
 and are still doing so at an increasing rate. This is particularly true in the sciences, which, in their quest
 to find new ways to probe, analyze, quantify, and understand the world around us, have been both tremendous
 benefactors and beneficiaries. To this end, we have succeeded in extending our senses far beyond their natural
-capabilities with a host of external sensing devices or `sensors'. To quote the Cambridge dictionary, these
-are
+capabilities with a host of external sensing devices or `sensors'. Quoting the Cambridge dictionary, these are
 %
 \begin{quote}
   devices that are used to record that something is present or that there are changes in something.
@@ -103,31 +102,33 @@ smaller than the width of a human hair: \emph{nanopores}.
 
 Before delving into the ``what'', ``how'', and ``why'' of nanopores, let us take a step back and put them into
 a broader context. Nanopores, and particularly biological ones, belong to the class of single-molecule
-biosensors. Here, the `bio' reflects that one or more biological components comprise an integral part of the
-sensing process, usually as the transducing element for the property of interest. These transducers can either
-be tissues or cells, or be parts thereof, such as organelles, enzymes, antibodies, or \gls{dna} molecules. In
-this section we will introduce the concept of single-molecule sensing, together with the most prominent
-techniques.
+biosensors. Here, the `bio' reflects that one or more biological components (\eg~tissues or cells, or be parts
+thereof, such as organelles, enzymes, antibodies, or \gls{dna} molecules) comprise an integral part of the
+sensing process, usually as the element that interacts (specifically) with the analyte molecule of
+interest~\cite{Banica-2012}. The sensor element can be any type of physicochemical detector (\eg~optical,
+electrochemical, mechanical, etc.) that quanitifies the interactions between the biological element and the
+analyte molecule. In this section we will introduce the concept of single-molecule sensing, together with a
+non-exhaustive selection of some the most prominent single-molecule techniques.
 
 \subsection{From bulk to single-molecule}
 
 Classical `bulk' (bio)sensors typically measure the ensemble-averag of a quantity of interest, meaning that
 the final signal originates from a great many (read: from \numrange{10}{e21}) molecules at the same time. For
-many applications, such as the \gls{elisa} or the \gls{qpcr}, this information often is more than sufficient.
-However, considering that there are many ways to obtain the same average value, the very nature of the
-ensemble-average also hides the property of interest's true distribution, and may obscure rare or transient
-events. For example, when measuring the activity of an enzyme in bulk, does the signal stem from a single,
-`average' sub-population, or are there multiple sub-populations active at the same time---some working slowly
-and others faster, balancing each other to yield the observed ensemble-average? One way to answer this
-question is to interrogate the individual enzymes themselves, at the so-called `single-molecule' level.
-Whereas bulk experiments can be considered deterministic and continuous due to the sheer number of molecules
-involved in every measurement, the process of single-molecule sensing is inherently stochastic in nature,
-meaning that a property can only be quantified by `sampling' it multiple times, up until a given statistically
-relevance is reached and the true distribution is revealed. Besides the study of enzyme kinetics,
-single-molecule measurements empower several super-resolution imaging techniques---for which the 2014 Nobel
-Prize in Chemistry was awarded~\cite{Weiss-2014}---and they lie at the heart of the third-generation \gls{dna}
-sequencing technologies, enabling faster and longer reads, direct detection of epigenetic markers, improved
-portability, and lower cost~\cite{Schadt-2010}.
+many applications, such as the enzyme-linked immunosorbent assay or the quantitative polymerase chain
+reaction, this information is typically more than sufficient. However, considering that there are many ways to
+obtain the same average value, the very nature of the ensemble-average also hides the property of interest's
+true distribution, and may obscure rare or transient events. For example, when measuring the activity of an
+enzyme in bulk, does the signal stem from a single, `average' sub-population, or are there multiple
+sub-populations active at the same time---some working slowly and others faster, balancing each other to yield
+the observed ensemble-average? One way to answer this question is to interrogate the individual enzymes
+themselves, at the so-called `single-molecule' level. Whereas bulk experiments can be considered deterministic
+and continuous due to the sheer number of molecules involved in every measurement, the process of
+single-molecule sensing is inherently stochastic in nature, meaning that a property can only be quantified by
+`sampling' it multiple times, up until a given statistically relevance is reached and the true distribution is
+revealed. Besides the study of enzyme kinetics, single-molecule measurements empower several super-resolution
+imaging techniques---for which the 2014 Nobel Prize in Chemistry was awarded~\cite{Weiss-2014}---and they lie
+at the heart of the third-generation \gls{dna} sequencing technologies, enabling faster and longer reads,
+direct detection of epigenetic markers, improved portability, and lower cost~\cite{Schadt-2010}.
 
 Regardless of its precise application or mode-of-action, any single-molecule technique faces two fundamental
 challenges compared to bulk sensors: (1) the amplification of a signal emanating from a single molecule to a
@@ -167,8 +168,11 @@ combination of the above-mentioned techniques with another distance-dependent ph
 which is the non-radiative transfer of energy between a donor and acceptor fluorophore when they are closer
 than \SI{\approx10}{\nm}~\cite{Roy-2008}, allows one to both limit the observation volume and study
 conformational dynamics at the nanoscale~\cite{Kim-2013}. A major drawback of fluorescence-based techniques is
-the need for labeling (\ie~attaching a fluorophore to the target molecule), which may affect its
-functionality, and the inevitable photobleaching of the fluorophore, leading to a limited measurement time.
+that, contrary to label-free methods, they often necessicate attaching a fluorescent dye molecule to the
+target molecule. This add additional complexity to the sensing process, and may affect the properties of the
+analyte. Perhaps more importantly, the inevitable photobleaching of the typical organic fluorophore
+(\ie~seconds) imposes strict limitations on the length that any individual molecule can be observed, and hence
+restricts its use to the study of relatively fast processes.
 
 
 \subsection{Force spectroscopy}
@@ -185,8 +189,8 @@ gradients. Because the displacement of the particle correlates with the exerted 
 easily deduced by monitoring the particle's position over time. Hence, these techniques transduce nanoscale
 motions and forces by means of much larger probes and reduce the sensing volume \textit{via} covalent
 attachment to the probe or the surface. Force spectroscopy has been used to investigate the (un)folding of
-proteins~\cite{Bustamante-2020,Jagannathan-2013} and protein domains~\cite{Rief-1997,Kellermayer-1997}, and
-investigate protein-\gls{dna} interactions~\cite{Abbondanzieri-2005,Shlyakhtenko-2007,Vanderlinden-2019} and
+proteins~\cite{Bustamante-2020,Jagannathan-2013} and protein domains~\cite{Rief-1997,Kellermayer-1997}, and to
+elucidate protein-\gls{dna} interactions~\cite{Abbondanzieri-2005,Shlyakhtenko-2007,Vanderlinden-2019} and
 dynamics~\cite{Lyubchenko-2018,Brouns-2018}. Major drawbacks of force spectroscopy techniques are their
 limited throughput (all), the complexity of the instrumentation (all), and the high laser intensities required
 (optical tweezers).
@@ -253,14 +257,14 @@ the real-time measurement of the ionic current at high sampling frequencies up t
 that of the molecule of interest, its entry into the pore will temporarily and significantly disrupt the
 regular `open pore' ionic current, resulting in a so-called `blocked-pore' signal. Here, the depth of the
 current blockade and its duration yield information on the properties of the molecule, whereas the inter-event
-time correlates with its concentration. Finally, because the interior of the pore is so small, typically only
-a single molecule can fit inside, making nanopores intrinsically well-suited as single-molecule sensors.
+time correlates with its concentration. Finally, the interior dimensions of the pore are typically such that
+only a single molecule can fit inside, making nanopores intrinsically well-suited as single-molecule sensors.
 
 Over the past 24 years, the primary driving force behind the development of nanopores has been, and perhaps
 still is, single-molecule \gls{dna} sequencing~\cite{Deamer-2016}. This application has now been successfully
-commercialized by the company \gls{ont}~\cite{ONT-2020,Jain-2018}. Nevertheless, this has not stopped
-researchers from deploying nanopores to sense a wide variety of analytes~\cite{Wang-2018} with both organic
-chemistries---such as nucleic acids~\cite{Kasianowicz-1996,Meller-2000,Stoddart-2009,Manrao-2012},
+commercialized by the company \gls{ont}~\cite{ONT-2020,Jain-2018}. This has spurred researchers to deploy
+nanopores for sensing a wide variety of analytes~\cite{Wang-2018} with both organic chemistries---such as
+nucleic acids~\cite{Kasianowicz-1996,Meller-2000,Stoddart-2009,Manrao-2012},
 proteins~\cite{Mohammad-2008,Firnkes-2010,Spiering-2011,RodriguezLarrea-2013}, and
 polymers~\cite{Robertson-2007,Baaken-2011}---and inorganic ones---such as
 ions~\cite{Bezrukov-1993,Kasianowicz-1995,Kasianowicz-1999,Ali-2011,Roozbahani-2020} and metallic
@@ -282,6 +286,12 @@ fluorescence microscopy~\cite{McNally-2010,Anderson-2014,Assad-2014,Huang-2015},
 \glspl{zmw}~\cite{Auger-2014,Larkin-2017,Spitzberg-2019}, and plasmonic
 structures~\cite{Im-2010,Chen-2018,Verschueren-2018,Garoli-2019}.
 
+%%
+\todo{Add specific timescales of nanopore events}
+
+% DNA
+
+% Proteins
 
 %
 %
@@ -362,7 +372,7 @@ stable, water-filled channel into an otherwise water-impermeable membrane. \Gls{
 \textit{S. typhi}~\cite{Mueller-2009} (also known as HlyE) and \gls{frac} from \textit{Actinia
 fragacea}~\cite{Tanaka-2015} are the most well-studied nanopores from this class. The \gls{tmd} of
 \tb-\glspl{pft} consists of an amphipathic \tb-barrel fold, which is typically a perfect cylinder. The most
-well-known \tb-\gls{pft} that are also used as nanopores are \gls{ahl} from \textit{Staphylococcus
+well-known \tb-\glspl{pft} that are also used as nanopores are \gls{ahl} from \textit{Staphylococcus
 aureus}~\cite{Song-1996}, aerolysin from \textit{Aeromonas hydrophila}~\cite{Iacovache-2016}, and the recently
 characterized \gls{plyab} from \textit{Pleurotus ostreatus}~\cite{Lukoyanova-Kondos-2015}. Notable non-toxin
 membrane channels with a \tb-barrel fold include \gls{mspa} outer-membrane protein~\cite{Faller-2004} and the
@@ -371,7 +381,7 @@ successfully employed for nanopore \gls{dna} sequencing~\cite{Manrao-2012,Brown-
 \gls{fhua}~\cite{Locher-1998}, \gls{ompf}~\cite{Yamashita-2008} and \gls{ompg}~\cite{Subbarao-2006} proteins
 from \textit{E. coli}. Besides native membrane proteins, also other channel-like proteins have been engineered
 to behave like nanopores. For example, the \gls{phi29p}~\cite{Xu-2019}, an essential component of the
-\gls{dna} packaging mechanism of the \textphi29 phage, was modified to insert (reversibly) into lipid bilayers
+\gls{dna} packaging mechanism of the \textPhi29 phage, was modified to insert (reversibly) into lipid bilayers
 and shown to translocate \gls{dsdna}~\cite{Wendell-2009}. Not all membrane-inserting nanopores are
 protein-based though, as researchers employed \gls{dna} origami~\cite{Rothemund-2006} to design and create
 nanopores---from scratch---using nucleic acids as the primary building
@@ -381,9 +391,9 @@ block~\cite{Bell-2011,Langecker-2012,Burns-2013,Bell-2014,Gopfrich-2016,Gopfrich
 \subsection{Solid-state nanopores}
 %
 
-The techniques used for the fabrication of \glspl{ssnp} are derived from techniques used in the semiconductor
-industry to create the nanometer-scale transistors found in virtually any contemporary electronic device.
-Generally, the fabrication of a \gls{ssnp} starts with the deposition of a thin dielectric layer (typically
+The methodologies for fabrication \glspl{ssnp} are derived from techniques used in the semiconductor industry
+to create the nanometer-scale transistors found in virtually any contemporary electronic device. Generally,
+the fabrication of a \gls{ssnp} starts with the deposition of a thin dielectric layer (typically
 \SIrange{5}{50}{\nm}) on top of a flat silicon substrate. Because this layer will form both the membrane and
 the nanopore, it must have both a high mechanical strength and a high chemical resistance. Hence, suitable
 materials include \ce{Si3N4}~\cite{Li-2001,Storm-2003}, \ce{SiO2}~\cite{Storm-2005},
@@ -587,11 +597,11 @@ simulations~\cite{Aksimentiev-2005,Bhattacharya-2011,Basdevant-2019}.
 When comparing the structures of the \gls{ahl} water soluble monomer (\cref{fig:nanopores_ahl_monomer},
 \pdbid{4YHD}~\cite{Sugawara-2015}) with that of the protomer (\cref{fig:nanopores_ahl_protomer},
 \pdbid{7AHL}~\cite{Song-1996}), it is evident that the majority of the secondary structure is maintained
-during pore formation. Major conformational changes are observed for the stem domain, which unfolds forms the
-transmembrane \tb-barrel---and the triangle region that connects it to the core of the pore. Additionally, the
-first 20 N-terminal amino acids (\ie~the `N-latch') move away from their monomer positions to (1) make
-contacts with the cap domain of its neighboring protomer and (2) destabilize the prestem domain. Indeed, an
-intact N-latch was found to be essential for both stable oligomerization and high hemolytic
+during pore formation. Major conformational changes are observed for the stem domain, which unfolds to form
+the transmembrane \tb-barrel, and within the triangle region, which connects it to the core of the pore.
+Additionally, the first 20 N-terminal amino acids (\ie~the `N-latch') move away from their monomer positions
+to (1) make contacts with the cap domain of its neighboring protomer and (2) destabilize the prestem domain.
+Indeed, an intact N-latch was found to be essential for both stable oligomerization and high hemolytic
 activity~\cite{Song-1996}. The \tb-sandwich folds of the extracellular `cap' and membrane-binding `rim'
 domains remain nearly identical before and after pore formation.
 
@@ -750,12 +760,12 @@ structures of the Type II and III pores using \gls{cryo-em}.
 The water-soluble \gls{clya} monomer (\cref{fig:nanopores_clya_monomer}) consists of predominantly
 \ta-helices, with the core of the protein formed by a bundle of four long \ta-helices (\ta A, \ta B, \ta C and
 \ta F). Packed at the top and bottom of this bundle are respectively the C-terminal helix (\ta G) and a
-hydrophobic \tb-hairpin motif flanked by to short \ta-helices (\ta D and \ta
-E)~\cite{Wallace-2000,Mueller-2009}. Comparing this structure to that of the protomer
+hydrophobic \tb-hairpin motif flanked by two short \ta-helices (\ta{}D and
+\ta{}E)~\cite{Wallace-2000,Mueller-2009}. Comparing this structure to that of the protomer
 (\cref{fig:nanopores_clya_protomer}), reveals that while three of the core helices are merely straightened and
-elongated (at the expense of the \tb-hairpin and the \ta A2, \ta D and \ta E helices), the \ta A1 helix must
-move to the opposite side of the monomer, a distance of \SI{\approx14}{\nm}! The mechanism that enables these
-large conformational changes is similar to that of a spring-loaded lock, which is opened upon membrane
+elongated (at the expense of the \tb-hairpin and the \ta{}A2, \ta{}D and \ta{}E helices), the \ta{}A1 helix
+must move to the opposite side of the monomer, a distance of \SI{\approx14}{\nm}! The mechanism that enables
+these large conformational changes is similar to that of a spring-loaded lock, which is opened upon membrane
 binding.
 
 \subsubsection{Mechanism of pore formation.}
@@ -763,8 +773,8 @@ binding.
 
 Initial binding of \gls{clya} monomers to the membrane (\textit{via} both specific and non-specific
 interactions) is mediated by the partially solvent-exposed, hydrophobic residues of the \tb-hairpin motif.
-Using Gly180 and Gly201 as hinges, the \tb-hairpin swings outwards to insert itself into the lipid bilayer,
-which removes a stabilizing aromatic residue (Phe190) from its hydrophobic pocket and unlatches a two-helix
+Using Gly180 and Gly201 as hinges, the \tb-hairpin swings outwards to insert itself into the lipid bilayer.
+This removes a stabilizing aromatic residue (Phe190) from its hydrophobic pocket and unlatches a two-helix
 spring-loaded mechanism. This results in 1) the straightening and extension of three of the core helices (\ta
 B, \ta C and \ta F), and 2) a \SI{180}{\degree} swinging of the \ta A helix (relative to \ta B, \ta C and \ta
 F). The amphipathic \ta-A1 helix, which will form the \gls{tmd}, now rests on top of the membrane and is
@@ -774,21 +784,20 @@ effectively pushing them downwards and allowing them to `wedge' a hole into the 
 with \gls{ahl}, \gls{clya} pore formation takes place on a timescale of minutes rather than
 milliseconds~\cite{Benke-2015}. Initial far-UV \gls{cd} measurements of the \gls{clya} oligomerization process
 in the presence of the mild, non-ionic detergent \gls{ddm} suggested a two-step process, in which the soluble
-monomers (\ce{M}) undergo a rapid transition ($t_{1/2} \approx \SI{80}{\second}$) to a molten globule-like
-intermediate (\ce{I}), followed by a slow assembly  ($t_{1/2} \approx \SI{1000}{\second}$) of the
-membrane-bound protomers (\ce{P}) into the full dodecameric pore (\ce{P_12})~\cite{Eifler-2006}. However,
-subsequent investigation of the oligomerization kinetics using \gls{rbc} hemolysis
-assays~\cite{Vaidyanathan-2014} and single-molecule \gls{fret}~\cite{Benke-2015} revealed that the
-intermediate state is actually an off-pathway by-product that slows down the pore
-formation~\cite{Roderer-2017}. Nevertheless, on the long term, most of the monomers will convert to protomers
-rather than the molten globule intermediate, and intermolecular collisions between protomers results in the
-formation of linear mixtures of oligomers (`protomer elongation'~\cite{Roderer-2017}). Because virtually all
-linear oligomer species contribute to this process, the effective protomer concentration does not decrease,
-making it both rapid and efficient. Formation of the full pore then occurs rapidly \textit{via} ring closure
-when a pair of oligomers---with a total protomer count of 12---collide and associate. Even though all linear
-oligomer species contribute to the formation of the dodecameric pore, the relatively high abundance of the 5-,
-6- and 7-mers dictate that \SI{>50}{\percent} of all full pores are formed by these
-oligomers~\cite{Benke-2015}.
+monomers undergo a rapid transition ($t_{1/2} \approx \SI{80}{\second}$) to a molten globule-like
+intermediate, followed by a slow assembly  ($t_{1/2} \approx \SI{1000}{\second}$) of the membrane-bound
+protomers into the full dodecameric pore~\cite{Eifler-2006}. However, subsequent investigation of the
+oligomerization kinetics using \gls{rbc} hemolysis assays~\cite{Vaidyanathan-2014} and single-molecule
+\gls{fret}~\cite{Benke-2015} revealed that the intermediate state is actually an off-pathway by-product that
+slows down the pore formation~\cite{Roderer-2017}. Nevertheless, on the long term, most of the monomers will
+convert to protomers rather than the molten globule intermediate, and intermolecular collisions between
+protomers results in the formation of linear mixtures of oligomers (`protomer
+elongation'~\cite{Roderer-2017}). Because virtually all linear oligomer species contribute to this process,
+the effective protomer concentration does not decrease, making it both rapid and efficient. Formation of the
+full pore then occurs rapidly \textit{via} ring closure when a pair of oligomers---with a total protomer count
+of 12---collide and associate. Even though all linear oligomer species contribute to the formation of the
+dodecameric pore, the relatively high abundance of the 5-, 6- and 7-mers dictate that \SI{>50}{\percent} of
+all full pores are formed by these oligomers~\cite{Benke-2015}.
 
 
 
@@ -940,7 +949,7 @@ In the water-soluble monomer of the \gls{frac} pore (\pdbid{3VWI}~\cite{Tanaka-2
 C-terminal \tb-core (residues 30--179; contains 11 \tb-sheets in a \tb-sandwich fold and one \ta-helix) and
 held in place by the interaction between Phe16 and a hydrophobic cavity in the \tb-core
 (\cref{fig:nanopores_frac_monomer}). The \tb-core remains virtually unchanged in the protomer structure
-(\pdbid{4TSY}~\cite{Tanaka-2015}), while the N-terminal domain forms a much longer \ta-helix that spans the
+(\pdbid{4TSY}~\cite{Tanaka-2015}), whereas the N-terminal domain forms a much longer \ta-helix that spans the
 entire lipid bilayer (\cref{fig:nanopores_frac_protomer}). Out of the three lipids (`L1', `L2' and `L3') that
 are bound at specific locations to the \tb-core, only the L1 position can be considered to be of high affinity
 and specific only to \gls{sm}, whereas L2 and L3 are of lower affinity and hence more
@@ -955,14 +964,14 @@ promiscuous~\cite{Tanaka-2015}.
 %
 
 Even though the precise mechanisms with which actinoporins form pores is still under debate, several
-experiments have already provided significant insight. Upon initial attachment of the monomer to the membrane,
-the binding of a single \gls{sm} lipid to the L1 pocket induces dimerization~\cite{Tanaka-2015}. The resulting
-small conformational change (at residues 14--17) displaces Phe16 from its hydrophobic pocket in favor of
-Val60, and partially unfolds the N-terminal domain. Because dimerization is only possible in the presence of
-\gls{sm}, this lipid acts as both a receptor and an assembly co-factor that contributes to the final structure
-of the pore. Sequential addition of other dimeric units \textit{via} random collisions, which can occur
-frequently in the small \gls{sm} lipid raft domains, give rise to higher oligomeric complexes that further
-destabilize the N-terminal region. Given the limited space available in the \lumen{} of the final pore
+experiments have already provided significant insights. Upon initial attachment of the monomer to the
+membrane, the binding of a single \gls{sm} lipid to the L1 pocket induces dimerization~\cite{Tanaka-2015}. The
+resulting small conformational change (at residues 14--17) displaces Phe16 from its hydrophobic pocket in
+favor of Val60, and partially unfolds the N-terminal domain. Because dimerization is only possible in the
+presence of \gls{sm}, this lipid acts as both a receptor and an assembly co-factor that contributes to the
+final structure of the pore. Sequential addition of other dimeric units \textit{via} random collisions, which
+can occur frequently in the small \gls{sm} lipid raft domains, give rise to higher oligomeric complexes that
+further destabilize the N-terminal region. Given the limited space available in the \lumen{} of the final pore
 (\SI{\approx2}{\nm} diameter), it is likely that the insertion of the N-terminal \ta-helix occurs in a
 non-concerted manner prior to full ring closure~\cite{Cosentino-2016}. It is also possible that a pre-pore
 structure is formed, similar to the non-lytic \gls{frac} nonamer~\cite{Mechaly-2011}, with the amphipathic
@@ -1056,8 +1065,8 @@ actinoporins can exist at the lipid-water interface in a so-called `protein-lipi
   }\label{fig:nanopores_plyab}
 \end{figure*}
 
-\Gls{plyab} (\cref{fig:nanopores_plyab}) is a \tb-\gls{pft}, secreted by the fungus \textit{Pleurotus
-ostreatus}, that belongs to the family of \gls{macpf} proteins. Lukoyanova and Kondos \etal{} proposed a
+\Gls{plyab} (\cref{fig:nanopores_plyab}) is a \tb-\gls{pft} secreted by the fungus \textit{Pleurotus
+ostreatus} and belongs to the family of \gls{macpf} proteins. Lukoyanova and Kondos \etal{} proposed a
 plausible pore structure based on the \gls{cryo-em} image analysis and molecular modeling with a molecular
 weight in excess of \SI{1000}{\kDa}~\cite{Lukoyanova-Kondos-2015}, making it one of the largest \glspl{pft}
 with a known structure to date.
@@ -1074,11 +1083,11 @@ diameter of \SI{9}{\nm}. When traversing the channel of \gls{plyab} (\cref{fig:n
 from the \cisi{}-side, the \SI{10.5}{\nm}-wide pore entry quickly begins to narrow down to a diameter of
 \SI{5.5}{\nm} at a depth of \SI{3}{\nm}. Once past this constriction, the pore opens up into the pore
 \lumen{}, a \SI{10}{\nm}-long, \SI{7.2}{\nm}-wide cylindrical chamber formed by the large \tb-barrel
-\gls{tmd}. The interior wall of wild-type \gls{plyab} are predominantly negatively charged, particularly at
+\gls{tmd}. The interior walls of wild-type \gls{plyab} are predominantly negatively charged, particularly at
 the constriction and in the middle of the \lumen{} (see~surface coloring in
 \cref{fig:nanopores_plyab_pore_section}). Likely, this negatively charged interior enables \gls{plyab} to
-facilitate the passive diffusion of small cationic proteins such as granzyme~B, whilst counteracting the
-translocation of neutral and anionic ones~\cite{Stewart-2014,Reboul-2016}.
+employ charge-based facilitated diffusion to preferentially deliver small cationic proteins, such as
+granzyme~B, over neutral and anionic ones~\cite{Stewart-2014,Reboul-2016}.
 
 
 \subsubsection{Oligomerization stoichiometry.}
@@ -1142,12 +1151,17 @@ within the pore or to one of its entries, to the modification of the analyte mol
 overview of the literature describing these strategies can be found in the Ph.D. dissertation of Veerle Van
 Meervelt~\cite{VanMeervelt-2017-PhD}.
 
-Regardless of the precise details of the sensing approach, before any analyte molecule can be detected it must
-first be attracted towards the pore, and subsequently captured for a period of time sufficiently long to be
-sampled. In the following sections, we will describe the origin of the forces at play in nanopores and clarify
-their importance during all stages of the sensing process. We will start with a phenomenon that has a major
-hand in mediating many of these interactions: the \gls{edl}.
+Regardless of the precise details of the sensing approach, before any analyte molecule can be detected,  it
+must first be attracted towards the pore, and subsequently captured for a period of time sufficiently long to
+be sampled. In the following sections, we will describe the origin of the forces at play in nanopores and
+clarify their importance during all stages of the sensing process. We will start with a brief discussion on
+the timescales of ion and analyte molecule dynamics within nanopores.
 
+% involved with phenomenon that has a major hand in mediating many of these interactions: the \gls{edl}.
+
+\subsection{On the timescales of ion and analyte dynamics in nanopores}
+
+\ldots
 
 \subsection{The electrical double layer within a nanopore}
 %
@@ -1248,7 +1262,7 @@ characteristic length scale of the \gls{edl}, $\dbl$ corresponds to the thicknes
 the charged wall. Additionally, it represents the length scale over which the electrolyte screens the bulk
 medium from the surface electrostatic potential. For salt concentrations of \SIlist{0.01;0.1;1}{\Molar},
 $\dbl$ amounts to \SIlist{3.1;0.97;0.31}{\nm}, respectively. The local violation of electroneutrality, caused
-by the imbalance between cations and anions within the diffuse layer, creates in a macroscopic zone with a
+by the imbalance between cations and anions within the diffuse layer, creates a macroscopic zone with a
 permanent non-zero volume charge density onto which a tangential electric field can exert a Coulombic force.
 Hence, the \gls{edl} will not only mediate electrostatic interactions between the nanopore and the analyte
 molecules, it will also result in a drag force on the liquid close to the nanopore walls that gives rise to a
@@ -1285,12 +1299,12 @@ charge density. Linearizing the exponential term in \cref{eq:nanopores_pbe} with
   \text{ ,}
 \end{equation}
 %
-where $\invdbl = \dbl^{-1}$ provides a clear connection to the Debye length described above. Because it
-derived using mean-field theory, \gls{pbe} represents ions as densities of point charges in a structureless
-medium and ignores any ion-ion correlations~\cite{Bocquet-2010}. Particular care must be taken for systems
-with very high surface potentials (more than a few \si{\kTe}), or for phenomena where specific ion-ion or
-water-water interactions must be taken into account~\cite{Collins-2012}. Nevertheless, \gls{pb} theory
-captures many of the essential physical properties of electrical double layers, and while meaningful
+where $\invdbl = \dbl^{-1}$ provides a clear connection to the Debye length described above. Because it is
+derived using mean-field theory, the \gls{pbe} represents ions as densities of point charges in a
+structureless medium and ignores any ion-ion correlations~\cite{Bocquet-2010}. Particular care must be taken
+for systems with very high surface potentials (more than a few \si{\kTe}), or for phenomena where specific
+ion-ion or water-water interactions must be taken into account~\cite{Collins-2012}. Nevertheless, \gls{pb}
+theory captures many of the essential physical properties of electrical double layers, and while meaningful
 analytical solutions to this partial differential equation require considerable simplifications and
 linearization, with numerical methods it can be solved with relative ease for complex (bio)molecular
 systems~\cite{Baker-2001,Baker-2005}.
@@ -1389,7 +1403,7 @@ shapes~\cite{Wanunu-2009,Kowalczyk-2011}.
 
 Assuming that the pore is a perfect cylinder with length $\length$ and diameter $\diameter$ ($\Rpore = 4
 \length / (\pi \sigma \diameter^2)$~\cite{Grosberg-2010}), and the pore entries act as planar disk electrodes
-with diameter $\diameter$ ($\Raccess = 1 / (2\diameter)$~\cite{Hall-1975}), the ionic current $\current$
+with diameter $\diameter$ ($\Raccess = 1 / (2\sigma\diameter)$~\cite{Hall-1975}), the ionic current $\current$
 flowing through the pore is given by Ohm's law~\cite{Kowalczyk-2011}
 %
 \begin{equation}\label{eq:nanopores_ohms_law}
@@ -1410,7 +1424,7 @@ Nomidis~\etal{}~\cite{Nomidis-2018}, $\dchar$ represents the characteristic leng
 \end{equation}
 %
 Because $\current$ is constant, it can also be computed using the differential form of Ohm's
-law~\cite{Chinappi-2015}, we can use it to formulate the spatial derivative of the potential
+law~\cite{Chinappi-2015}, allowing us to formulate the spatial derivative of the potential
 %
 \begin{equation}\label{eq:nanopores_current_cross_section}
   \dfrac{d \potential(z)}{dz} = \dfrac{\current}{\sigma S(z)}
@@ -1458,7 +1472,7 @@ conditions $\potential(-\infty) = 0$ and $\potential(+\infty) = \potdiff$,
 Because the potential in the reservoir is inversely proportional to the distance from the pore entry, it
 decays rapidly (\ie~over a few \si{\nm}) to its bulk reservoir value. Within the pore, $\potential (z)$ is a
 simple linear function of $z$, at least for a perfectly cylindrical nanopore. However, most actual nanopores
-are far from perfect cylinders, and their diameter can easily vary by a factor of two or more within a few
+are far from perfect cylinders, and their diameters can easily vary by a factor of two or more within a few
 nanometers along the channel's length, leading to deviations from linearity. Additionally, the fixed charge
 distributions lining the nanopore walls can also significantly influence the overall electrostatic profile,
 which will be the main subject matter of \cref{ch:electrostatics}. The electric field $\efield (z)$
@@ -1683,23 +1697,22 @@ $\infty$~\cite{Bocquet-2010,Manghi-2018}.
 \end{figure*}
 %
 
-The externally applied bias voltage creates a strong electric field that field that will result in several
-distinct forces that influence the movement of analyte molecules far away from, and particularly within, the
-pore (\cref{fig:nanopores_forces_ext}): the \glsdisp{ep}{electrophoretic~(EP)},
-\glsdisp{eo}{electro-osmotic~(EO)} and \glsdisp{dep}{dielectrophoretic~(DEP)} forces. The former two are the
-strongest, and hence also the most well-known. Besides attracting analytes and inducing their translocation,
-external forces may also impact the structure of the molecules themselves. Electric field-induced forces
-within solid-state nanopores have been shown to stretch~\cite{Freedman-2013} or even
-unfold~\cite{Freedman-2011} proteins, allowing one to probe their mechanical properties during
-translocation~\cite{Waduge-2017,Zhou-2020b}. Whereas the \gls{ep} force is dominant for molecules with high
-charge densities (such as \gls{dna})~\cite{vanDorp-2009}, the force balance for other biomolecules
-(\eg~proteins) is often more evenly matched, or even in favor of the \gls{eo}
-force~\cite{Soskine-2013,Zhang-2020}. The \gls{dep} force is often much weaker, given that it acts on the
+The externally applied bias voltage creates a strong electric field around and within the pore. This field
+induces several distinct forces that influence the movement of analyte molecules towards and within the pore
+(\cref{fig:nanopores_forces_ext}): the \glsdisp{ep}{electrophoretic~(EP)}, \glsdisp{eo}{electro-osmotic~(EO)}
+and \glsdisp{dep}{dielectrophoretic~(DEP)} forces. The former two are the strongest, and hence also the most
+well-known. Besides attracting analytes and inducing their translocation, external forces may also impact the
+structure of the molecules themselves. Electric field-induced forces within solid-state nanopores have been
+shown to stretch~\cite{Freedman-2013} or even unfold~\cite{Freedman-2011} proteins, allowing one to probe
+their mechanical properties during translocation~\cite{Waduge-2017,Zhou-2020b}. Whereas the \gls{ep} force is
+dominant for molecules with high charge densities (such as \gls{dna})~\cite{vanDorp-2009}, the force balance
+for other biomolecules (\eg~proteins) is often more evenly matched, or even in favor of the \gls{eo}
+force~\cite{Soskine-2013,Zhang-2020}. The \gls{dep} force is typically much weaker, given that it acts on the
 (induced) dipole moment of a particle and is active only places with a strong electric field gradient
 (\ie~around the pore entries or near a constriction within the pore). Hence, while dielectrophoresis can often
 be ignored without repercussions, in specific cases it plays an important role in the capture and
-translocation processes of analyte molecules~\cite{Freedman-2016,Asandei-2016}, and hence its existence should
-be acknowledged.
+translocation processes of analyte molecules~\cite{Freedman-2016,Asandei-2016,Chinappi-2020}, and hence its
+existence should be acknowledged.
 
 
 \subsubsection{Electrophoretic and dielectrophoretic forces: sailing the field lines.}
@@ -1730,9 +1743,9 @@ with $\dipolemoment$ the dipole moment of the particle. Note that the $\dipolemo
 permanent contribution, due to the non-uniform charge distribution within the
 particle~\cite{Hoelzel-2020,VanMeervelt-2017}, and an induced component, resulting from the particle's
 effective polarizability~\cite{Minerick-2015}. The latter depends on complex permittivity of both the particle
-and the surrounding electrolyte (\ie~the Clausius--Mossotti relation), it is influenced strongly by the
-frequency of the electric field, and not just the strength of its gradient. A more in depth discussion on
-state of theory and experiment of \gls{dep} for small biomolecules such as proteins can be found in
+and the surrounding electrolyte (\ie~the Clausius--Mossotti relation), and it is influenced strongly by the
+frequency of the electric field and not just the strength of its gradient. A more in depth discussion on state
+of theory and experiment of \gls{dep} for small biomolecules such as proteins can be found in
 Ref.~\cite{Hoelzel-2020}.
 
 Both \gls{ep} and \gls{dep} contributions can be accounted for in a single framework if the force is
@@ -1774,7 +1787,7 @@ In first order, the \gls{eo} force acting on particle can be calculated using th
 where $\forcedrag$ is the drag force on the particle with radius $\particleradius$, $\viscosity$ the
 electrolyte viscosity, and $\velocity$ the velocity vector of the fluid. Note that
 \cref{eq:nanopores_drag_force} assumes that (1) the flow is laminar (which typically the case for nanopore
-systems\footnotemark),%
+systems\footnotemark), %
 %
 \footnotetext{%
 %
@@ -1791,16 +1804,16 @@ and viscosity, respectively. For example, for a nanopore with $\diameter = \mSI{
 %
 }%
 %
- (2) the particle is spherical with a perfectly smooth surface, (3) the surrounding environment (\ie~density
+(2) the particle is spherical with a perfectly smooth surface, (3) the surrounding environment (\ie~density
 and viscosity) is homogeneous, and (4) the particle does not perturb the flow itself. Evidently, given that
 most biomolecules are not smooth spheres, this is often compensated for by using a so-called Stokes radius (or
 hydrodynamic radius), rather than true particle radius~\cite{Ortega-2011}. This makes $\forcedrag$ useful as a
 good first order approximation for computing the electro-osmotic force, particularly outside of the pore.
 Within the pore, however, its validity is less clear given that the size of the particle is often similar to
-the pore diameter and hence its presence is expected to influence the flow itself. Moreover, as we shall
-discuss in \cref{ch:epnpns}, the electrolyte properties within the pore are not uniform, particularly in
-proximity to the nanopore~\cite{Qiao-Aluru-2003,Vo-2016,Hsu-2017,Ye-2011} and
-particle~\cite{Pronk-2014,Makarov-1998} surfaces, leading to further deviations.
+the pore diameter. Hence, its presence is expected to influence the flow itself. Moreover, as we shall discuss
+in \cref{ch:epnpns}, the electrolyte properties within the pore are not uniform, particularly in proximity to
+the nanopore~\cite{Qiao-Aluru-2003,Vo-2016,Hsu-2017,Ye-2011} and particle~\cite{Pronk-2014,Makarov-1998}
+surfaces, leading to further deviations.
 
 As with the (di)electrophoretic force, a more general framework involves the integration of a stress
 tensor---in this case the hydrodynamic stress tensor, $\hydrostresstensorvec$---across the entire particle
@@ -1839,7 +1852,7 @@ intermolecular forces such as ion-ion interactions, hydrogen bonding, \gls{vdw} 
 (\ie~due to a change in the microscopic degrees of freedom during the translocation process). To facilitate
 the discussion, we will roughly subdivide the enthalpic forces into an electrostatic
 (\cref{fig:nanopores_forces_int_es}) and a steric (\cref{fig:nanopores_forces_int_steric_entropic}, yellow
-glow) component, with the latter being a `clumped' term that encompassing all intermolecular forces besides
+glow) component, with the latter being a `clumped' term that encompasses all intermolecular forces besides
 electrostatics. For the entropic forces (\cref{fig:nanopores_forces_int_steric_entropic}, orange glow), we
 will limit ourselves to a qualitative description of its impact on unfolded polymer translocation.
 
@@ -1905,7 +1918,7 @@ a volume $\Omega$, amounts to~\cite{Gilson-1993,Im-1998,Baker-2005}
   \bigg[
     \scd^{\rm{f}} \potential
     - \permittivity \dfrac{\left(\nabla \potential \right)^2}{2}
-    - \dsum_{i}^{N} \ci \pd{ e^{- \beta V_i} }{\rpos}
+    - \dsum_{i}^{N} \ci^0 \pd{ e^{- \beta V_i} }{\rpos}
                     \left( e^{ - \beta \chargen_i \ec \potential } - 1 \right)
   \bigg] \, d\rpos
   \text{ ,}
@@ -1913,10 +1926,10 @@ a volume $\Omega$, amounts to~\cite{Gilson-1993,Im-1998,Baker-2005}
 %
 with $\beta = (\kbt)^{-1}$, $\scd^{\rm{f}}(\rpos)$ the fixed charge density (\ie~from the pore or the
 analyte), $\permittivity(\rpos)$ the spatial distribution of the permittivity and $\potential(\rpos)$ the
-electrostatic potential. For every ion $i$ in the electrolyte, $\ci$ is the concentration, $\chargen_i$ is the
-charge number, and $V_i(\rpos)$ is a repulsive potential that excludes it from non-solvent accessible areas
-(\eg~within the biomolecules). Because force is the (negative) change in energy over distance, the
-electrostatic force on of atom $m$, $\force_{\es,m}$, can be calculated by differentiating $\energyelec$ with
+electrostatic potential. For every ion $i$ in the electrolyte, $\ci^0$ is the bulk concentration, $\chargen_i$
+is the charge number, and $V_i(\rpos)$ is a repulsive potential that excludes it from non-solvent accessible
+areas (\eg~within the biomolecules). Because force is the (negative) change in energy over distance, the
+electrostatic force on atom $m$, $\force_{\es,m}$, can be calculated by differentiating $\energyelec$ with
 respect to the atomic coordinates, $\rpos_m$, yielding~\cite{Gilson-1993,Im-1998,Baker-2005}
 %
 \begin{align}\label{eq:nanopores_electrostatic_force}
@@ -1926,7 +1939,7 @@ respect to the atomic coordinates, $\rpos_m$, yielding~\cite{Gilson-1993,Im-1998
       - \underbrace{ \dfrac{\left(\nabla \potential \right)^2}{2} 
       \pd{\permittivity}{\rpos_m} }_{ \text{DB} }
       - \underbrace{ \dsum_{i}^{N}
-          \ci \pd{ e^{- \beta V_i} }{\rpos_m}
+          \ci^0 \pd{ e^{- \beta V_i} }{\rpos_m}
           \left( e^{ - \beta \chargen_i \ec \potential } - 1 \right) }_{ \text{IB} }
           \bigg] \, d\rpos
   \text{ .}
@@ -1997,12 +2010,11 @@ proteins are \SI{4.1}{\angstrom} and \SI{-0.11}{\kbt} (carbon), \SI{3.6}{\angstr
 exact solutions require expensive quantum mechanical calculations~\cite{Paquet-2015}.
 
 Given their weak nature and limited range, the \gls{vdw} forces acting on individual atoms are easily overcome
-by thermal energy. However, the simultaneous close contact of hundreds of atoms---which could occur for
-example when a protein is squeezed through a narrow constriction within a nanopore
-(\cref{fig:nanopores_forces_int_steric_entropic}, yellow glow)---can easily induce a very large repulsive
-force (\ie~a high steric energy barrier) that will influence the translocation dynamics of analyte molecules.
-In~\cref{ch:trapping}, such a steric barrier will be crucial for explaining the escape dynamics of a protein
-trapped in \gls{clya}.
+by thermal energy. However, the simultaneous close contact of hundreds of atoms can easily induce a very large
+repulsive force (\ie~a high steric energy barrier) that will influence the translocation dynamics of analyte
+molecules. This could easily occur when a protein is squeezed through a narrow constriction within a nanopore
+(\cref{fig:nanopores_forces_int_steric_entropic}, yellow glow). In~\cref{ch:trapping}, such a steric barrier
+will be crucial for explaining the escape dynamics of a protein trapped in \gls{clya}.
 
 
 \subsubsection{Entropic forces: threading the needle.}
@@ -2012,10 +2024,10 @@ Up until now, all the discussed forces are enthalpic in nature---they originate 
 molecules to minimize their internal free energy. However, the confinement of proteins and nucleic acids
 within a nanoscale cage~\cite{Liu-2015b}, or their (forced) unfolding during nanopore
 translocations~\cite{Muthukumar-2010,Cressiot-2012,Cressiot-2015}, induce an additional energy barrier that is
-of entropic nature, meaning that certain transitions can only occur from a limited subset of analyte/pore
-conformations. For now, we will limit the discussion to the threading of a polymer through a nanopore, though
-the enthalpic and entropic effects of folded protein confinement within a biological nanopore will be
-discussed in more detail in \cref{sec:np:confinement}.
+of entropic nature. This means that certain transitions can only occur from a limited subset of analyte/pore
+conformations. We will limit the discussion to the threading of a polymer through a nanopore, though the
+enthalpic and entropic effects of folded protein confinement within a biological nanopore will be discussed in
+more detail in \cref{sec:np:confinement}.
 
 The entropy, $\entropy$, of a thermodynamic system with number of available microstates, $\microstates$, is
 given by Boltzmann's equation~\cite{Neumann-1980}
@@ -2041,7 +2053,7 @@ landscape is controlled solely by enthalpic forces, and (2) if $\microstates_1 <
 polymer translocating polymer that can only enter the pore with one of its ends), $- \temperature \Delta
 \entropy > 0$, indicating that a reduction in the number of suitable microstates indeed results in an energy
 barrier, and \textit{vice versa} for $\microstates_1 > \microstates_0$ (\eg~when exiting the confines of the
-pore). To make thing more concrete, microstate ratios of $\microstates_1 / \microstates_0 =
+pore). Concretely, microstate ratios of $\microstates_1 / \microstates_0 =
 \text{\numlist{0.5;0.1;0.01;0.001}}$ would induce energy barriers of \SIlist{0.69;2.3;4.6;6.9}{\kbt},
 respectively.
 
@@ -2273,7 +2285,7 @@ One of the most commonly used simulation approaches to study the behavior of ind
 (macro)molecular systems, is to model the atoms (or a combination of atoms) as discrete, hard spheres, whose
 motions are governed by an \emph{intermolecular interaction potential}, $\energymd$
 (\cref{fig:nanopores_simulations_types}, middle). Roughly speaking, computational approaches that make use of
-such an interaction potential can be subdivided into three classes: \glsfirst{mc} simulations, \glsfirst{md},
+such an interaction potential can be subdivided into three classes: \gls{mc} simulations, \glsfirst{md},
 and stochastic dynamics~\cite{Paquet-2015}. Whereas the \gls{mc} methods employ random sampling to map out the
 properties for a given conformational state of a molecular assembly, \gls{md} can be used to track the
 time-evolution of this system from one state to the next. In stochastic dynamics, the realism of the
@@ -2360,7 +2372,7 @@ spaces~\cite{Wong-ekkabut-2016a}.
 Due to its wide-spread experimental use, and the early availability of its crystal structure, the \gls{ahl}
 nanopore has been the primary subject of interest for \gls{md} studies on \glspl{bnp} over the past
 20~years~\cite{Aksimentiev-2005,DeBiase-2016,Basdevant-2019}, most notably by the research groups of Aleksei
-Aksimentiev and Mauro Chinappi. The former was the first to use \gls{md} to provide complete `image' of
+Aksimentiev and Mauro Chinappi. The former was the first to use \gls{md} to provide a complete `image' of
 \gls{ahl} in terms of electrostatic potential distribution, ion concentrations, ionic conductance, and
 electro-osmotic permeability~\cite{Aksimentiev-2005}. Since then, many more \gls{md} studies have been
 performed on \gls{ahl}, including the translocation of nucleic acids~\cite{Wells-2007}, and unfolded
@@ -2419,17 +2431,17 @@ predictable manner, allowing their behavior to be condensed into a single materi
 unique interaction potentials of a group of atoms with a single effective interaction potential, described by
 a structureless medium or continuum (\cref{fig:nanopores_simulations_types}, right). From an energetic
 point-of-view, this is equivalent to finding the best approximation for the total energy of a system of
-interacting particles that does not include any explicit interactions terms, also known as the
-\emph{mean-field approximation}. Importantly, the mean-field approximation reduces the many-body problem
-presented by explicit molecular simulations to a much more scalable one-body problem. Well-known examples of
-material properties include the relative permittivity, the viscosity of a liquid, or the diffusion coefficient
-of an ion. Even though mean-field theories excel at upward scaling (\ie~macroscopic system sizes and
-timescales), they must be used with caution when scaling downwards (\ie~microscopic system sizes and
-timescales), as the averaged property will no longer adequately represent the true physical behavior. For the
-case of electrostatics, the review by Collins provides an exhaustive set of reasons why continuum methods are
-unrealistic at the nanoscale, with the lack of explicit ion-water interactions being the main
-culprit~\cite{Collins-2012}. Nevertheless, the mean-field approximation has been used extensively, and
-successfully, for the (qualitative) simulation of ion channels~\cite{Im-2002,Furini-2006,Liu-2015},
+interacting particles that does not include any explicit interaction terms, also known as the \emph{mean-field
+approximation}. Importantly, the mean-field approximation reduces the many-body problem presented by explicit
+molecular simulations to a much more scalable one-body problem. Well-known examples of material properties
+include the relative permittivity, the viscosity of a liquid, or the diffusion coefficient of an ion. Even
+though mean-field theories excel at upward scaling (\ie~macroscopic system sizes and timescales), they must be
+used with caution when scaling downwards (\ie~microscopic system sizes and timescales), as the averaged
+property will no longer adequately represent the true physical behavior. For the case of electrostatics, the
+review by Collins provides an exhaustive set of reasons why continuum methods are unrealistic at the
+nanoscale, with the lack of explicit ion-water interactions being the main culprit~\cite{Collins-2012}.
+Nevertheless, the mean-field approximation has been used extensively, and successfully, for the (qualitative)
+simulation of ion channels~\cite{Im-2002,Furini-2006,Liu-2015},
 \glspl{bnp}~\cite{Simakov-2010,Pederson-2015,Aguilella-Arzo-2017,Simakov-2018} and
 \glspl{ssnp}~\cite{Cervera-2005,White-2008,Chaudhry-2014,Laohakunakorn-2015}, providing meaningful physical
 insights at a fraction of the computational cost of a \gls{md} simulation.
@@ -2441,15 +2453,15 @@ insights at a fraction of the computational cost of a \gls{md} simulation.
 In \cref{sec:np:edl}, we have already introduced a continuum representation for modeling the electrostatics in
 electrolytes: the \glsfirst{pbe} (see~\cref{eq:nanopores_pbe}). Whereas \gls{pb} theory provides a good
 approximation for electrostatics at equilibrium, it contains no terms that take into account the dynamics of a
-system (\eg~diffusion coefficients), making it incapable of modeling non-equilibrium processes, such as the
+system (\eg~diffusion coefficients), making it incapable of modeling nonequilibrium processes, such as the
 flux of ions, water, or analyte molecules through a nanopore under an applied bias voltage. A set of equations
 that can tackle this problem are the \gls{npe}, a mass conservation equation that extends Fick's law of
 diffusion with electrostatic and convective forces, in combination with \gls{pe} to model the electrostatics,
 and the \gls{nse} to compute the fluid velocity and pressure distribution. When properly coupled, the
-\gls{pnp-nse} provide a self-consistent framework to model the transport of ions and water through nanopores.
-In \cref{ch:epnpns} we will introduce a set of corrections for \glsdisp{pnp-ns}{PNP-NS} theory to improve
-their validity at the nanoscale and enable accurate, quantitative predictions for the nanofluidic properties
-of biological nanopores.
+\gls{pnp-nse} provide a self-consistent framework with which one can model the transport of ions and water
+through nanopores. In \cref{ch:epnpns} we will introduce a set of corrections for \glsdisp{pnp-ns}{PNP-NS}
+theory to improve their validity at the nanoscale and enable accurate, quantitative predictions for the
+nanofluidic properties of biological nanopores.
 
 Let us start with the \gls{npe}, which can be used to describe the flux of a charged chemical species in a
 fluid medium. It is given by~\cite{Lu-2011}
@@ -2504,7 +2516,7 @@ nanopore, $\scd = \scdfix + \scdion$, with the first term representing the fixed
 and the analyte, and $\scdion$ the ionic charge imbalance within the \gls{edl}
 (see~\cref{eq:nanopores_ion_scd}). In essence, \cref{eq:nanopores_poisson} states that, within a system with a
 given permittivity distribution, the electric field must adapt itself, spatially, in such a way (\ie~the field
-divergence), as to perfectly cancel out the imposed charge distribution(s). Note that the inclusion of
+divergence) as to perfectly cancel out the imposed charge distribution(s). Note that the inclusion of
 $\scdion$ in \cref{eq:nanopores_poisson} couples it back to the \gls{npe}.
 
 In continuum mechanics, the velocity of a viscous fluid (\eg~water) can be described using the famous
