@@ -68,13 +68,15 @@ brain-to-body mass ratio), further improving the human clade's capability to pro
 communicate information. Even though many other species are active tool-users, to date, only the \textit{Homo}
 genus appears to employ tools to fabricate more complex ones. This behavior has been observed as far back as
 2.6~million years, but the advances brought forth by scientific and industrial revolutions truly ushered in a
-new era of complexity, which was topped only by the invention of the modern computer and the internet, which have led us into the present day's information age.
+new era of complexity, which was topped only by the invention of the modern computer and the internet, which
+have led us into the present day's information age.
 
 Just as we shaped our tools, so have they shaped us. They have impacted virtually all aspects of our society
 and are still doing so at an increasing rate. This is particularly true in the sciences, which, in their quest
 to find new ways to probe, analyze, quantify, and understand the world around us, have been both tremendous
 benefactors and beneficiaries. To this end, we have succeeded in extending our senses far beyond their natural
-capabilities with a host of external \emph{sensor} devices. To quote the Cambridge dictionary, these are
+capabilities with a host of external sensing devices or `sensors'. To quote the Cambridge dictionary, these
+are
 %
 \begin{quote}
   devices that are used to record that something is present or that there are changes in something.
@@ -100,7 +102,7 @@ smaller than the width of a human hair: \emph{nanopores}.
 %
 
 Before delving into the ``what'', ``how'', and ``why'' of nanopores, let us take a step back and put them into
-a broader context. Nanopores, and particularly \emph{biological} ones, belong to the class of single-molecule
+a broader context. Nanopores, and particularly biological ones, belong to the class of single-molecule
 biosensors. Here, the `bio' reflects that one or more biological components comprise an integral part of the
 sensing process, usually as the transducing element for the property of interest. These transducers can either
 be tissues or cells, or be parts thereof, such as organelles, enzymes, antibodies, or \gls{dna} molecules. In
@@ -109,23 +111,23 @@ techniques.
 
 \subsection{From bulk to single-molecule}
 
-Classical `bulk' (bio)sensors typically measure the \emph{ensemble-average} of a quantity of interest, meaning
-that the final signal originates from a great many (read: from \numrange{10}{e21}) molecules at the same time.
-For many applications, such as the \gls{elisa} or the \gls{qpcr}, this information often is more than
-sufficient. However, considering that there are many ways to obtain the same average value, the very nature of
-the ensemble-average also hides the property of interest's true distribution, and may obscure rare or
-transient events. For example, when measuring the activity of an enzyme in bulk, does the signal stem from a
-single, `average' sub-population, or are there multiple sub-populations active at the same time---some working
-slowly and others faster, balancing each other to yield the observed ensemble-average? One way to answer this
-question is to interrogate the \emph{individual} enzymes themselves, at the so-called `single-molecule' level.
+Classical `bulk' (bio)sensors typically measure the ensemble-averag of a quantity of interest, meaning that
+the final signal originates from a great many (read: from \numrange{10}{e21}) molecules at the same time. For
+many applications, such as the \gls{elisa} or the \gls{qpcr}, this information often is more than sufficient.
+However, considering that there are many ways to obtain the same average value, the very nature of the
+ensemble-average also hides the property of interest's true distribution, and may obscure rare or transient
+events. For example, when measuring the activity of an enzyme in bulk, does the signal stem from a single,
+`average' sub-population, or are there multiple sub-populations active at the same time---some working slowly
+and others faster, balancing each other to yield the observed ensemble-average? One way to answer this
+question is to interrogate the individual enzymes themselves, at the so-called `single-molecule' level.
 Whereas bulk experiments can be considered deterministic and continuous due to the sheer number of molecules
-involved in every measurement, the process of single-molecule sensing is inherently \emph{stochastic} in
-nature, meaning that a property can only be quantified by `sampling' it multiple times, up until a given
-statistically relevance is reached and the true distribution is revealed. Besides the study of enzyme
-kinetics, single-molecule measurements empower several super-resolution imaging techniques---for which the
-2014 Nobel Prize in Chemistry was awarded~\cite{Weiss-2014}---and they lie at the heart of the
-third-generation \gls{dna} sequencing technologies, enabling faster and longer reads, direct detection of
-epigenetic markers, improved portability, and lower cost~\cite{Schadt-2010}.
+involved in every measurement, the process of single-molecule sensing is inherently stochastic in nature,
+meaning that a property can only be quantified by `sampling' it multiple times, up until a given statistically
+relevance is reached and the true distribution is revealed. Besides the study of enzyme kinetics,
+single-molecule measurements empower several super-resolution imaging techniques---for which the 2014 Nobel
+Prize in Chemistry was awarded~\cite{Weiss-2014}---and they lie at the heart of the third-generation \gls{dna}
+sequencing technologies, enabling faster and longer reads, direct detection of epigenetic markers, improved
+portability, and lower cost~\cite{Schadt-2010}.
 
 Regardless of its precise application or mode-of-action, any single-molecule technique faces two fundamental
 challenges compared to bulk sensors: (1) the amplification of a signal emanating from a single molecule to a
@@ -149,14 +151,14 @@ One phenomenon that lends itself particularly well for single-molecule technique
 emission of light by a molecule (\ie~fluorophore) after absorbing energy from an external electro-magnetic
 radiation source. Because some energy is lost to the environment during the fluorescence process, the emitted
 light is often redshifted compared to its absorbed counterpart, allowing the two to be easily separated from
-one-another. Moreover, considering that a single fluorophore can emit \numrange{1}{100}~\emph{million} photons
-every second, they have intrinsically high signal-to-noise ratios. However, because the diffraction poses a
-physical lower limit on how strongly light can be confined, the reduction of the sensing volume is not so
-easily solved. For state-of-the-art confocal microscopes, this limit is equal to roughly half the wavelength
-of the light used (\ie~\SIrange{\approx150}{350}{\nm} for visible light), which mandates to the use of very
-low analyte concentrations (\SI{\le1}{\nM}). Luckily, several solutions to this problem have been developed
-over the years, notably those based on the \emph{near-field} techniques. For example, the exponentially
-decaying (`evanescent') near-fields inside nanoscale metal apertures called
+one-another. Moreover, considering that a single fluorophore can emit \numrange{1}{100}~million photons every
+second, they have intrinsically high signal-to-noise ratios. However, because the diffraction poses a physical
+lower limit on how strongly light can be confined, the reduction of the sensing volume is not so easily
+solved. For state-of-the-art confocal microscopes, this limit is equal to roughly half the wavelength of the
+light used (\ie~\SIrange{\approx150}{350}{\nm} for visible light), which mandates to the use of very low
+analyte concentrations (\SI{\le1}{\nM}). Luckily, several solutions to this problem have been developed over
+the years, notably those based on the near-field techniques. For example, the exponentially decaying
+(`evanescent') near-fields inside nanoscale metal apertures called
 \glspl{zmw}~\cite{Levene-2003,Eid-2009,Zhu-2012}, or protruding from the tip of a
 \gls{nsom}~\cite{Ambrose-1994,Hosaka-2001}, allow the confinement of light to volumes of
 $50\times50\times50$~\si{\cubic\nm}. Even stronger confinement, down to a few \si{\cubic\nm}, can be achieved
@@ -245,8 +247,8 @@ strong directional electric field is formed within the nanopore that sets into m
 contained within. This opposing stream of cations and anions towards their respective electrode polarities
 results in a steady-state ionic current. For example, a bias voltage of \SI{0.1}{\volt} applied across a
 nanopore with a typical conductivity of \SI{1}{\nS} yields a current of \SI{100}{\pA}, which is equivalent to
-the passage of \num{600} \emph{million} ions through the pore every second. Hence, the large number of ions
-enable the real-time measurement of the ionic current at high sampling frequencies up to
+the passage of \num{600} million ions through the pore every second. Hence, the large number of ions enable
+the real-time measurement of the ionic current at high sampling frequencies up to
 \SI{1}{\mega\hertz}~\cite{Rosenstein-2012}. If the characteristic diameter of the nanopore is comparable to
 that of the molecule of interest, its entry into the pore will temporarily and significantly disrupt the
 regular `open pore' ionic current, resulting in a so-called `blocked-pore' signal. Here, the depth of the
@@ -270,11 +272,11 @@ metabolomics~\cite{VanMeervelt-2017,Zernia-2020}.
 
 Nanopores are not only extremely versatile, but their inherently small size and relatively simple read-out
 mechanism (\ie~a current amplifier) makes them amenable to both miniaturization and parallelization. Both of
-which are exemplified by \gls{ont}'s \code{MinION} device, a handheld third generation sequencer powered by
-\num{512} \emph{individual} nanopores---that can provide \SI{30}{\giga\bp} (10 times the human genome) of
-real-time sequencing data~\cite{ONT-2020}. Next to these advantages, nanopores are also readily combined with
-the other single-molecule techniques discussed above, providing both complementary of confirmatory
-information. Examples from literature include \gls{afm}~\cite{Aramesh-2019}, optical
+which are exemplified by \gls{ont}'s \code{MinION} device---a handheld, third generation sequencer powered by
+\num{512} individual nanopores capable of providing \SI{30}{\giga\bp} (10 times the human genome) of real-time
+sequencing data~\cite{ONT-2020}. Next to these advantages, nanopores are also readily combined with the other
+single-molecule techniques discussed above, providing both complementary of confirmatory information. Examples
+from literature include \gls{afm}~\cite{Aramesh-2019}, optical
 tweezers~\cite{Keyser-2006,vanDorp-2009,Hall-2009,Galla-2014}, magnetic tweezers~\cite{Peng-2009},
 fluorescence microscopy~\cite{McNally-2010,Anderson-2014,Assad-2014,Huang-2015},
 \glspl{zmw}~\cite{Auger-2014,Larkin-2017,Spitzberg-2019}, and plasmonic
@@ -359,11 +361,7 @@ its exterior surface is covered with hydrophobic residues. This double nature al
 stable, water-filled channel into an otherwise water-impermeable membrane. \Gls{clya} from \textit{E. coli} or
 \textit{S. typhi}~\cite{Mueller-2009} (also known as HlyE) and \gls{frac} from \textit{Actinia
 fragacea}~\cite{Tanaka-2015} are the most well-studied nanopores from this class. The \gls{tmd} of
-<<<<<<< Updated upstream
-\tb-\glspl{pft} consists of an amphiphatic \tb-barrel fold, which is typically a perfect cylinder. The most
-=======
 \tb-\glspl{pft} consists of an amphipathic \tb-barrel fold, which is typically a perfect cylinder. The most
->>>>>>> Stashed changes
 well-known \tb-\gls{pft} that are also used as nanopores are \gls{ahl} from \textit{Staphylococcus
 aureus}~\cite{Song-1996}, aerolysin from \textit{Aeromonas hydrophila}~\cite{Iacovache-2016}, and the recently
 characterized \gls{plyab} from \textit{Pleurotus ostreatus}~\cite{Lukoyanova-Kondos-2015}. Notable non-toxin
@@ -414,32 +412,32 @@ transistor~\cite{Ren-2020}.
 %
 
 Because they are made of either proteins or \gls{dna}, \glspl{bnp} can be produced using well-established
-bacterial expression systems, making them relatively inexpensive to work with. This same proteinaceous nature
-also provides a straightforward method for tailoring the surface properties of \glspl{bnp} with atomic
-precision, using molecular biology techniques such as site-directed
-mutagenesis~\cite{Howorka-2001,RinconRestrepo-2011}. Even though \glspl{bnp} typically have superior
+bacterial expression systems, making them relatively inexpensive to work with. Using molecular biology
+techniques such as site-directed mutagenesis, this same proteinaceous nature also provides a straightforward
+method for tailoring the surface properties of \glspl{bnp} with atomic
+precision~\cite{Howorka-2001,RinconRestrepo-2011}. Even though \glspl{bnp} typically have superior
 signal-to-noise ratios~\cite{Fragasso-2020}, the fragility of the lipid bilayer severely limits the lifetime
-of a \gls{bnp}, preventing one to store any \emph{individual} \gls{bnp} for longer than a few hours, or use it
+of a \gls{bnp}. This prevents the storage of any individual \gls{bnp} for longer than a few hours, its usage
 at harsh experimental conditions (\eg~elevated temperatures). The stochastic nature of formation process
 dictates that neither the time nor location of the nanopore's insertion into the lipid bilayer can be easily
 controlled, making experiments often exceedingly tedious. The top-down approach taken with \glspl{ssnp}, on
-the other hand, provides significantly more flexibility regarding the nanopore's size and material properties
-and their solid-state nature makes them both physically and chemically robust, resisting even harsh processes
-such as Piranha cleaning. However, the expertise and equipment required to fabricate \glspl{ssnp} (\ie~a
-cleanroom with micromachining tools) can be prohibitively expensive. Without a proper protective layer, such
-as \ce{HfO2}, the size of a \ce{Si3N4} pore is known to `drift' due slow chemical etching, either during
-measurements or when improperly stored~\cite{Chou-2020}. The destructive nature of the fabrication process
-(\eg~\textit{via} ion beam milling or dielectric breakdown) makes precise control of the pore's shape hard to
-achieve~\cite{vandenHout-2010}. Finally, without an appropriate, bio-compatible coating, the intrinsic
-`stickiness' of their surfaces leads to the physisorption of most
-biomolecules~\cite{Eggenberger-2019,Awasthi-2020}. This results into the denaturing of analytes of interest at
-best, and the rapid clogging of the pore at worst~\cite{Yusko-2011}. At this moment, the biological pores
-still trump their artificial counterparts both in terms of performance and applications. However, the field is
-rapidly working to close this gap, and the intrinsic scalability (\eg~parallelization), the possibilities of
-integration with other devices (\eg~transistors), and the mass-manufacturability of \glspl{ssnp} remain
-intriguing advantages. As with many competing concepts, it is likely that the optimal solution may lie
-somewhere in the middle with so-called `hybrid nanopores', which attempt to combine the best of both
-worlds~\cite{Hall-2010,Im-2010,Cai-2018}.
+the other hand, provides significantly more flexibility regarding the nanopore's size and material properties.
+Their solid-state nature makes them both physically and chemically robust, enabling them to withstand even
+harsh treatments (\eg~piranha or \ce{O2}-plasma cleaning). However, the expertise and equipment required to
+reproducibly fabricate \glspl{ssnp} (\ie~a cleanroom with micromachining tools) can be prohibitively
+expensive. Without a proper protective layer, such as \ce{HfO2}, the size of a \ce{Si3N4} pore is known to
+`drift' due slow chemical etching, either during measurements or when improperly stored~\cite{Chou-2020}. The
+destructive nature of the fabrication process (\eg~\textit{via} ion beam milling, plasma etching, or
+dielectric breakdown) makes precise control of the pore's shape challenging to achieve~\cite{vandenHout-2010}.
+Finally, without an appropriate, bio-compatible coating, the intrinsic `stickiness' of their surfaces leads to
+the physisorption of most biomolecules~\cite{Eggenberger-2019,Awasthi-2020}. This results into the denaturing
+of analytes of interest at best, and the rapid clogging of the pore at worst~\cite{Yusko-2011}. Currently, the
+biological pores still trump their artificial counterparts both in terms of performance and applications.
+However, the field is rapidly working to close this gap, and the intrinsic scalability (\eg~parallelization),
+the possibilities of integration with other devices (\eg~transistors), and the mass-manufacturability of
+\glspl{ssnp} remain intriguing advantages. As with many competing concepts, perhaps the optimal solution may
+lie somewhere in the middle, with the so-called `hybrid nanopores' in which one attempts to combine the best
+of both worlds~\cite{Hall-2010,Im-2010,Cai-2018}.
 
 %
 %
@@ -873,7 +871,7 @@ oligomers~\cite{Benke-2015}.
   The N-terminal \ta-helix of each \gls{frac} protomer (\pdbid{4TSY}~\cite{Tanaka-2015}) first elongates and
   then flips \SI{180}{\degree} to span the entire membrane. The conformation of \tb-core remains virtually
   identical to that of the monomer. Where the L2 and L3 lipids are bound to a single subunit, the L1 lipid is
-  wedged in between two protomers and contributes \emph{structurally} to the solvent-exposed pore walls.
+  wedged in between two protomers and contributes structurally to the solvent-exposed pore walls.
   %
   Images were rendered using \gls{vmd}~\cite{Humphrey-1996,Stone-1998}.
   %
@@ -903,13 +901,13 @@ interface buries a surface area of \SI{777}{\square\angstrom}, to which both the
 inspection of the pore walls reveals the presence of eight lateral fenestrations, one between each protomer,
 that expose the hydrophobic core of the membrane to the aqueous solvent
 (\cref{fig:nanopores_frac_pore_section}). These openings are at least partially occluded by the
-co-crystallized \gls{sm} lipids, which, as such, contribute \emph{structurally} to the pore. Even though the
-precise biological function of these fenestrations remains unclear, it is likely that they contribute
-significantly to the toxicity of sea anemone venom by 1) facilitating the diffusion of its small hydrophobic
-components directly into the core of the lipid bilayer, and 2) disrupting the leaflet composition of the
-membrane by catalyzing the flip-flop movement of lipids~\cite{Tanaka-2015}. The interior of \gls{frac} is
-funnel-shaped, with a \cisi{} diameter of \SI{6}{\nm} and a \trans{} diameter of only \SI{1.6}{\nm}, the
-latter also being the pore's narrowest location. Consistent with the observation of its cation
+co-crystallized \gls{sm} lipids, which, as such, contribute structurally to the pore. Even though the precise
+biological function of these fenestrations remains unclear, it is likely that they contribute significantly to
+the toxicity of sea anemone venom by 1) facilitating the diffusion of its small hydrophobic components
+directly into the core of the lipid bilayer, and 2) disrupting the leaflet composition of the membrane by
+catalyzing the flip-flop movement of lipids~\cite{Tanaka-2015}. The interior of \gls{frac} is funnel-shaped,
+with a \cisi{} diameter of \SI{6}{\nm} and a \trans{} diameter of only \SI{1.6}{\nm}, the latter also being
+the pore's narrowest location. Consistent with the observation of its cation
 selectivity~\cite{Garcia-Ortega-2011,Wloka-2016}, the interior walls of the pore are predominantly negatively
 charged, particularly at the \transi{} constriction (\cref{fig:nanopores_frac_pore_section}). The
 extracellular regions of the pore near the lipid headgroups exhibit a strong positive potential however, which
@@ -1079,8 +1077,8 @@ from the \cisi{}-side, the \SI{10.5}{\nm}-wide pore entry quickly begins to narr
 \gls{tmd}. The interior wall of wild-type \gls{plyab} are predominantly negatively charged, particularly at
 the constriction and in the middle of the \lumen{} (see~surface coloring in
 \cref{fig:nanopores_plyab_pore_section}). Likely, this negatively charged interior enables \gls{plyab} to
-facilitate the passive diffusion of small \emph{cationic} proteins such as granzyme~B, whilst counteracting
-the translocation of neutral and anionic ones~\cite{Stewart-2014,Reboul-2016}.
+facilitate the passive diffusion of small cationic proteins such as granzyme~B, whilst counteracting the
+translocation of neutral and anionic ones~\cite{Stewart-2014,Reboul-2016}.
 
 
 \subsubsection{Oligomerization stoichiometry.}
@@ -1194,7 +1192,7 @@ hand in mediating many of these interactions: the \gls{edl}.
   %
   Effect of geometrical confinement on the composition of the \gls{edl} within a nanopore at high (left) and
   low (right) ionic strengths. At high salt concentrations, $\dbl$ is short enough to allow the center of the
-  pore to remain electroneutral. At low salt concentrations on the other hand, $\dbl$ is the same of larger
+  pore to remain electroneutral. At low salt concentrations on the other hand, $\dbl$ is the same or larger
   than the radius of the pore, the \glspl{edl} begin to overlap and the center of the pore also contains an
   excess of counterions. Regardless of the salt concentration, the \gls{edl} takes up a significant portion of
   the total pore volume, and hence plays an important role in all nanopore transport phenomena.
@@ -1227,14 +1225,14 @@ nanopores will be influenced by electrostatic interactions. However, the typical
 highly mobile ions in close proximity to each other: for an electrolyte with a physiological salt
 concentration (\eg~\SI{0.15}{\Molar}), a volume of \grid{10}{10}{10}{\cubic\nm} contains 180~ions, which
 corresponds to a mean ion-ion spacing of only \SI{\approx1.8}{\nm}. Consequently, even though thermal effects
-dominate at distances $>\bjl$ for \emph{individual} ions, the extent with which local perturbations can
-propagate to longer length scales will depend on the (local) density of all ions the in solution. This
-phenomenon leads to the formation of the \glsfirst{edl} (\cref{fig:nanopores_edl_overview}), which describes
-the rearrangement of the ion density in response to a fixed surface charge density or potential. The \gls{edl}
-is a diffuse layer that contains an excess of counter-ions (\ie~opposing the wall charge) and a depletion of
-co-ions (\ie~same as the wall charge), whose width is inversely proportional to both $\bjl$ and the ionic
-strength of the electrolyte, $\ionstr$. A characteristic value is given by the so-called Debye length, $\dbl$,
-which, for an electrolyte with $N$ ion species, is given by~\cite{Bocquet-2010}
+dominate at distances $>\bjl$ for individual ions, the extent with which local perturbations can propagate to
+longer length scales will depend on the (local) density of all ions the in solution. This phenomenon leads to
+the formation of the \glsfirst{edl} (\cref{fig:nanopores_edl_overview}), which describes the rearrangement of
+the ion density in response to a fixed surface charge density or potential. The \gls{edl} is a diffuse layer
+that contains an excess of counter-ions (\ie~opposing the wall charge) and a depletion of co-ions (\ie~same as
+the wall charge), whose width is inversely proportional to both $\bjl$ and the ionic strength of the
+electrolyte, $\ionstr$. A characteristic value is given by the so-called Debye length, $\dbl$, which, for an
+electrolyte with $N$ ion species, is given by~\cite{Bocquet-2010}
 %
 \begin{equation}\label{eq:nanopores_debye_length}
   \dbl = \left(
@@ -1249,9 +1247,9 @@ concentration), $\chargeni$ its charge number (\ie~valence), and $\avogadro$ the
 characteristic length scale of the \gls{edl}, $\dbl$ corresponds to the thickness of the diffuse layer next to
 the charged wall. Additionally, it represents the length scale over which the electrolyte screens the bulk
 medium from the surface electrostatic potential. For salt concentrations of \SIlist{0.01;0.1;1}{\Molar},
-$\dbl$ amounts to \SIlist{3.1;0.97;0.31}{\nm}, respectively. The local violation of electroneutrality caused
-by the imbalance between cations and anions within the diffuse layer is creates in a macroscopic zone with a
-permanent non-zero volume charge density, onto which a tangential electric field can exert a Coulombic force.
+$\dbl$ amounts to \SIlist{3.1;0.97;0.31}{\nm}, respectively. The local violation of electroneutrality, caused
+by the imbalance between cations and anions within the diffuse layer, creates in a macroscopic zone with a
+permanent non-zero volume charge density onto which a tangential electric field can exert a Coulombic force.
 Hence, the \gls{edl} will not only mediate electrostatic interactions between the nanopore and the analyte
 molecules, it will also result in a drag force on the liquid close to the nanopore walls that gives rise to a
 net directional flux of water known as the \gls{eof}. Additionally, in a nanopore with a radius of
@@ -1288,11 +1286,11 @@ charge density. Linearizing the exponential term in \cref{eq:nanopores_pbe} with
 \end{equation}
 %
 where $\invdbl = \dbl^{-1}$ provides a clear connection to the Debye length described above. Because it
-derived using \emph{mean-field} theory, \gls{pbe} represents ions as densities of point charges in a
-structureless medium and ignores any ion-ion correlations~\cite{Bocquet-2010}. Particular care must be taken
-for systems with very high surface potentials (more than a few \si{\kTe}), or for phenomena where specific
-ion-ion or water-water interactions must be taken into account~\cite{Collins-2012}. Nevertheless, \gls{pb}
-theory captures many of the essential physical properties of electrical double layers, and while meaningful
+derived using mean-field theory, \gls{pbe} represents ions as densities of point charges in a structureless
+medium and ignores any ion-ion correlations~\cite{Bocquet-2010}. Particular care must be taken for systems
+with very high surface potentials (more than a few \si{\kTe}), or for phenomena where specific ion-ion or
+water-water interactions must be taken into account~\cite{Collins-2012}. Nevertheless, \gls{pb} theory
+captures many of the essential physical properties of electrical double layers, and while meaningful
 analytical solutions to this partial differential equation require considerable simplifications and
 linearization, with numerical methods it can be solved with relative ease for complex (bio)molecular
 systems~\cite{Baker-2001,Baker-2005}.
@@ -1460,8 +1458,8 @@ conditions $\potential(-\infty) = 0$ and $\potential(+\infty) = \potdiff$,
 Because the potential in the reservoir is inversely proportional to the distance from the pore entry, it
 decays rapidly (\ie~over a few \si{\nm}) to its bulk reservoir value. Within the pore, $\potential (z)$ is a
 simple linear function of $z$, at least for a perfectly cylindrical nanopore. However, most actual nanopores
-are \emph{not} perfect cylinders, and their diameter can easily vary by a factor of two or more within a few
-nanometers along channel's length, leading to deviations from linearity. Additionally, the fixed charge
+are far from perfect cylinders, and their diameter can easily vary by a factor of two or more within a few
+nanometers along the channel's length, leading to deviations from linearity. Additionally, the fixed charge
 distributions lining the nanopore walls can also significantly influence the overall electrostatic profile,
 which will be the main subject matter of \cref{ch:electrostatics}. The electric field $\efield (z)$
 (\cref{fig:nanopores_efield_efield}) is then simply given by the gradient of $\potential (z)$,
@@ -1603,7 +1601,7 @@ As with the ionic current (\cref{eq:nanopores_current_cross_section}), $\flowrat
 electric field magnitude, but it is inversely proportional to the square root of the ionic strength
 ($\flowrate \propto \kappa^{-1} \propto \ionstr^{-1/2}$). This means that $\flowrate$ rapidly approaches
 infinity at very low the ion concentrations  ($\flowrate \to \infty$ for $\ionstr \to 0$), a non-physical
-result that arises from the infinite cylinder assumption~\cite{Mao-2014}. For realistic pores of \emph{finite}
+result that arises from the infinite cylinder assumption~\cite{Mao-2014}. For realistic pores of finite
 length, the maximum flowrate is restricted by `end effects' (akin to the access resistance for ion flow), and
 analytical models that address this are available~\cite{Sherwood-2014}.
 
@@ -1669,17 +1667,17 @@ $\infty$~\cite{Bocquet-2010,Manghi-2018}.
   %
   (\subref{fig:nanopores_forces_ext_ep_eo})
   %
-  Because the electric field is strongest within the pore, both the \emph{electrophoretic} and
-  \emph{electro-osmotic} forces are at their strongest during particle translocation. Note that, depending on
-  the charge of the particle and the direction of the \gls{eof} (\ie~the charge of the pore walls), these
-  forces can either reinforce, or oppose one another.
+  Because the electric field is strongest within the pore, both the electrophoretic and electro-osmotic forces
+  are at their strongest during particle translocation. Note that, depending on the charge of the particle and
+  the direction of the \gls{eof} (\ie~the charge of the pore walls), these forces can either reinforce, or
+  oppose one another.
   %
   (\subref{fig:nanopores_forces_ext_dep})
   %
   At locations where the electric field is not uniform (\ie~$\nabla \efield \neq 0$), such as near the pore
   entries or near a constriction within the pore, dielectric particles with a permanent or induced dipole
-  moment will be subjected to a \emph{dielectrophoretic} force, which pushes them towards increasing electric
-  field magnitudes.
+  moment will be subjected to a dielectrophoretic force, which pushes them towards increasing electric field
+  magnitudes.
   %
   }\label{fig:nanopores_forces_ext}
 \end{figure*}
@@ -1729,8 +1727,8 @@ field and the dipole moment of the particle~\cite{Hoelzel-2020}
 \end{equation}
 %
 with $\dipolemoment$ the dipole moment of the particle. Note that the $\dipolemoment$ contains both a
-\emph{permanent} contribution, due to the non-uniform charge distribution within the
-particle~\cite{Hoelzel-2020,VanMeervelt-2017}, and an \emph{induced} component, resulting from the particle's
+permanent contribution, due to the non-uniform charge distribution within the
+particle~\cite{Hoelzel-2020,VanMeervelt-2017}, and an induced component, resulting from the particle's
 effective polarizability~\cite{Minerick-2015}. The latter depends on complex permittivity of both the particle
 and the surrounding electrolyte (\ie~the Clausius--Mossotti relation), it is influenced strongly by the
 frequency of the electric field, and not just the strength of its gradient. A more in depth discussion on
@@ -1805,8 +1803,8 @@ proximity to the nanopore~\cite{Qiao-Aluru-2003,Vo-2016,Hsu-2017,Ye-2011} and
 particle~\cite{Pronk-2014,Makarov-1998} surfaces, leading to further deviations.
 
 As with the (di)electrophoretic force, a more general framework involves the integration of a stress
-tensor---in this case the \emph{hydrodynamic} stress tensor, $\hydrostresstensorvec$---across the entire
-particle surface ($\Gamma$)~\cite{Ghosal-2019}
+tensor---in this case the hydrodynamic stress tensor, $\hydrostresstensorvec$---across the entire particle
+surface ($\Gamma$)~\cite{Ghosal-2019}
 %
 \begin{equation}\label{eq:nanopores_hydrodynamic_force}
   \forcehyd = \oint_{\Gamma} \left( \hydrostresstensorvec \cdot \normvec \right) d\Gamma
@@ -1835,7 +1833,7 @@ pressure fields around a particle is available, the numerical integration of
 %
 
 Next to the forces originating from the externally applied electric field, there are also several forces that
-stem from the \emph{intrinsic} interactions between the analyte molecules and the pore itself
+stem from the `intrinsic' interactions between the analyte molecules and the pore itself
 (\cref{fig:nanopores_forces_int}). The nature of these forces can either be enthalpic (\ie~due to
 intermolecular forces such as ion-ion interactions, hydrogen bonding, \gls{vdw} forces, etc.), or entropic
 (\ie~due to a change in the microscopic degrees of freedom during the translocation process). To facilitate
@@ -1871,18 +1869,18 @@ will limit ourselves to a qualitative description of its impact on unfolded poly
   %
   (\subref{fig:nanopores_forces_int_es})
   %
-  The intrinsic \emph{electrostatic} interactions between charged atoms on the translocating particle and the
+  The intrinsic electrostatic interactions between charged atoms on the translocating particle and the
   nanopore walls can yield repulsive (like-like charges) or attractive (like-unlike charges) forces. Unlike
   their externally applied counterpart, the electric field generated by these forces are highly local, and
   strongly mediated by the ionic strength.
   %
   (\subref{fig:nanopores_forces_int_steric_entropic})
   %
-  If the diameter of the particle closely matches that of the pore, the confinement leads to \emph{steric}
-  clashes (\ie~repulsive intramolecular interactions) between the particle and the nanopore walls. In the case
-  of proteins, this may prevent them from moving through the pore in their native state, resulting in unfolded
+  If the diameter of the particle closely matches that of the pore, the confinement leads to steric clashes
+  (\ie~repulsive intramolecular interactions) between the particle and the nanopore walls. In the case of
+  proteins, this may prevent them from moving through the pore in their native state, resulting in unfolded
   translocation, or force them to assume a specific conformation or orientation---both of which induce an
-  \emph{entropic} penalty.  
+  entropic penalty.  
   %
   }\label{fig:nanopores_forces_int}
 \end{figure*}
@@ -1895,11 +1893,11 @@ Electrostatic forces arise when two charged atoms interact with one another, eit
 like-like charges) or attractive (for like-unlike charges) manner (\cref{fig:nanopores_forces_int_es}). For a
 static charge distribution in a pure dielectric environment, Coulomb's law provides an excellent estimation
 for these forces. However, in an electrolyte, the situation is significantly more complex due to the presence
-of \emph{mobile} charges (\ie~ions) that form an \gls{edl}, minimizing the overall energy of the system and
-strongly mediating the distance at which \emph{fixed} charges can still influence one another. By providing a
-proper description of the \gls{edl}, the \gls{pb} theory discussed in~\cref{sec:np:edl} also provides us with
-a method to calculate the total electrostatic energy, $\energyelec$, which for a solvated molecular system
-with a volume $\Omega$, amounts to~\cite{Gilson-1993,Im-1998,Baker-2005}
+of mobile charges (\ie~ions) that form an \gls{edl}, minimizing the overall energy of the system and strongly
+mediating the distance at which fixed charges can still influence one another. By providing a proper
+description of the \gls{edl}, the \gls{pb} theory discussed in~\cref{sec:np:edl} also provides us with a
+method to calculate the total electrostatic energy, $\energyelec$, which for a solvated molecular system with
+a volume $\Omega$, amounts to~\cite{Gilson-1993,Im-1998,Baker-2005}
 %
 \begin{align}\label{eq:nanopores_electrostatic_energy}
   \energyelec = 
@@ -1937,12 +1935,12 @@ respect to the atomic coordinates, $\rpos_m$, yielding~\cite{Gilson-1993,Im-1998
 As indicated, the components of the integral in \cref{eq:nanopores_electrostatic_force} can be split into
 three distinct contributions. The `RF' or `reaction field' term expresses the response of the potential to the
 spatial variations of the fixed charge density. It is mathematically equivalent to Coulomb's law
-(\cref{eq:nanopores_lorentz_force})~\cite{Im-1998}, and hence yields the \emph{bare} (\ie~free-space) force
-between charges. The `DB' or `dielectric boundary' term arises from spatial variations of the permittivity
-between the solute ($\relperm \approx \text{\numrange{2}{20}}$~\cite{Li-2013}) and the solvent ($\relperm
-\approx 80$) in a charged, non-uniform environment. In essence, these differences of polarizability
-\emph{induce} a net surface charge at the interface, onto which the electric field will exert a non-negligible
-force. The DB force is particularly important when moving charges into a confined environment, such as ion
+(\cref{eq:nanopores_lorentz_force})~\cite{Im-1998}, and hence yields the bare (\ie~free-space) force between
+charges. The `DB' or `dielectric boundary' term arises from spatial variations of the permittivity between the
+solute ($\relperm \approx \text{\numrange{2}{20}}$~\cite{Li-2013}) and the solvent ($\relperm \approx 80$) in
+a charged, non-uniform environment. In essence, these differences of polarizability induce a net surface
+charge at the interface, onto which the electric field will exert a non-negligible force. The DB force is
+particularly important when moving charges into a confined environment, such as ion
 channels~\cite{Nadler-2003}. The `IB' or `ionic boundary' term is proportional to the ionic concentration and
 accounts for the contribution of the \gls{edl} to the force. Note that the ionic boundary term will always
 diminish the contributions of the RF force, whether those are positive or negative. This can intuitively be
@@ -1999,7 +1997,7 @@ proteins are \SI{4.1}{\angstrom} and \SI{-0.11}{\kbt} (carbon), \SI{3.6}{\angstr
 exact solutions require expensive quantum mechanical calculations~\cite{Paquet-2015}.
 
 Given their weak nature and limited range, the \gls{vdw} forces acting on individual atoms are easily overcome
-by thermal energy. However, the simultaneous close contact of \emph{hundreds} of atoms---which could occur for
+by thermal energy. However, the simultaneous close contact of hundreds of atoms---which could occur for
 example when a protein is squeezed through a narrow constriction within a nanopore
 (\cref{fig:nanopores_forces_int_steric_entropic}, yellow glow)---can easily induce a very large repulsive
 force (\ie~a high steric energy barrier) that will influence the translocation dynamics of analyte molecules.
@@ -2011,13 +2009,13 @@ trapped in \gls{clya}.
 %
 
 Up until now, all the discussed forces are enthalpic in nature---they originate from the need of the analyte
-molecules to minimize their \emph{internal} free energy. However, the confinement of proteins and nucleic
-acids within a nanoscale cage~\cite{Liu-2015b}, or their (forced) unfolding during nanopore
+molecules to minimize their internal free energy. However, the confinement of proteins and nucleic acids
+within a nanoscale cage~\cite{Liu-2015b}, or their (forced) unfolding during nanopore
 translocations~\cite{Muthukumar-2010,Cressiot-2012,Cressiot-2015}, induce an additional energy barrier that is
-of \emph{entropic} nature, meaning that certain transitions can only occur from a limited subset of
-analyte/pore conformations. For now, we will limit the discussion to the threading of a polymer through a
-nanopore, though the enthalpic and entropic effects of folded protein confinement within a biological nanopore
-will be discussed in more detail in \cref{sec:np:confinement}.
+of entropic nature, meaning that certain transitions can only occur from a limited subset of analyte/pore
+conformations. For now, we will limit the discussion to the threading of a polymer through a nanopore, though
+the enthalpic and entropic effects of folded protein confinement within a biological nanopore will be
+discussed in more detail in \cref{sec:np:confinement}.
 
 The entropy, $\entropy$, of a thermodynamic system with number of available microstates, $\microstates$, is
 given by Boltzmann's equation~\cite{Neumann-1980}
@@ -2042,7 +2040,7 @@ conformational configuration can translocate), $- \temperature \Delta \entropy =
 landscape is controlled solely by enthalpic forces, and (2) if $\microstates_1 < \microstates_0$ (\eg~a
 polymer translocating polymer that can only enter the pore with one of its ends), $- \temperature \Delta
 \entropy > 0$, indicating that a reduction in the number of suitable microstates indeed results in an energy
-barrier, and \emph{vice versa} for $\microstates_1 > \microstates_0$ (\eg~when exiting the confines of the
+barrier, and \textit{vice versa} for $\microstates_1 > \microstates_0$ (\eg~when exiting the confines of the
 pore). To make thing more concrete, microstate ratios of $\microstates_1 / \microstates_0 =
 \text{\numlist{0.5;0.1;0.01;0.001}}$ would induce energy barriers of \SIlist{0.69;2.3;4.6;6.9}{\kbt},
 respectively.
@@ -2070,8 +2068,8 @@ simulations~\cite{Tian-2003,Matysiak-2006,Vaitheeswaran-2014,Luo-2017}.
 
 The capture process of a polymer molecule by a nanopore is outlined in~\cref{fig:nanopores_capture}. It is
 important to note that while the magnitude of the electric field inside the exterior reservoirs is negligible
-compared to the one within nanopore, is \emph{not} equal to zero. This is means that charged molecules in the
-reservoir are subject to both diffusion and electrophoretic drift
+compared to the one within nanopore, is not equal to zero. This means that charged molecules in the reservoir
+are subject to both diffusion and electrophoretic drift
 (\cref{fig:nanopores_capture_overview})~\cite{Muthukumar-2010}. Given that the electric field is inversely
 proportional to the square of the distance from the pore
 (see~\cref{eq:nanopores_efield_profile})~\cite{Grosberg-2010}, it becomes particularly relevant in close
@@ -2085,7 +2083,7 @@ also overcome a significant entropic energy barrier before it can commence the t
 (\cref{fig:nanopores_capture_energy})~\cite{Muthukumar-2010}.
 
 However, because the focus of this dissertation lies with the transport of molecules through (biological)
-nanopores \emph{after} they are captured, the interested reader is referred to the seminal papers on polymer
+nanopores after they have been captured, the interested reader is referred to the seminal papers on polymer
 capture by nanopores by Wong and Muthukumar (electro-osmotic flow)~\cite{Wong-2007}, Grosberg and Rabin
 (electrophoresis)~\cite{Grosberg-2010}, and Muthukumar (entropic energy barrier)~\cite{Muthukumar-2010}. Of
 note as well is the work of Nomidis~\etal~\cite{Nomidis-2018}, whose theoretical and experimental analysis
@@ -2145,7 +2143,7 @@ barrier at the entry of the pore, rather than their arrival due to drift and dif
 %
 
 Given the magnitude of the forces involved, and the degree of nanoscale confinement, it is worthwhile to
-reflect on the structural impact the translocation process may have on the analyte \emph{itself}. This is
+reflect on the structural impact the translocation process may have on the analyte molecule itself. This is
 particularly relevant for proteins (\eg~enzymes), where strong pulling forces can cause deformation or
 unfolding, and strong confinement can alter their function. In the following section, we will briefly discuss
 these items in the context of a protein confined within a biological nanopore~\cite{Galenkamp-2020}.
@@ -2236,9 +2234,9 @@ Barring the use of excessive simplifications, our ability to describe the behavi
 and molecules with tractable analytical approaches quickly disappears with increasing system complexity. It is
 for this reason that scientists resort to simulations, where the equations that describe underlying the
 physical phenomena are solved numerically, to a certain accuracy and typically with a computer, rather than
-analytically, for an appropriate, \emph{unsimplified} model of the molecular system. In the final section of
-this chapter, we aim to familiarize the reader with some of the most commonly used computational approaches
-for modeling complex molecular problems---starting from their basic underlying principles, highlighting their
+analytically, for an appropriate, unsimplified model of the molecular system. In the final section of this
+chapter, we aim to familiarize the reader with some of the most commonly used computational approaches for
+modeling complex molecular problems---starting from their basic underlying principles, highlighting their
 strengths and weaknesses, and concluding with some examples from within the nanopore field.
 
 %
@@ -2272,8 +2270,8 @@ strengths and weaknesses, and concluding with some examples from within the nano
 %
 
 One of the most commonly used simulation approaches to study the behavior of individual atoms in complex
-(macro)molecular systems, is to model the atoms (or a combination of atoms) as \emph{discrete}, hard spheres,
-whose motions are governed by an \emph{intermolecular interaction potential}, $\energymd$
+(macro)molecular systems, is to model the atoms (or a combination of atoms) as discrete, hard spheres, whose
+motions are governed by an \emph{intermolecular interaction potential}, $\energymd$
 (\cref{fig:nanopores_simulations_types}, middle). Roughly speaking, computational approaches that make use of
 such an interaction potential can be subdivided into three classes: \glsfirst{mc} simulations, \glsfirst{md},
 and stochastic dynamics~\cite{Paquet-2015}. Whereas the \gls{mc} methods employ random sampling to map out the
@@ -2281,10 +2279,10 @@ properties for a given conformational state of a molecular assembly, \gls{md} ca
 time-evolution of this system from one state to the next. In stochastic dynamics, the realism of the
 (intrinsically approximate) interaction potential is improved \textit{via} the explicit inclusion a friction
 term (to account for solvent viscosity) and an additional random energy term (to account the occasional
-perturbation by a high velocity collision). In the context of a molecular system, these inclusions lead to
-the well-known Langevin dynamics, which, in the overdamped regime (\ie~no inertia) it is known as
-\glsfirst{bd}. Because we will only discuss \gls{md} in detail, the interested reader is referred to the
-comprehensive comparison compiled by Paquet and Viktor in Ref.~\cite{Paquet-2015}.
+perturbation by a high velocity collision). In the context of a molecular system, these inclusions lead to the
+well-known Langevin dynamics, which, in the overdamped regime (\ie~no inertia) it is known as \glsfirst{bd}.
+Because we will only discuss \gls{md} in detail, the interested reader is referred to the comprehensive
+comparison compiled by Paquet and Viktor in Ref.~\cite{Paquet-2015}.
 
 \subsubsection{Molecular dynamics: atoms pushing atoms.}
 %
@@ -2325,8 +2323,8 @@ with
 \end{equation}
 %
 where $\energymd_{\text{b}}$ and $\energymd_{\text{nb}}$ are the bonded and the non-bonded energy terms,
-respectively. Because the calculation $\energymd_{\text{nb}}$ involves the summations over \emph{all} atoms of
-the system, it is particularly computationally taxing ($O(N^2)$ scaling). However, the use of approximations
+respectively. Because the calculation $\energymd_{\text{nb}}$ involves the summations over all atoms of the
+system, it is particularly computationally taxing ($O(N^2)$ scaling). However, the use of approximations
 (\eg~distance cut-offs) or clever algorithmic implementations (\eg~neighbor lists) can significantly reduce
 the computational cost ($O(N\log N)$ or even $O(N)$ scaling~\cite{Eastman-2010}).
 
@@ -2419,7 +2417,7 @@ pseudoatom with pseudo interaction potentials), the fundamental scaling problem 
 Fortunately, the stochasticity of individual atoms tends to rapidly average out in groups of atoms in a
 predictable manner, allowing their behavior to be condensed into a single material property that replaces the
 unique interaction potentials of a group of atoms with a single effective interaction potential, described by
-a structureless medium or \emph{continuum} (\cref{fig:nanopores_simulations_types}, right). From an energetic
+a structureless medium or continuum (\cref{fig:nanopores_simulations_types}, right). From an energetic
 point-of-view, this is equivalent to finding the best approximation for the total energy of a system of
 interacting particles that does not include any explicit interactions terms, also known as the
 \emph{mean-field approximation}. Importantly, the mean-field approximation reduces the many-body problem
@@ -2442,16 +2440,16 @@ insights at a fraction of the computational cost of a \gls{md} simulation.
 
 In \cref{sec:np:edl}, we have already introduced a continuum representation for modeling the electrostatics in
 electrolytes: the \glsfirst{pbe} (see~\cref{eq:nanopores_pbe}). Whereas \gls{pb} theory provides a good
-approximation for electrostatics at \emph{equilibrium}, it contains no terms that take into account the
-dynamics of a system (\eg~diffusion coefficients), making it incapable of modeling \emph{non-equilibrium}
-processes, such as the flux of ions, water, or analyte molecules through a nanopore under an applied bias
-voltage. A set of equations that can tackle this problem are the \gls{npe}, a mass conservation equation that
-extends Fick's law of diffusion with electrostatic and convective forces, in combination with \gls{pe} to
-model the electrostatics, and the \gls{nse} to compute the fluid velocity and pressure distribution. When
-properly coupled, the \gls{pnp-nse} provide a self-consistent framework to model the transport of ions and
-water through nanopores. In \cref{ch:epnpns} we will introduce a set of corrections for
-\glsdisp{pnp-ns}{PNP-NS} theory to improve their validity at the nanoscale and enable accurate, quantitative
-predictions for the nanofluidic properties of biological nanopores.
+approximation for electrostatics at equilibrium, it contains no terms that take into account the dynamics of a
+system (\eg~diffusion coefficients), making it incapable of modeling non-equilibrium processes, such as the
+flux of ions, water, or analyte molecules through a nanopore under an applied bias voltage. A set of equations
+that can tackle this problem are the \gls{npe}, a mass conservation equation that extends Fick's law of
+diffusion with electrostatic and convective forces, in combination with \gls{pe} to model the electrostatics,
+and the \gls{nse} to compute the fluid velocity and pressure distribution. When properly coupled, the
+\gls{pnp-nse} provide a self-consistent framework to model the transport of ions and water through nanopores.
+In \cref{ch:epnpns} we will introduce a set of corrections for \glsdisp{pnp-ns}{PNP-NS} theory to improve
+their validity at the nanoscale and enable accurate, quantitative predictions for the nanofluidic properties
+of biological nanopores.
 
 Let us start with the \gls{npe}, which can be used to describe the flux of a charged chemical species in a
 fluid medium. It is given by~\cite{Lu-2011}
@@ -2473,7 +2471,7 @@ the charge number, and $\mobility$ the electrophoretic mobility of the charged m
 electric potential and $\velocity$ the fluid velocity. As indicated, the \gls{npe} equations consists of
 diffusive, (electro)migratory, and convective flux terms. The diffusive flux makes molecules move along their
 concentration gradient (from high to low concentration), and it is proportional to the diffusivity of each
-individual molecule. Similarly, the electromigratory flux drives the movement of \emph{charged} molecules with
+individual molecule. Similarly, the electromigratory flux drives the movement of charged molecules with
 (positive charge) or against (negative charge) the electric potential gradient (\ie~the electric field),
 proportional to their mobility. Note that the Einstein relation\footnotemark{},%
 %
@@ -2502,8 +2500,8 @@ As with the \gls{pbe}, the spatial distribution of $\potential$ can be obtained 
 \end{equation}
 %
 where $\scd$ is the charge distribution within the system. In the case of a charged analyte molecule within a
-nanopore, $\scd = \scdfix + \scdion$, with the first term representing the \emph{fixed} ionized groups on the
-pore and the analyte, and $\scdion$ the ionic charge imbalance within the \gls{edl}
+nanopore, $\scd = \scdfix + \scdion$, with the first term representing the fixed ionized groups on the pore
+and the analyte, and $\scdion$ the ionic charge imbalance within the \gls{edl}
 (see~\cref{eq:nanopores_ion_scd}). In essence, \cref{eq:nanopores_poisson} states that, within a system with a
 given permittivity distribution, the electric field must adapt itself, spatially, in such a way (\ie~the field
 divergence), as to perfectly cancel out the imposed charge distribution(s). Note that the inclusion of
