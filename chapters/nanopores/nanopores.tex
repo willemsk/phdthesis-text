@@ -1154,14 +1154,30 @@ Meervelt~\cite{VanMeervelt-2017-PhD}.
 Regardless of the precise details of the sensing approach, before any analyte molecule can be detected,  it
 must first be attracted towards the pore, and subsequently captured for a period of time sufficiently long to
 be sampled. In the following sections, we will describe the origin of the forces at play in nanopores and
-clarify their importance during all stages of the sensing process. We will start with a brief discussion on
-the timescales of ion and analyte molecule dynamics within nanopores.
+clarify their importance during all stages of the sensing process.
 
 % involved with phenomenon that has a major hand in mediating many of these interactions: the \gls{edl}.
 
-\subsection{On the timescales of ion and analyte dynamics in nanopores}
+\subsection{On the timescale of ion and analyte dynamics}
+%
+\label{sec:np:dynamics}
+%
 
-\ldots
+Before delving into the physics of nanopores, it is instrumental to reflect on the various timescales of the
+processes that occur within the nanopore. The nanopore signal results from the complex interplay between a
+great many small particles (\ie~water molecules and ions) and a few larger ones (\ie~the pore and the analyte
+molecules). Due to their small size, ions and water molecules move very rapidly. For example, in \SI{1}{\us}
+an ion with a typical diffusion coefficient $\diffusion = \SI{2000}{\square\um\per\second}$ will have moved
+average distance of $d = \sqrt{6\diffusion\timedim} \approx \mSI{100}{\nm}$ away from its position. In
+comparison, the dwell of a large analyte molecule at any given position within a biological nanopore ranges
+from \SIrange{e-6}{e0}{\second}. The diffusion coefficient of a protein lies in the order of
+\SI{100}{\square\um\per\second}, and will hence only move a distance $d = \mSI{25}{\nm}$ in \SI{1}{\us}. More
+concretely \gls{clya} translocates \gls{dsdna} at a velocity of \SI{0.05}{\nm\per\us}, corresponding to a rate
+of \SI{\approx1}{\bp} every \SI{7}{\us} (at \SI{+100}{\mV}, see~\cite{Franceschini-2013}). Given the large
+separation of these timescales, it is reasonable to assume that the ions respond immediately to any change in
+the pore--analyte system. In other words, the ion can always be considered to be at equilibrium with respect
+to the pore and the analyte. As we shall see in the results chapters, this assumption will allow us to
+calculate meaningful energies and forces using `steady-state' solutions.
 
 \subsection{The electrical double layer within a nanopore}
 %
