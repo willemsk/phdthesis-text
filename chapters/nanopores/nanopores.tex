@@ -75,7 +75,7 @@ Just as we shaped our tools, so have they shaped us. They have impacted virtuall
 and are still doing so at an increasing rate. This is particularly true in the sciences, which, in their quest
 to find new ways to probe, analyze, quantify, and understand the world around us, have been both tremendous
 benefactors and beneficiaries. To this end, we have succeeded in extending our senses far beyond their natural
-capabilities with a host of external sensing devices or `sensors'. Quoting the Cambridge dictionary, these are
+capabilities with a host of external `sensors', which, quoting the Cambridge dictionary, are
 %
 \begin{quote}
   devices that are used to record that something is present or that there are changes in something.
@@ -245,20 +245,36 @@ This brings us to back to the technique at hand, nanopore-based sensing~\cite{Ho
 Conceptually, single-molecule nanopore measurements (\cref{fig:nanopores_concept}) are perhaps the easiest to
 understand of all the techniques discussed in this section. A nanopore device consists of a nanoscopic
 aperture (\SIrange{1}{100}{\nm} in diameter) in an otherwise impermeable membrane. This opening serves as the
-sole liquid connection between two reservoirs filled with a saline solution (\ie~the electrolyte). When an
-electrical potential difference is applied between the two reservoirs (\ie~the \cisi{} and \transi{} sides), a
-strong directional electric field is formed within the nanopore that sets into motion the charged ions
-contained within. This opposing stream of cations and anions towards their respective electrode polarities
-results in a steady-state ionic current. For example, a bias voltage of \SI{0.1}{\volt} applied across a
-nanopore with a typical conductivity of \SI{1}{\nS} yields a current of \SI{100}{\pA}, which is equivalent to
-the passage of \num{600} million ions through the pore every second. Hence, the large number of ions enable
-the real-time measurement of the ionic current at high sampling frequencies up to
-\SI{1}{\mega\hertz}~\cite{Rosenstein-2012}. If the characteristic diameter of the nanopore is comparable to
-that of the molecule of interest, its entry into the pore will temporarily and significantly disrupt the
-regular `open pore' ionic current, resulting in a so-called `blocked-pore' signal. Here, the depth of the
-current blockade and its duration yield information on the properties of the molecule, whereas the inter-event
-time correlates with its concentration. Finally, the interior dimensions of the pore are typically such that
-only a single molecule can fit inside, making nanopores intrinsically well-suited as single-molecule sensors.
+sole liquid connection between two reservoirs filled with a saline solution (\ie~the electrolyte, typical
+ionic strengths lie between \SI{10}{\mM}~and~\SI{3}{\Molar}). When an electrical potential difference is
+applied between the two reservoirs (\ie~the \cisi{} and \transi{} sides), a strong directional electric field
+is formed within the nanopore that sets into motion the charged ions contained within. This opposing stream of
+cations and anions towards their respective electrode polarities results in a steady-state ionic current. For
+example, in a \SI{0.15}{\Molar} \ce{KCl} solution, the conductivity of a typical biological nanopore (\eg~with
+a diameter of \SI{3}{\nm} and a length of \SI{10}{\nm}) would be approximately \SI{1}{\nS}
+(see~\cref{sec:np:potential}). Applying a bias voltage of \SI{0.1}{\volt} across such a nanopore would yield a
+current of \SI{100}{\pA}. This is equivalent to the passage of \num{600} million ions through the pore every
+second. Hence, the large number of ions enable the real-time measurement of the ionic current at high sampling
+frequencies, typically in the \SIrange{1}{50}{\kHz} range~\cite{Maglia-2010}, but experiments up to
+\SI{1}{\mega\hertz} have been reported~\cite{Rosenstein-2012}.\footnotemark%
+%
+\footnotetext{
+%
+Note that the actual sampling limit is set by the signal-to-noise ratio. Noise in nanopores has many
+contributions from a diverse set of physical phenomena, and includes flicker, shot, thermal current,
+dielectric, and capacitive noise. Even though understanding (and mitigating) the noise of nanopore
+measurements is of paramount importance, a detailed discussion falls beyond the scope of this dissertation.
+Hence, the interested reader is referred to the excellent overview on current noise in nanopores published
+recently by Fragasso \etal{}~\cite{Fragasso-2020}.
+%
+}
+%
+If the characteristic diameter of the nanopore is comparable to that of the molecule of interest, its entry
+into the pore will temporarily and significantly disrupt the regular `open pore' ionic current, resulting in a
+so-called `blocked-pore' signal. Here, the depth of the current blockade and its duration yield information on
+the properties of the molecule, whereas the inter-event time correlates with its concentration. Finally, the
+interior dimensions of the pore are typically such that only a single molecule can fit inside, making
+nanopores intrinsically well-suited as single-molecule sensors.
 
 Over the past 24 years, the primary driving force behind the development of nanopores has been, and perhaps
 still is, single-molecule \gls{dna} sequencing~\cite{Deamer-2016}. This application has now been successfully
@@ -285,13 +301,6 @@ tweezers~\cite{Keyser-2006,vanDorp-2009,Hall-2009,Galla-2014}, magnetic tweezers
 fluorescence microscopy~\cite{McNally-2010,Anderson-2014,Assad-2014,Huang-2015},
 \glspl{zmw}~\cite{Auger-2014,Larkin-2017,Spitzberg-2019}, and plasmonic
 structures~\cite{Im-2010,Chen-2018,Verschueren-2018,Garoli-2019}.
-
-%%
-\todo{Add specific timescales of nanopore events}
-
-% DNA
-
-% Proteins
 
 %
 %
@@ -448,6 +457,8 @@ the possibilities of integration with other devices (\eg~transistors), and the m
 \glspl{ssnp} remain intriguing advantages. As with many competing concepts, perhaps the optimal solution may
 lie somewhere in the middle, with the so-called `hybrid nanopores' in which one attempts to combine the best
 of both worlds~\cite{Hall-2010,Im-2010,Cai-2018}.
+
+\clearpage
 
 %
 %
@@ -1149,35 +1160,13 @@ virions. Equally broad are the number of strategies that have been deployed to i
 sensitivity of nanopores: from the conjugation of binding sites, peptides, aptamers, or even entire proteins,
 within the pore or to one of its entries, to the modification of the analyte molecules themselves. An in-depth
 overview of the literature describing these strategies can be found in the Ph.D. dissertation of Veerle Van
-Meervelt~\cite{VanMeervelt-2017-PhD}.
+Meervelt~\cite{VanMeervelt-2017-PhD}. Regardless of the precise details of the sensing approach, before any
+analyte molecule can be detected,  it must first be attracted towards the pore, and subsequently captured for
+a period of time sufficiently long to be sampled. In the following sections, we will describe the origin of
+the forces at play in nanopores and clarify their importance during all stages of the sensing process. We will
+start this section with discussing a phenomenon that has a major hand in mediating many of these interactions:
+the \gls{edl}.
 
-Regardless of the precise details of the sensing approach, before any analyte molecule can be detected,  it
-must first be attracted towards the pore, and subsequently captured for a period of time sufficiently long to
-be sampled. In the following sections, we will describe the origin of the forces at play in nanopores and
-clarify their importance during all stages of the sensing process.
-
-% involved with phenomenon that has a major hand in mediating many of these interactions: the \gls{edl}.
-
-\subsection{On the timescale of ion and analyte dynamics}
-%
-\label{sec:np:dynamics}
-%
-
-Before delving into the physics of nanopores, it is instrumental to reflect on the various timescales of the
-processes that occur within the nanopore. The nanopore signal results from the complex interplay between a
-great many small particles (\ie~water molecules and ions) and a few larger ones (\ie~the pore and the analyte
-molecules). Due to their small size, ions and water molecules move very rapidly. For example, in \SI{1}{\us}
-an ion with a typical diffusion coefficient $\diffusion = \SI{2000}{\square\um\per\second}$ will have moved
-average distance of $d = \sqrt{6\diffusion\timedim} \approx \mSI{100}{\nm}$ away from its position. In
-comparison, the dwell of a large analyte molecule at any given position within a biological nanopore ranges
-from \SIrange{e-6}{e0}{\second}. The diffusion coefficient of a protein lies in the order of
-\SI{100}{\square\um\per\second}, and will hence only move a distance $d = \mSI{25}{\nm}$ in \SI{1}{\us}. More
-concretely \gls{clya} translocates \gls{dsdna} at a velocity of \SI{0.05}{\nm\per\us}, corresponding to a rate
-of \SI{\approx1}{\bp} every \SI{7}{\us} (at \SI{+100}{\mV}, see~\cite{Franceschini-2013}). Given the large
-separation of these timescales, it is reasonable to assume that the ions respond immediately to any change in
-the pore--analyte system. In other words, the ion can always be considered to be at equilibrium with respect
-to the pore and the analyte. As we shall see in the results chapters, this assumption will allow us to
-calculate meaningful energies and forces using `steady-state' solutions.
 
 \subsection{The electrical double layer within a nanopore}
 %
@@ -1324,6 +1313,44 @@ theory captures many of the essential physical properties of electrical double l
 analytical solutions to this partial differential equation require considerable simplifications and
 linearization, with numerical methods it can be solved with relative ease for complex (bio)molecular
 systems~\cite{Baker-2001,Baker-2005}.
+
+
+\subsection{On the timescale of ion and analyte dynamics}
+%
+\label{sec:np:dynamics}
+%
+
+The measured nanopore signal results from the complex interplay between a few very large molecules (\ie~the
+pore and the analyte) and a great many small particles (\ie~water and ions). Hence, before delving further
+into the physics of nanopores, it is instrumental to reflect on the timescales over which the behavior of ions
+and analyte molecules within the pore can be safely averaged. Because the diffusivity of a molecule is roughly
+proportional to its size, ions will move \numrange{10}{100}-fold faster than the typical analyte molecule
+(\ie~\gls{dna} or proteins). This suggests that ions will be able to respond quasi-instantly---relative to the
+large analyte---to a change of the pore--analyte configuration, such as a different position, orientation, or
+applied bias voltage. More concretely, the characteristic timescale at which the \gls{edl} can adapt to change
+is given by $\chargedensrelaxtime$, the surface charge density relaxation time~\cite{Bazant-2004}
+%
+\begin{equation}\label{eq:nanopores_relaxation_time}
+  \chargedensrelaxtime \sim \dfrac{\dbl L}{\diffusion} 
+                            - \dfrac{\dbl^2}{\diffusion}
+                            - \dfrac{\dbl \stl}{\diffusion}
+  \text{ ,}
+\end{equation}
+%
+with $\diffusion$ the average ion diffusion coefficient, $L$ the characteristic system size, and $\stl$ the
+Stern layer thickness. The value of $\chargedensrelaxtime$ for the typical nanopore system lies in the order
+of \SIrange{0.1}{10}{\ns}. For a system with $L = \mSI{10}{\nm}$ (the length of the typical \gls{bnp}),
+$\diffusion = \mSI{2}{\square\nm\per\ns}$ (\eg~\ce{K+} and \ce{Cl-} ions), $\dbl = \mSI{1}{\nm}$
+(\ie~physiological ionic strength), and $\stl = \mSI{0.1}{\nm}$ (the average ionic radius),
+$\chargedensrelaxtime = \mSI{4.5}{\ns}$. In comparison, the dwell of a large analyte molecule at any given
+position within a biological nanopore ranges from \SI{1}{\us}~to~{1}{\second}. For example, at \SI{+100}{\mV},
+\gls{dsdna} translocates through \gls{clya} at a rate of \SI{\approx1}{\bp} every \SI{7000}{\ns}
+(\SI{290}{\bp} in \SI{2}{\ms})~\cite{Franceschini-2013}. Hence, given the large separation in timescales of
+these two phenomena, it is reasonable to assume that the ions respond instantaneously to any change in within
+the nanopore--analyte system. In other words, the ionic atmosphere can always be considered to be at
+equilibrium with respect to the pore and the analyte. As we shall see in the results chapters, this assumption
+will allow us to calculate meaningful energies and forces with `steady-state' solutions, rather necessitating
+the use of complex time-dependent analysis.
 
 
 \subsection{The electric field: the potentials they are a-changin'}
@@ -1717,12 +1744,14 @@ The externally applied bias voltage creates a strong electric field around and w
 induces several distinct forces that influence the movement of analyte molecules towards and within the pore
 (\cref{fig:nanopores_forces_ext}): the \glsdisp{ep}{electrophoretic~(EP)}, \glsdisp{eo}{electro-osmotic~(EO)}
 and \glsdisp{dep}{dielectrophoretic~(DEP)} forces. The former two are the strongest, and hence also the most
-well-known. Besides attracting analytes and inducing their translocation, external forces may also impact the
-structure of the molecules themselves. Electric field-induced forces within solid-state nanopores have been
-shown to stretch~\cite{Freedman-2013} or even unfold~\cite{Freedman-2011} proteins, allowing one to probe
-their mechanical properties during translocation~\cite{Waduge-2017,Zhou-2020b}. Whereas the \gls{ep} force is
-dominant for molecules with high charge densities (such as \gls{dna})~\cite{vanDorp-2009}, the force balance
-for other biomolecules (\eg~proteins) is often more evenly matched, or even in favor of the \gls{eo}
+well-known. For proteins and \gls{dna} molecules, typical magnitudes of these forces within the pore fall in
+the range of \SIrange{1}{100}{\pN}~\cite{Keyser-2006,vanDorp-2009}. Besides attracting analytes and inducing
+their translocation, external forces may also impact the structure of the molecules themselves. Electric
+field-induced forces within solid-state nanopores have been shown to stretch~\cite{Freedman-2013} or even
+unfold~\cite{Freedman-2011} proteins, allowing one to probe their mechanical properties during
+translocation~\cite{Waduge-2017,Zhou-2020b}. Whereas the \gls{ep} force is dominant for molecules with high
+charge densities (such as \gls{dna})~\cite{vanDorp-2009}, the force balance for other biomolecules
+(\eg~proteins) is often more evenly matched, or even in favor of the \gls{eo}
 force~\cite{Soskine-2013,Zhang-2020}. The \gls{dep} force is typically much weaker, given that it acts on the
 (induced) dipole moment of a particle and is active only places with a strong electric field gradient
 (\ie~around the pore entries or near a constriction within the pore). Hence, while dielectrophoresis can often
