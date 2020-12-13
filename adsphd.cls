@@ -1737,6 +1737,10 @@ De appendices kunnen desgevallend worden gebundeld in een apart boekdeel.
 \thispagestyle{empty}
 \mbox{}
 \vfill
+{\scriptsize\sffamily\textbf{Front and back cover}: artistic impression of a nanopore (credit: Yasmine Willems)} \\
+
+
+\bigskip
 {\scriptsize\sffamily{\setlength{\parindent}{0ex}\copyright{}~\@copyyear~KU Leuven -- \@faculty \\
 Uitgegeven in eigen beheer, \@authorf~\@authorl, \@address, \@addresspc{} (Belgium)}
 
