@@ -322,6 +322,7 @@ was implemented self-consistently by replacing $\diffusion_{i}$ and $\mobility_{
       \diffusion_{i}^0 \diffusion_{i}^c(\avionconc) \diffusion_{i}^w(\walldistance)  \\
   \mobility_{i}(\avionconc,\walldistance) ={}&
       \mobility_{i}^0 \mobility_{i}^c(\avionconc) \mobility_{i}^w(\walldistance)
+  \text{ ,}
 \end{align}
 %
 where $\diffusion_{i}^0$ and $\mobility_{i}^0$ represent the values at infinite dilution. The concentration
@@ -407,6 +408,7 @@ and a concentration dependency for the $\density$ by replacing their constant va
     \viscosity^0 \viscosity^c(\avionconc) \viscosity^w(\walldistance) \\
   \density(\avionconc) ={}&
     \density^0 \density^c(\avionconc)
+  \text{ ,}
 \end{align}
 %
 where $\viscosity^0$ and $\density^0$ are the values at infinite dilution (\ie~pure water). The empirical
@@ -501,74 +503,6 @@ $\mobility_{i}^w=1$, $\viscosity^w=1$).
     %
   \end{threeparttable}
 \end{table}
-%
-
-%
-\begin{landscape}
-  \begin{threeparttable}[p]
-    \centering
-       \captionsetup{width=18cm}
-    \caption{Overview of the \ce{NaCl} fitting parameters used for interpolation.}
-    \label{tab:corrections_parameters}
-    %
-    \sisetup{inter-unit-product=\ensuremath{{}\cdot{}}}
-    \renewcommand{\arraystretch}{2}
-    %
-    \scriptsize
-    \begin{tabularx}{18cm}{@{}
-            l l S[table-format=1.3] S[table-format=-1.2(2)e-1] S[table-format=-1.2(2)e-1]
-            S[table-format=-1.2(2)e-1] S[table-format=-1.2(2)e-1] S[table-format=>1.2] l @{}}
-      \toprule
-        & & {Inf. dil.} & \multicolumn{4}{c}{Fitting parameters} & & \\
-      \cmidrule(r){3-3} \cmidrule(l){4-7} Property & Eq. & $P_{0}$ & $P_{1}$ & $P_{2}$ & $P_{3}$ & $P_{4}$ &
-      $R^{2}$ & References \\
-      \midrule
-      $\diffusion_{\Na{}}^c(c)$ & \cref{eq:concentration_d_mu_tna} & 1.334 \tnote{a} & 2.02(14)e-1 &
-      -3.05(41)e-1 & 2.19(38)e-1 & -3.13(108)e-2 & >0.99 & \cite{Mills-1989} \\
-      %
-      $\diffusion_{\Cl{}}^c(c)$ & \cref{eq:concentration_d_mu_tna} & 2.032 \tnote{a} & 1.49(30)e-1 &
-      -4.94(904)e-2 & 3.40(826)e-2 & 1.43(230)e-2 & >0.99 & \cite{Mills-1989} \\
-      %
-      $\transportn_{\Na{}}^c(c)$ & \cref{eq:concentration_d_mu_tna} & 0.3963 & 9.38(164)e-2 & 2.86(324)e-3 &
-      -1.88(652)e-2 & 4.51(275)e-3 & 0.98 &
-      \cite{Esteso-1976,Haynes-2017,DellaMonica-1979,Panopoulos-1986,Schonert-2013}\\
-      %
-      $\mobility_{\Na{}}^c(c)$ & \cref{eq:concentration_d_mu_tna} & 5.192 \tnote{b} & 7.91(6)e-1 &
-      -3.53(17)e-1 & 1.46(15)e-1 & 9.23(389)e-3 & >0.99 &
-      \cite{Bianchi-1989,Currie-1960,Goldsack-1976,DellaMonica-1979} \\
-      %
-      $\mobility_{\Cl{}}^c(c)$ & \cref{eq:concentration_d_mu_tna} & 7.909 \tnote{b} & 6.29(6)e-1 &
-      -4.29(17)e-1 & 2.12(14)e-1 & -1.07(37)e-2 & >0.99 &
-      \cite{Bianchi-1989,Currie-1960,Goldsack-1976,DellaMonica-1979} \\
-      %
-      $\viscosity^c(c)$ & \cref{eq:epnpns_concentration_solv_eta} & 0.8904 \tnote{c} & 7.56(27)e-3 &
-      7.77(4)e-2 & 1.19(1)e-2 & 5.95(35)e-4 & >0.99 & \cite{Hai-Lang-1996} \\
-      %
-      $\density^c(c)$ & \cref{eq:epnpns_concentration_solv_rho} & 0.997 \tnote{d} & 4.06(1)e-2 & -6.39(16)e-4
-      & & & >0.99 & \cite{Hai-Lang-1996} \\
-      %
-      $\permittivity_{r,\text{f}}^c(c)$ & \cref{eq:epnpns_concentration_solv_epsr} & 78.15 & 3.08(0)e1 &
-      1.15(0)e1 & & & & \cite{Buchner-1999,Gavish-2016} \\
-      %
-      $\diffusion_{i}^w(d)$ & \cref{eq:epnpns_distance_d} & & 6.2 & 0.01 & & & &
-      \cite{Makarov-1998,Simakov-2010,Pederson-2015} \\
-      %
-      $\mobility_{i}^w(d)$ & \cref{eq:epnpns_distance_d} & & 6.2 & 0.01 & & & &
-      \cite{Makarov-1998,Simakov-2010,Pederson-2015} \\
-      %
-      $\viscosity^w(d)$ & \cref{eq:epnpns_distance_eta} & & 3.36(23) & 1.47(23)e-1 & & & 0.97 &
-      \cite{Pronk-2014} \\
-      \bottomrule
-    \end{tabularx}
-    %
-    \begin{tablenotes}
-      \item[a] Unit and scaling: \SI{e-9}{\square\meter\per\second}
-      \item[b] Unit and scaling: \SI{e-8}{\square\meter\per\second\per\volt}
-      \item[c] Unit and scaling: \SI{e-4}{\pascal\second}
-      \item[d] Unit and scaling: \SI{e3}{\kilo\gram\per\cubic\meter}
-    \end{tablenotes}
-  \end{threeparttable}
-\end{landscape}
 %
 
 
@@ -861,6 +795,7 @@ developed by Gavish \etal{}~\cite{Gavish-2016}
               - \left( 1 - \dfrac{P_1}{P_0}\right)
               L \left( \dfrac{3 P_2}{P_0 - P_1} \concentration \right)
       \right]
+  \text{ ,}
 \end{align}
 %
 where $L$ is the Langevin function ($L(x) = \coth{(x)} - 1/x$), $P_0$ the value at infinite dilution, $P_1$
@@ -899,6 +834,7 @@ from Makarov \etal{}~\cite{Makarov-1998}. The function is a sigmoidal given by
 %
 \begin{align}\label{eq:epnpns_distance_d}
   X_{i}^w (\walldistance) = 1 - \exp{-P_1 (\walldistance - P_2)}
+  \text{ ,}
 \end{align}
 %
 with $X$ either $\diffusion$ (diffusion) or $\mobility$ (mobility) and $i$ either \Na{} or \Cl{} and $P_1$
@@ -922,7 +858,7 @@ values reported by Wilson \etal{}~\cite{Wilson-2019}.
 %
 
 %
-\begin{figure*}[!t]
+\begin{figure*}[b]
   \centering
 
   %
@@ -961,6 +897,76 @@ values reported by Wilson \etal{}~\cite{Wilson-2019}.
 \end{figure*}
 %
 
+
+%
+\begin{landscape}
+  \begin{threeparttable}[p]
+    \centering
+       \captionsetup{width=18cm}
+    \caption{Overview of the \ce{NaCl} fitting parameters used for interpolation.}
+    \label{tab:corrections_parameters}
+    %
+    \sisetup{inter-unit-product=\ensuremath{{}\cdot{}}}
+    \renewcommand{\arraystretch}{2}
+    %
+    \scriptsize
+    \begin{tabularx}{18cm}{@{}
+            l l S[table-format=1.3] S[table-format=-1.2(2)e-1] S[table-format=-1.2(2)e-1]
+            S[table-format=-1.2(2)e-1] S[table-format=-1.2(2)e-1] S[table-format=>1.2] l @{}}
+      \toprule
+        & & {Inf. dil.} & \multicolumn{4}{c}{Fitting parameters} & & \\
+      \cmidrule(r){3-3} \cmidrule(l){4-7} Property & Eq. & $P_{0}$ & $P_{1}$ & $P_{2}$ & $P_{3}$ & $P_{4}$ &
+      $R^{2}$ & References \\
+      \midrule
+      $\diffusion_{\Na{}}^c(c)$ & \cref{eq:concentration_d_mu_tna} & 1.334 \tnote{a} & 2.02(14)e-1 &
+      -3.05(41)e-1 & 2.19(38)e-1 & -3.13(108)e-2 & >0.99 & \cite{Mills-1989} \\
+      %
+      $\diffusion_{\Cl{}}^c(c)$ & \cref{eq:concentration_d_mu_tna} & 2.032 \tnote{a} & 1.49(30)e-1 &
+      -4.94(904)e-2 & 3.40(826)e-2 & 1.43(230)e-2 & >0.99 & \cite{Mills-1989} \\
+      %
+      $\transportn_{\Na{}}^c(c)$ & \cref{eq:concentration_d_mu_tna} & 0.3963 & 9.38(164)e-2 & 2.86(324)e-3 &
+      -1.88(652)e-2 & 4.51(275)e-3 & 0.98 &
+      \cite{Esteso-1976,Haynes-2017,DellaMonica-1979,Panopoulos-1986,Schonert-2013}\\
+      %
+      $\mobility_{\Na{}}^c(c)$ & \cref{eq:concentration_d_mu_tna} & 5.192 \tnote{b} & 7.91(6)e-1 &
+      -3.53(17)e-1 & 1.46(15)e-1 & 9.23(389)e-3 & >0.99 &
+      \cite{Bianchi-1989,Currie-1960,Goldsack-1976,DellaMonica-1979} \\
+      %
+      $\mobility_{\Cl{}}^c(c)$ & \cref{eq:concentration_d_mu_tna} & 7.909 \tnote{b} & 6.29(6)e-1 &
+      -4.29(17)e-1 & 2.12(14)e-1 & -1.07(37)e-2 & >0.99 &
+      \cite{Bianchi-1989,Currie-1960,Goldsack-1976,DellaMonica-1979} \\
+      %
+      $\viscosity^c(c)$ & \cref{eq:epnpns_concentration_solv_eta} & 0.8904 \tnote{c} & 7.56(27)e-3 &
+      7.77(4)e-2 & 1.19(1)e-2 & 5.95(35)e-4 & >0.99 & \cite{Hai-Lang-1996} \\
+      %
+      $\density^c(c)$ & \cref{eq:epnpns_concentration_solv_rho} & 0.997 \tnote{d} & 4.06(1)e-2 & -6.39(16)e-4
+      & & & >0.99 & \cite{Hai-Lang-1996} \\
+      %
+      $\permittivity_{r,\text{f}}^c(c)$ & \cref{eq:epnpns_concentration_solv_epsr} & 78.15 & 3.08(0)e1 &
+      1.15(0)e1 & & & & \cite{Buchner-1999,Gavish-2016} \\
+      %
+      $\diffusion_{i}^w(d)$ & \cref{eq:epnpns_distance_d} & & 6.2 & 0.01 & & & &
+      \cite{Makarov-1998,Simakov-2010,Pederson-2015} \\
+      %
+      $\mobility_{i}^w(d)$ & \cref{eq:epnpns_distance_d} & & 6.2 & 0.01 & & & &
+      \cite{Makarov-1998,Simakov-2010,Pederson-2015} \\
+      %
+      $\viscosity^w(d)$ & \cref{eq:epnpns_distance_eta} & & 3.36(23) & 1.47(23)e-1 & & & 0.97 &
+      \cite{Pronk-2014} \\
+      \bottomrule
+    \end{tabularx}
+    %
+    \begin{tablenotes}
+      \item[a] Unit and scaling: \SI{e-9}{\square\meter\per\second}
+      \item[b] Unit and scaling: \SI{e-8}{\square\meter\per\second\per\volt}
+      \item[c] Unit and scaling: \SI{e-4}{\pascal\second}
+      \item[d] Unit and scaling: \SI{e3}{\kilo\gram\per\cubic\meter}
+    \end{tablenotes}
+  \end{threeparttable}
+\end{landscape}
+%
+
+
 \subsubsection{Viscosity.}
 %
 Analogously to the diffusivity of ions, the movement of water molecules near a protein wall is also
@@ -969,6 +975,7 @@ we fitted the following logistic curve to the molecular dynamics data from Pronk
 %
 \begin{align}\label{eq:epnpns_distance_eta}
   \viscosity^w (\walldistance) = 1 + \exp{ \left( -P_1 (\walldistance - P_2) \right) }
+  \text{ ,}
 \end{align}
 %
 with $P_1$ and $P_2$ the fitting parameters, representing the slope of the sigmoidal and the offset of the
@@ -981,6 +988,9 @@ in a values of $\viscosity_0 / \viscosity^w (\SI{0}{\nm}) = 0.37$ (\ie~at the pr
 \cref{fig:epnpns_distance_eta}). The relative fitting residuals (\cref{fig:epnpns_distance_eta}, left panel)
 for $\walldistance \ge \mSI{0}{\nm}$ (the utilized portion of the function) are typically
 \SI{<\pm5}{\percent}.
+
+
+
 
 
 \section{Conclusion}
