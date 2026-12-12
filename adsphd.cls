@@ -176,12 +176,14 @@
   \DisableKeyvalOption[action=warning,package=adsphd]{adsphd}{bleed}
   \DisableKeyvalOption[action=warning,package=adsphd]{adsphd}{epub}
 
+  \ifdefined\thesisversion\edef\adsphd@versionaskeyword{, v\thesisversion}%
+  \else\def\adsphd@versionaskeyword{}\fi
   \ifadsphd@nohyperref\else
     \hypersetup{%
       pdfauthor={\@authorf~\@authorl},%
       pdftitle={\@title},%
       pdfsubject={\@title},%
-      pdfkeywords={phd, thesis, dissertation, doctoraat, kuleuven, \@authorf~\@authorl\gitaskeyword}%
+      pdfkeywords={phd, thesis, dissertation, doctoraat, kuleuven, \@authorf~\@authorl\adsphd@versionaskeyword\gitaskeyword}%
     }
   \fi
 
@@ -1754,7 +1756,8 @@ the Research Foundation---Flanders (FWO) and the Flemish Government, department 
 
 \bigskip
 {\scriptsize\sffamily{\setlength{\parindent}{0ex}\copyright{}~\@copyyear~KU Leuven -- \@faculty \\
-Uitgegeven in eigen beheer, \@authorf~\@authorl, \@address, \@addresspc{} (Belgium)}
+Uitgegeven in eigen beheer, \@authorf~\@authorl, \@address, \@addresspc{} (Belgium)\ifdefined\thesisversion \\
+Version~\thesisversion\fi}
 
 \bigskip
 \selectlanguage{dutch}
