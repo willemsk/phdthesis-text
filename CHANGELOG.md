@@ -35,12 +35,12 @@ First public release on GitHub. Fixed a few typos in the abstract and reduced th
 
 ## v1.2 (2020-12-17)
 
-Final print version for the public defence (defended on 8 January 2021).
+Final printed version, for the public defence (defended on 8 January 2021).
 
-## v1.1
+## v1.1 (2020-12-14)
 
-Preprint version (`releases/thesis_v1.1_preprint.pdf`). Not tagged.
+Preprint draft.
 
 ## v1.0 (2020-10-25)
 
-Version submitted to the jury.
+First release to the jury.

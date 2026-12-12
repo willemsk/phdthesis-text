@@ -59,7 +59,7 @@ jobs:
           set -euo pipefail
           api="$GITHUB_API_URL/repos/$GITHUB_REPOSITORY"
           auth=(-H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json")
-          asset="thesis_${TAG}.pdf"
+          asset="phd-thesis-kherim-willems-${TAG}.pdf"
           cp thesis.pdf "$asset"
 
           # Reuse the release on a re-run; otherwise create it.
