@@ -43,3 +43,4 @@ VERSION
 
 .vscode
 extract/*
+/build/

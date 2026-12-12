@@ -3,7 +3,9 @@
 #
 # Runner: set the repository variable RELEASE_RUNS_ON to a JSON runner label or list,
 # e.g. '["self-hosted", "linux"]'. Without it, the job asks for "ubuntu-latest".
-# The runner must be able to run Docker containers.
+# The runner must be able to run Docker containers. Without a runner, set the repository
+# variable RELEASE_IN_CI to 'false' (tag pushes then skip this job) and release with
+# tools/release.sh from the command line instead.
 name: Release
 
 on:
@@ -24,6 +26,7 @@ concurrency:
 
 jobs:
   release:
+    if: vars.RELEASE_IN_CI != 'false'
     runs-on: ${{ fromJSON(vars.RELEASE_RUNS_ON || '"ubuntu-latest"') }}
     container: texlive/texlive:TL2025-historic
     env:
@@ -41,19 +44,9 @@ jobs:
           fetch-depth: 0
 
       - name: Check the tag against version.tex and CHANGELOG.md
-        shell: bash
         run: |
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
-          version=$(sed -n 's/.*\\newcommand{\\thesisversion}{\([^}]*\)}.*/\1/p' version.tex)
-          if [ "v$version" != "$TAG" ]; then
-            echo "::error file=version.tex::\\thesisversion is '$version' but the tag is '$TAG'"; exit 1
-          fi
-          # Release notes: the CHANGELOG.md section of this version, without its heading.
-          awk -v h="## $TAG" 'index($0, h) == 1 && (length($0) == length(h) || substr($0, length(h) + 1, 1) == " ") {on=1; next}
-                              on && /^## / {exit} on {print}' CHANGELOG.md > notes.md
-          if ! grep -q '[^[:space:]]' notes.md; then
-            echo "::error file=CHANGELOG.md::no '## $TAG' section"; exit 1
-          fi
+          tools/release-notes.sh "$TAG" > notes.md
 
       - name: Build the PDF
         run: tools/build.sh
