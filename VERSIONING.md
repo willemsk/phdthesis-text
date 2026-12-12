@@ -17,8 +17,33 @@ Rules:
 1. Bump `\thesisversion` in the same pull request as the change, using the highest part that the change needs.
    A pull request that contains both factual corrections and language fixes is a MINOR bump.
 2. Add an entry to [`CHANGELOG.md`](CHANGELOG.md), with the date left as *unreleased* until the tag is made.
-3. After merging to `main`, tag the merge commit (`git tag -a vX.Y.Z`), push the tag, and publish a GitHub
-   release with the PDF. Then update the release link in the README.
+3. After merging to `main`, tag the merge commit and push the tag. The release workflow does the rest (see
+   below). Then update the release link in the README.
 4. Changes that do not touch the PDF (`README.md`, `writing-style/`, build scripts) do not bump the version.
 
 Tags before `v1.5.0` used two parts (`v1.0` to `v1.4`). Read them as `vX.Y.0`.
+
+## Releasing
+
+```bash
+git tag -a v1.5.0 -m v1.5.0 && git push imec v1.5.0
+```
+
+Pushing a `vX.Y.Z` tag starts [`.github/workflows/release.yml`](.github/workflows/release.yml), which:
+
+1. stops if the tag does not match `\thesisversion` or if `CHANGELOG.md` has no `## vX.Y.Z` section;
+2. builds the PDF with [`tools/build.sh`](tools/build.sh) in the pinned `texlive/texlive:TL2025-historic` image;
+3. creates the GitHub release, with the changelog section as notes, and attaches `thesis_vX.Y.Z.pdf`.
+
+To rebuild an existing release, run the workflow by hand (*Actions → Release → Run workflow*) with the tag. A
+re-run replaces the PDF and keeps the release.
+
+The job needs a runner that can run Docker containers. It asks for `ubuntu-latest` by default. If the host has
+no such runner (on GitHub Enterprise Server), set the repository variable `RELEASE_RUNS_ON` to the runner
+labels as JSON, for example `["self-hosted", "linux"]`.
+
+To build the same PDF locally:
+
+```bash
+docker run --rm -v "$PWD":/work -w /work texlive/texlive:TL2025-historic tools/build.sh
+```
