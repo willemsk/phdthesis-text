@@ -1,7 +1,8 @@
 # Thesis review: things I did not change
 
-The copy edit changed language only. While reading, the editors found these possible content slips,
-which you should judge yourself. Line numbers refer to the edited files.
+The copy edit changed language only. While reading, the editors found these possible content slips.
+All of them were reviewed with the author on 12 December 2026; see **Resolution** at the end. Line numbers
+refer to the files before that review.
 
 ## Likely factual or notation errors
 
@@ -79,3 +80,76 @@ which you should judge yourself. Line numbers refer to the edited files.
 | `conclusion.tex:304` | Unbalanced 'not only ... but'; left because the fix needs restructuring. |
 | `preface.tex:67` | Dutch typo: 'met' should probably be 'me'. Not edited (Dutch). |
 | `preface.tex:82` | Dutch: stray 'mijn' (or should read 'mijn vrienden'). Not edited (Dutch). |
+
+## Resolution
+
+Reviewed one by one with the author. All changes are in the follow-up commit.
+
+### Factual and notation fixes
+
+| Where | Decision |
+|---|---|
+| nanopores 741 | "insertion of the β-tongue, now refolded into a helix-turn-helix (α-tongue), into the lipid bilayer" |
+| nanopores 736 | Phe191 → Phe190 (matches L808) |
+| nanopores 2408 | Ensembles swapped: energy → microcanonical (NVE), temperature → canonical (NVT) |
+| electrostatics 843 | PlyAB-R capture: cis at positive, trans at negative bias |
+| electrostatics 838 | E261R added to the PlyAB-R mutation list |
+| electrostatics 1161 | "bulkier than glutamate" → "aspartate" (D10R) |
+| electrostatics 1272 | 85 Å panel → "right" |
+| electrostatics 1331 | ReFraC barrier 15 → 14 kT |
+| electrostatics 1623 | trans-exit maximum at z = 65 Å (was 200 Å) |
+| electrostatics 1661/1663 | "downwards motion" (stray "up" removed); "energy drop from ≈60 kT (AS and R) to ≈40 kT"; the ≈10 kT comparison with RR56 at L1625 kept |
+| electrostatics 1849 | angular row uses φ |
+| electrostatics 1897 | minus sign added to the Boltzmann exponent |
+| electrostatics 1939 | pH range 7.5 → 4.5 |
+| trapping 290 | "turnover time of ≈0.08 s (k_cat ≈ 12 s⁻¹)" |
+| trapping 698–702 | usable variants are DHFR4O2, 6O2, 7O2 (per tab:nadph_rates) |
+| trapping 414, 1327 | body bead charge per variant: WT −1.4286 e, O1 −1.7143 e, O2 −1.8571 e |
+| trapping 1434 | log(Δx_trans/Δx_cis) |
+| trapping 1181 | \Vt → \kbt\per\ec (same unit, consistent typesetting) |
+| trapping appendix 47 | f(t) = k e^{−kt} |
+| trapping appendix 1395 | second definition is k_on |
+| epnpns 643–988 | residuals are in the right panels; two references now point to figures; \percent fixed |
+| epnpns 709, table note c | viscosity cap 1.75e-3 Pa s; note c scaling 10⁻³ Pa s |
+| epnpns 467–468 | mobilities 5.192e-8 and 7.909e-8 m² s⁻¹ V⁻¹ |
+| epnpns 835 | wall function uses (d + P₂); text explains that Simakov's original form is negative within P₂ of the wall |
+| transport 281 | frames every 100 ps |
+| transport 956 | regions "PB and PS" to match the quantities |
+| transport 1043 | −1.85 < z < 1.6 nm |
+| transport 1208 | lower Na⁺ concentration at negative voltages |
+| transport 1614 | \ce{Ni-NTA} |
+
+### Queries
+
+| Where | Decision |
+|---|---|
+| nanopores 157 | "…may be difficult" (repeated verb removed) |
+| nanopores 660 | D45 → Asp45 |
+| nanopores 733/792 | body text lists αA1, αA2, αB, αC and αF |
+| nanopores 1824 | "identity tensor" |
+| nanopores 2514 | "A set of equations … is" |
+| nanopores 2639 | trailing comma removed from \cite |
+| electrostatics 151 | "PlyAB-E2 and PlyAB-R have oppositely charged constrictions" |
+| electrostatics 242 | "water-soluble and pore forms of both" |
+| trapping 245 | "described by two cylinders stacked on top of each other, a large (…) and a small (…) one" |
+| trapping 429 | energy profile of DHFR4S |
+| trapping 936, 939 | \gls{apbs}; redundant "about" removed |
+| trapping appendix 27 | "kinetic information" |
+| trapping appendix 87 | no change: \rate is defined as k |
+| trapping appendix 248 | "the rate k_ℓm is included in the amplitude to keep the analogy with…" |
+| trapping appendix 534 | "force exerted on the molecule by the electro-osmotic flow" |
+| trapping appendix 1030 | caption cites eq:double_barrier_complex |
+| trapping appendix 1162, 1211, 1394 | \SI spacing tidied; mutant list restructured; "histograms" |
+| epnpns 665 and thesis-wide | all 8 "between \SIrange" now read "between … and …" |
+| epnpns 675 | Faraday constant 96485.33 |
+| epnpns appendix 29 | \cref{ch:epnpns,ch:transport} |
+| transport 392/418 | smearing factors σ_ρ = 0.93 and σ_q = 0.5 |
+| transport 770 | "close to the average of" |
+| transport 867 | "rise by nearly an order of magnitude" |
+| transport 1382 | \pav{\Qion}{\text{PS}} |
+| transport appendix 167 | stray ")" removed |
+| conclusion 185 | "This is an important step" |
+| conclusion 225 and thesis-wide | compound modifiers hyphenated: double-barrier, single-barrier, double-energy-barrier (35 lines) |
+| conclusion 304 | "relevant not only for biological nanopores, but even more so for…" |
+| conclusion 338 | "simulant" kept (deliberate) |
+| preface 67, 82 | Dutch: "het me wel"; "nog steeds mijn vrienden" |

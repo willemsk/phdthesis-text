@@ -154,8 +154,8 @@ but rather to its concentration. The reason is that, for the duration of at leas
 detection volume may contain only a single molecule (and the same one at that). For example, the
 inter-molecular distances inside solutions with analyte concentrations of \SI{1}{\nM}, \SI{1}{\uM}, and
 \SI{1}{\mM} are, on average, \SIlist{1500;150;15}{\nm}, respectively. Hence, achieving the small sensing
-volumes required for physiologically relevant concentrations (\si{\uM} to \si{\mM}) may be difficult to
-achieve~\cite{Zhu-2012}. 
+volumes required for physiologically relevant concentrations (\si{\uM} to \si{\mM}) may be
+difficult~\cite{Zhu-2012}. 
 
 
 \subsection{Fluorescence spectroscopy}
@@ -657,7 +657,7 @@ and enthalpic means, as in the final heptameric pore each protomer buries approx
 its solvent-accessible area, establishes 850 van der Waals contacts, and forms 120 salt bridges and hydrogen
 bonds~\cite{Song-1996}. The prepore-to-pore transition is initiated by the destabilization of the prestem due to
 steric hindrance with its own N-latch and the neighboring prestem~\cite{Sugawara-2015}. Specifically, residues
-Asp13--Gly15 of the N-latch compete with residue Tyr118 of the prestem for binding to D45 in the cap domain,
+Asp13--Gly15 of the N-latch compete with residue Tyr118 of the prestem for binding to Asp45 in the cap domain,
 which causes all the prestem regions to release from their respective cores and assemble into the final stem
 domain. This is likely to be a two-step process, in which first the extramembrane part of the \tb-barrel is
 formed, followed by the transmembrane section~\cite{Sugawara-2015}.
@@ -733,13 +733,13 @@ formed, followed by the transmembrane section~\cite{Sugawara-2015}.
   bundle of \ta-helices (\ta A1, \ta A2, \ta B, \ta C, \ta F), onto which a hydrophobic \tb-tongue
   motif---flanked by two short \ta-helices (\ta D and \ta E)---and a C-terminal \ta-helix (\ta G) are packed.
   The two glycine residues in the \tb-tongue confer a high degree of flexibility on it, while the removal of
-  Phe191 from its hydrophobic pocket triggers pore formation.
+  Phe190 from its hydrophobic pocket triggers pore formation.
   %
   (\subref{fig:nanopores_clya_protomer})
   %
   A single \gls{clya} protomer (\pdbid{6MRT}~\cite{Peng-2019}), with the same coloring as the monomer, showing
-  the insertion of the \ta-tongue into the lipid bilayer and the near \SI{14}{\nm} conformational change
-  required for the \ta A1 helix to form the transmembrane part of the pore.
+  the insertion of the \tb-tongue, now refolded into a helix-turn-helix (\ta-tongue), into the lipid bilayer
+  and the near \SI{14}{\nm} conformational change required for the \ta A1 helix to form the transmembrane part of the pore.
   %
   All images were prepared and rendered using \gls{vmd}~\cite{Humphrey-1996,Stone-1998}.
   }\label{fig:nanopores_clya}
@@ -789,8 +789,8 @@ structures of Type II and III pores using \gls{cryo-em}.
 %
 
 The water-soluble \gls{clya} monomer (\cref{fig:nanopores_clya_monomer}) consists of predominantly
-\ta-helices, with the core of the protein formed by a bundle of four long \ta-helices (\ta A, \ta B, \ta C and
-\ta F). Packed at the top and bottom of this bundle are, respectively, the C-terminal helix (\ta G) and a
+\ta-helices, with the core of the protein formed by a bundle of long \ta-helices (\ta A1, \ta A2, \ta B, \ta C
+and \ta F). Packed at the top and bottom of this bundle are, respectively, the C-terminal helix (\ta G) and a
 hydrophobic \tb-hairpin motif flanked by two short \ta-helices (\ta{}D and
 \ta{}E)~\cite{Wallace-2000,Mueller-2009}. Comparing this structure to that of the protomer
 (\cref{fig:nanopores_clya_protomer}) reveals that while three of the core helices are merely straightened and
@@ -1821,7 +1821,7 @@ where
 \end{equation}
 %
 with $\permittivity$ the permittivity, $\efield$ the electric field vector, $\normvec$ the normal vector of
-the surface, and $\identity$ the identity tensor vector. Note that the full expression of
+the surface, and $\identity$ the identity tensor. Note that the full expression of
 $\maxwellstresstensorvec$ should include several magnetic field terms, but since magnetism does not (yet?)
 contribute significantly to the force landscape within nanopores, these are set to zero. Because
 \cref{eq:nanopores_electric_force} makes no assumptions regarding the shape of the electric field or particle,
@@ -2405,8 +2405,8 @@ involving proteins, nucleic acids, and ions, the {AMBER}~\cite{Ponder-2003}, {CH
 {GROMOS}~\cite{Oostenbrink-2004} force fields are the most widely used.
 
 Depending on whether one chooses to keep the total energy or the temperature of the system constant, the
-time-average of the \gls{md} trajectory will correspond to the canonical (\gls{nvt}: number,
-volume, and temperature), or microcanonical (\gls{nve}: number, volume, and energy) ensemble, respectively. The
+time-average of the \gls{md} trajectory will correspond to the microcanonical (\gls{nve}: number,
+volume, and energy), or canonical (\gls{nvt}: number, volume, and temperature) ensemble, respectively. The
 velocity-Verlet algorithm is one of the most well-known approaches for \gls{nve} \gls{md} simulations, as it
 conserves the total energy of the system with a high degree of accuracy~\cite{Swope-1982}. In contrast,
 \gls{nvt} simulations mandate the addition or removal of energy from the system to keep the temperature fixed.
@@ -2511,7 +2511,7 @@ electrolytes: the \glsfirst{pbe} (see~\cref{eq:nanopores_pbe}). Whereas \gls{pb}
 approximation for electrostatics at equilibrium, it contains no terms that consider the dynamics of a system
 (\eg~diffusion coefficients), making it incapable of modeling nonequilibrium processes, such as the flux of
 ions, water, or analyte molecules through a nanopore under an applied bias voltage. A set of equations that
-can tackle this problem are the \gls{npe}, a mass conservation equation that extends Fick's law of diffusion
+can tackle this problem is the \gls{npe}, a mass conservation equation that extends Fick's law of diffusion
 with electrostatic and convective forces, in combination with \gls{pe} to model the electrostatics, and the
 \gls{nse} to compute the fluid velocity and pressure distribution. When properly coupled, the \gls{pnp-nse}
 provide a self-consistent framework with which one can model the transport of ions and water through
@@ -2636,7 +2636,7 @@ However, despite the widespread use of continuum transport models, their ability
 ionic currents---in their unmodified form---is typically poor~\cite{Corry-2000,Collins-2012}. To remedy this,
 researchers have sought ways to mitigate the shortcomings of {PNP}(-{NS}) theory by including steric
 ion-ion interactions~\cite{Kilic-2007,Lu-2011,Liu-2020}, the non-uniform spatial distribution of the
-diffusivities~\cite{Cozmuta-2005,Furini-2006,Simakov-2010,}, and the concentration dependencies of electrolyte
+diffusivities~\cite{Cozmuta-2005,Furini-2006,Simakov-2010}, and the concentration dependencies of electrolyte
 properties~\cite{Baldessari-2008-1,Burger-2012,Chen-2016}. Such corrections can be based on theory,
 experiment, or extracted from other simulations (\eg~\gls{md}). Conversely, the field distributions (electric
 field and electro-osmotic flow) can also be used as input for \gls{bd} simulations to stochastically map

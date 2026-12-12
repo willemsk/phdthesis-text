@@ -327,7 +327,7 @@ was implemented self-consistently by replacing $\diffusion_{i}$ and $\mobility_{
 %
 where $\diffusion_{i}^0$ and $\mobility_{i}^0$ represent the values at infinite dilution. The concentration-dependent
 factors $\diffusion_{i}^c(\avionconc)$ and $\mobility_{i}^c(\avionconc)$ are empirical functions
-fitted to experimental data (between \SIrange{0}{5}{\Molar} \ce{NaCl}) of the ion self-diffusion
+fitted to experimental data (between \SIrange[range-phrase={ and }]{0}{5}{\Molar} \ce{NaCl}) of the ion self-diffusion
 coefficients~\cite{Mills-1989} (\cref{eq:concentration_d_mu_tna,fig:epnpns_concentration_d}) and the
 electrophoretic mobilities~\cite{Bianchi-1989,Currie-1960,Goldsack-1976,DellaMonica-1979}
 (\cref{eq:concentration_d_mu_tna,fig:epnpns_concentration_mu}), respectively. Likewise, the factors
@@ -464,8 +464,8 @@ $\mobility_{i}^w=1$, $\viscosity^w=1$).
           \cite{Makarov-1998,Simakov-2010} \vspace{0.25cm} \vspace{0.5cm} \\
       
       \multirow{4}{1.5cm}{Ion electro\hyp{}phoretic mobility} & $\mobility_{\Na}^0$ &
-        \SI{5.192e-4}{\square\meter\per\second\per\volt} & \cite{Bianchi-1989} \\
-        & $\mobility_{\Cl}^0$ & \SI{7.909e-4}{\square\meter\per\second\per\volt} & \cite{Bianchi-1989} \\
+        \SI{5.192e-8}{\square\meter\per\second\per\volt} & \cite{Bianchi-1989} \\
+        & $\mobility_{\Cl}^0$ & \SI{7.909e-8}{\square\meter\per\second\per\volt} & \cite{Bianchi-1989} \\
         & $\mobility_{i}^c(\dconc)$ & $\left( 1 + P_1\dconc^{0.5} + P_2\dconc + P_3\dconc^{1.5} + P_4\dconc^2
           \right)^{-1}$ & This work \\
         & $\mobility_{i}^w(\dwall)$ & $1-\exp{\left(-P_1(\dwall+P_2)\right)}$ &
@@ -640,9 +640,9 @@ The data for the fitting of the self-diffusion coefficients of the \Na{} ($\diff
 \cref{fig:epnpns_concentration_d_sodium}) and \Cl{} ($\diffusion_{\Cl}^c (c)$,
 \cref{fig:epnpns_concentration_d_chloride}) ranged from \SIrange{0}{4}{\Molar} and was taken from the
 compilation of Mills~\cite{Mills-1989}. Fitting of \cref{eq:concentration_d_mu_tna} yielded relative residuals
-\SI{<\pm2}{\percent} (\cref{fig:epnpns_concentration_d}, left panels), indicating an excellent representation
+\SI{<\pm2}{\percent} (\cref{fig:epnpns_concentration_d}, right panels), indicating an excellent representation
 of the data. Because no experimental data were available beyond \SI{4}{\Molar}, the diffusivities between
-\SIrange{4}{5.3}{\Molar} had to be extrapolated, whereas for simulated concentrations \SI{>5.3}{\Molar}, their
+\SIrange[range-phrase={ and }]{4}{5.3}{\Molar} had to be extrapolated, whereas for simulated concentrations \SI{>5.3}{\Molar}, their
 respective values at \SI{5.3}{\Molar} were used (\ie~$\diffusion_{\Na} (c > \mSI{5.3}{\Molar}) =
 \mSI{0.81e-9}{\meter\squared\per\second}$, $\diffusion_{\Cl} (c > \mSI{5.3}{\Molar}) =
 \mSI{1.07e-9}{\meter\squared\per\second}$).
@@ -654,7 +654,7 @@ The literature data for the concentration dependency of the \Na{} transport numb
 sources~\cite{Esteso-1976,Haynes-2017,DellaMonica-1979,Panopoulos-1986,Schonert-2013} and spanned the entire
 experimentally accessible \ce{NaCl} concentration range (\SIrange{0}{5.3}{\Molar}). After fitting
 \cref{eq:concentration_d_mu_tna}, we found most relative fitting residuals to be \SI{<\pm1}{\percent}
-(\cref{fig:epnpns_concentration_mu_tsodium}, left panel).
+(\cref{fig:epnpns_concentration_mu_tsodium}, right panel).
 
 \paragraph{Ion electrophoretic mobilities.}
 %
@@ -662,7 +662,7 @@ The individual data for concentration-dependent ionic mobilities of \Na{} ($\mob
 \cref{fig:epnpns_concentration_mu_sodium}) and \Cl{} ($\mobility^c_{\Cl}$,
 \cref{fig:epnpns_concentration_mu_chloride}) were calculated from literature
 values~\cite{Bianchi-1989,Currie-1960,Goldsack-1976,DellaMonica-1979} of the salt's molar conductivity
-$\molarconductivity$ (between~\SIrange{0}{5}{\Molar}) using~\cite{ContrerasAburto-2013-1}
+$\molarconductivity$ (between~\SIrange[range-phrase={ and }]{0}{5}{\Molar}) using~\cite{ContrerasAburto-2013-1}
 %
 \begin{align}\label{eq:conductivity-to-mobility}
   \mobility_{i}(\concentration) = \frac{\specmolarconductivity_{i}(\concentration)}{\chargen_{i}\faraday}
@@ -672,7 +672,7 @@ $\molarconductivity$ (between~\SIrange{0}{5}{\Molar}) using~\cite{ContrerasAburt
 \end{align}
 %
 where $\specmolarconductivity_{i}(\concentration)$ is the specific molar conductivity of ion $i$, and
-$\faraday$ the Faraday constant (\SI{96485}{\coulomb\per\mole}). The transport number for \Na{} was already
+$\faraday$ the Faraday constant (\SI{96485.33}{\coulomb\per\mole}). The transport number for \Na{} was already
 computed in the previous paragraph, and the one for \Cl{} is given by $\transportn_{\Cl}^c (c) = 1 -
 \transportn_{\Na}^c (c)$. \Cref{eq:concentration_d_mu_tna} was fitted to both data sets individually, and the
 relative residuals were found to be \SI{<\pm0.5}{\percent}. Mobilities for simulated concentrations between
@@ -704,9 +704,9 @@ parameters. Experimental data for the parameterization of \cref{eq:epnpns_concen
 single literature source~\cite{Hai-Lang-1996} and cover the entire concentration range
 (\SIrange{0}{5.3}{\Molar}). The resulting fit to these data, yielding $\viscosity^c (\concentration)$, is shown
 in~\cref{fig:epnpns_concentration_solv_eta}. Relative fitting residuals were found to be very low
-(\SI{<\pm0.05}{\percent}, \cref{eq:epnpns_concentration_solv_eta}, left panel). As with the previous
+(\SI{<\pm0.05}{\percent}, \cref{fig:epnpns_concentration_solv_eta}, right panel). As with the previous
 parameters, viscosities for concentrations above the saturation concentration were capped to their values at
-\SI{5.3}{\Molar} (\ie~$\viscosity (c > \mSI{5.3}{\Molar}) = \mSI{1.75e-4}{\pascal\second}$).
+\SI{5.3}{\Molar} (\ie~$\viscosity (c > \mSI{5.3}{\Molar}) = \mSI{1.75e-3}{\pascal\second}$).
 
 %
 \begin{figure*}[p]
@@ -777,7 +777,7 @@ The interpolation function representing the concentration dependency of the elec
 with $P_0$ the value at infinite dilution (fixed during fitting), and $P_1$ and $P_2$ fitting parameters.
 Experimental density data were taken from the same source as the viscosity~\cite{Hai-Lang-1996} and the fit,
 yielding $\density^c (\concentration)$ (\cref{eq:epnpns_concentration_solv_rho}), also showed very low
-relative fitting residuals (\SI{<\pm0.05}{\percent}, \cref{eq:epnpns_concentration_solv_rho}, left panel).
+relative fitting residuals (\SI{<\pm0.05}{\percent}, \cref{fig:epnpns_concentration_solv_rho}, right panel).
 Density values for concentrations above \SI{5.3}{\Molar} were capped as usual (\ie~$\density (c >
 \mSI{5.3}{\Molar}) = \mSI{1.19e3}{\kilo\gram\per\meter\cubed}$).
 
@@ -803,7 +803,7 @@ the limiting permittivity ($\permittivity_{r,ms}$) and $P_2$ the total excess po
 29.50\pm1.32$ and $P_2 = 11.74\pm0.21$), we opted to make use of the parameters given by Gavish for \ce{NaCl}
 at \SI{298.15}{\kelvin} ($P_1 = 30.08$ and $P_2 = 11.5$~\cite{Gavish-2016},
 \cref{fig:epnpns_concentration_solv_epsr}). We found the relative fitting residuals
-(\cref{fig:epnpns_concentration_solv_epsr}, left panel) to be low (\SI{<\pm2}{percent}). Relative
+(\cref{fig:epnpns_concentration_solv_epsr}, right panel) to be low (\SI{<\pm2}{\percent}). Relative
 permittivities for concentrations above saturation were capped as before (\ie~$\relperm (c >
 \mSI{5.3}{\Molar}) = \num{42.12}$).
 
@@ -832,7 +832,7 @@ mobilities was taken from Simakov \etal{}~\cite{Simakov-2010}, who fitted it to 
 from Makarov \etal{}~\cite{Makarov-1998}. The function is a sigmoid given by
 %
 \begin{align}\label{eq:epnpns_distance_d}
-  X_{i}^w (\walldistance) = 1 - \exp{-P_1 (\walldistance - P_2)}
+  X_{i}^w (\walldistance) = 1 - \exp{-P_1 (\walldistance + P_2)}
   \text{ ,}
 \end{align}
 %
@@ -840,20 +840,21 @@ with $X$ either $\diffusion$ (diffusion) or $\mobility$ (mobility) and $i$ eithe
 ($a$) and $P_2$ ($r_0$) the fitting parameters. For $P_1$, we used the value determined by Simakov \etal{}
 (\SI{6.2}{\per\nm}), but for $P_2$ we opted to use a value of \SI{0.01}{\nm} instead of the \SI{0.22}{\nm}
 proposed by Simakov~\cite{Simakov-2010} and further corroborated by Wilson \etal{}~\cite{Wilson-2019}. We
-chose this smaller offset because \cref{eq:epnpns_distance_d} quickly becomes negative beyond the offset
-$P_2$, resulting in nonphysical values. Pederson \etal{} solved this by setting an arbitrary minimum positive
-value for the diffusion coefficient~\cite{Pederson-2015}, but this would result in a `dead' zone of nearly
-\SI{0.2}{\nm} from each wall with a very low diffusivity (\ie~several orders of magnitude below the bulk
-value). This would make the current of a pore with a diameter smaller than \SI{0.5}{\nm} effectively zero,
-which has been shown experimentally not to be the case~\cite{Rigo-2019}. In addition, $P_2$ represents the
-center-to-center distance between the ion and the nearest heavy atom, meaning that approximately half of the
-\SI{0.22}{\nm} would already be inside our geometry (\ie~within the van der Waals radius of the heavy atom),
-and the other half would be inaccessible to ions due to excluded volume effects. Because we are not modeling
-the latter, we opted to assign the full offset given by $P_2$ to the heavy atom, effectively assuming that all
-ion-inaccessible space is already taken into account by our geometry. Our choice of parameters leads to
-values of $X_{i}^w (\mSI{0}{\nm}) = 0.06$ (\ie~at the wall boundary) and $X_{i}^w (\mSI{0.75}{\nm}) = 0.99$
-(\ie~\SI{0.75}{\nm} within the electrolyte, \cref{fig:epnpns_distance_d}), which roughly corresponds to the
-values reported by Wilson \etal{}~\cite{Wilson-2019}.
+chose this smaller offset because, in its original form (\ie~with $\walldistance - P_2$), the function quickly
+becomes negative within a distance $P_2$ of the wall, resulting in nonphysical values. Pederson \etal{} solved
+this by setting an arbitrary minimum positive value for the diffusion coefficient~\cite{Pederson-2015}, but
+this would result in a `dead' zone of nearly \SI{0.2}{\nm} from each wall with a very low diffusivity
+(\ie~several orders of magnitude below the bulk value). This would make the current of a pore with a diameter
+smaller than \SI{0.5}{\nm} effectively zero, which has been shown experimentally not to be the
+case~\cite{Rigo-2019}. In addition, $P_2$ represents the center-to-center distance between the ion and the
+nearest heavy atom, meaning that approximately half of the \SI{0.22}{\nm} would already be inside our geometry
+(\ie~within the van der Waals radius of the heavy atom), and the other half would be inaccessible to ions due
+to excluded volume effects. Because we are not modeling the latter, we opted to assign the full offset given
+by $P_2$ to the heavy atom, effectively assuming that all ion-inaccessible space is already taken into account
+by our geometry. Our choice of parameters leads to values of $X_{i}^w (\mSI{0}{\nm}) = 0.06$ (\ie~at the wall
+boundary) and $X_{i}^w (\mSI{0.75}{\nm}) = 0.99$ (\ie~\SI{0.75}{\nm} within the electrolyte,
+\cref{fig:epnpns_distance_d}), which roughly corresponds to the values reported by Wilson
+\etal{}~\cite{Wilson-2019}.
 %
 
 %
@@ -959,7 +960,7 @@ values reported by Wilson \etal{}~\cite{Wilson-2019}.
     \begin{tablenotes}
       \item[a] Unit and scaling: \SI{e-9}{\square\meter\per\second}
       \item[b] Unit and scaling: \SI{e-8}{\square\meter\per\second\per\volt}
-      \item[c] Unit and scaling: \SI{e-4}{\pascal\second}
+      \item[c] Unit and scaling: \SI{e-3}{\pascal\second}
       \item[d] Unit and scaling: \SI{e3}{\kilo\gram\per\cubic\meter}
     \end{tablenotes}
   \end{threeparttable}
@@ -985,7 +986,7 @@ wall for each protein, regardless of its size. Additionally, we normalized and i
 viscosities ($\viscosity_0 / \viscosity^w$), allowing us to fit values between 0 and 1. Our parameters result
 in values of $\viscosity_0 / \viscosity^w (\SI{0}{\nm}) = 0.37$ (\ie~at the protein wall) and $\viscosity_0
 / \viscosity^w (\SI{1.45}{\nm}) = 0.99$ (\ie~\SI{1.45}{\nm} within the electrolyte,
-\cref{fig:epnpns_distance_eta}). The relative fitting residuals (\cref{fig:epnpns_distance_eta}, left panel)
+\cref{fig:epnpns_distance_eta}). The relative fitting residuals (\cref{fig:epnpns_distance_eta}, right panel)
 for $\walldistance \ge \mSI{0}{\nm}$ (the utilized portion of the function) are typically
 \SI{<\pm5}{\percent}.
 

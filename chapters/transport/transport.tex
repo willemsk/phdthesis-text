@@ -278,7 +278,7 @@ original positions in the crystal structure with a spring constant of \SI{695}{\
 the conformational landscape of all the \gls{clya} side chains without disrupting the overall structure of the
 pore and to generate a well-averaged geometry and charge distribution. The analyses in the next sections were
 performed with 50 sets of atomic coordinates---extracted from the final \SI{5}{\ns} of the coordinates of the
-\gls{md} production run (\ie~every \SI{100}{\fs})---and aligned by minimizing the \gls{rmsd} between their
+\gls{md} production run (\ie~every \SI{100}{\ps})---and aligned by minimizing the \gls{rmsd} between their
 backbone atoms (\gls{vmd}'s \code{RMSD tool}~\cite{Humphrey-1996}).
 
 \subsubsection{Side-chain B-factors.}
@@ -377,7 +377,7 @@ resolution grid using the Gaussian function~\cite{Li-2013}
 %
 \begin{align}\label{eq:denspore}
   \rho_\text{mol} = 1 - \displaystyle\prod_{i} \left[ 1 - 
-    \exp{\left(-\dfrac{d_i^2}{(\stdev\atomradius_{i})^2}\right)} \right]
+    \exp{\left(-\dfrac{d_i^2}{(\stdev_{\rho}\atomradius_{i})^2}\right)} \right]
     \text{ ,}
 \end{align}
 %
@@ -389,7 +389,7 @@ with
 \end{align}
 %
 where for each atom $i$, $R_i$ is its Van der Waals radius, $d_i$ is the distance of grid coordinates $(x, y,
-z)$ from the atom center $(x_i, y_i, z_i)$ and $\stdev = 0.93$ is a width factor. After averaging all 50
+z)$ from the atom center $(x_i, y_i, z_i)$ and $\stdev_{\rho} = 0.93$ is a width factor. After averaging all 50
 density maps in 3D, the resulting map was then radially averaged along the $z$-axis, relative to the center of
 the pore, to obtain a 2D-axisymmetric density map. The contour line at \SI{25}{\percent} density was used as
 the nanopore simulation geometry, after the manual removal of overlapping and superfluous vertices to improve
@@ -410,12 +410,12 @@ distribution of the space charge density of each atom $i$ around its respective 
 $(r_i,z_i)$ such that
 %
 \begin{align}\label{eq:scdpore}
-  \scdpore(r,z) = \dsum_{i} \dfrac{\ec\partialcharge_{i}}{\pi(\stdev\atomradius_{i})^2}
-            \exp{\left(-\dfrac{(r-r_i)^2 + (z-z_i)^2}{(\stdev\atomradius_{i})^2}\right)}
+  \scdpore(r,z) = \dsum_{i} \dfrac{\ec\partialcharge_{i}}{\pi(\stdev_{q}\atomradius_{i})^2}
+            \exp{\left(-\dfrac{(r-r_i)^2 + (z-z_i)^2}{(\stdev_{q}\atomradius_{i})^2}\right)}
   \text{ ,}
 \end{align}
 %
-where $\atomradius_{i}$ is the atom radius, $\sigma = 0.5$ is the sharpness factor and $\ec$ is the
+where $\atomradius_{i}$ is the atom radius, $\stdev_{q} = 0.5$ is the sharpness factor and $\ec$ is the
 elementary charge. To embed $\scdpore$ with sufficient detail, yet efficiently, into a numeric solver, the
 spatial coordinates were discretized with a grid spacing of \SI{0.005}{\nm} in the domain of $\scdpore$ and
 precomputed values were used during the solver runtime. All partial charges (at \pH{7.5}) and radii were taken
@@ -768,7 +768,7 @@ reach a selectivity of $\tna \approx 0.9$, the salt concentration must fall to \
 \SI{+150}{\mV}, but only to \SI{0.125}{\Molar} at \SI{-150}{\mV}.
 
 Using the reversal potential method, Franceschini \etal{}~\cite{Franceschini-2016} found \gls{clya}'s ion
-selectivity to be $\tna=0.66$ ($\pna=1.9$). This corresponds well to the average between the \cisi{}
+selectivity to be $\tna=0.66$ ($\pna=1.9$). This is close to the average of the \cisi{}
 ($\cbulk=\mSI{1}{\Molar}$, $\tna=0.57$, $\pna=1.3$) and \transi{} ($\cbulk=\mSI{0.15}{\Molar}$, $\tna=0.84$,
 $\pna=5.4$) reservoir concentrations used in their experiment. Therefore, this suggests that although
 measuring the reversal potential gives valuable insights into the selectivity of ion channels and small
@@ -865,7 +865,7 @@ the overall availability of ions improves and the extreme concentration differen
 bulk are no longer required to offset the fixed charges lining \gls{clya}'s interior walls. For example,
 increasing the reservoir concentration at equilibrium ($\vbias = \mSI{0}{\mV}$) from
 \SIrange{0.005}{0.05}{\Molar} causes $\pavNa$ to fall an order of magnitude (\numrange{34}{4.4}) and $\pavCl$
-to rise an order of magnitude (\numrange{0.05}{0.31}). Even though at physiological ionic strength ($\cbulk =
+to rise by nearly an order of magnitude (\numrange{0.05}{0.31}). Even though at physiological ionic strength ($\cbulk =
 \mSI{0.15}{\Molar}$) their concentrations still differ significantly from those in the reservoir ($\pavNa =
 2.1$ and $\pavCl = 0.58$), they do approach bulk-like values ($1.14 \ge \pavNa \ge 1$ and $0.89 \le \pavCl \le
 1$) at higher concentrations ($\cbulk \ge \mSI{1}{\Molar}$).
@@ -953,7 +953,7 @@ pore into a `pore surface' (PS) and a `pore bulk' (PB) region. The PB region enc
 at the entry of the pore up until \SI{0.5}{\nm} from the wall ($\walldistance \ge \mSI{0.5}{\nm}$), the
 approximate distance from which the wall begins to exert a significant influence on the properties of the
 electrolyte (\cref{fig:epnpns_distance}). The PS region includes the remaining volume between the PB domain
-and the nanopore wall ($\walldistance < \mSI{0.5}{\nm}$). Integration of $\scdion$ over the PS and PB regions
+and the nanopore wall ($\walldistance < \mSI{0.5}{\nm}$). Integration of $\scdion$ over the PB and PS regions
 yields the average number of mobile charges present inside those locations
 (\cref{fig:transport_charge_total}): $\pav{\Qion}{\text{PB}}$ and $\pav{\Qion}{\text{PS}}$, respectively.
 Although the total number of mobile charges inside the pore, $\pav{\Qion}{\text{PT}} = \pav{\Qion}{\text{PB}}
@@ -1040,7 +1040,7 @@ reservoir but also the significant imbalance between cations and anions~\cite{Wa
     plotted for several key concentrations ($\cbulk = \mSIlist{0.05;0.15;0.5;5}{\Molar}$). Note that even at
     physiological salt concentrations ($\cbulk = \mSI{0.15}{\Molar}$), the negative electrostatic potential
     extends significantly inside the \lumen{} ($\num{1.6} < z < \mSI{12.25}{\nm}$), and even more so inside
-    the \transi{} constriction ($\num{1.85} < z < \mSI{1.6}{\nm}$). For the former, localized influential
+    the \transi{} constriction ($\num{-1.85} < z < \mSI{1.6}{\nm}$). For the former, localized influential
     negative `hotspots' can be found in the middle ($\num{4} < z < \mSI{6}{\nm}$) and at the \cisi{} entry
     ($\num{10} < z < \mSI{12}{\nm}$).
     %
@@ -1205,7 +1205,7 @@ smoother landscape for $\cbulk > \mSI{0.15}{\Molar}$.
 At negative voltages, cations move through the pore from \cisi{} to \transi{}, with a slow and continuous drop
 of the electrostatic energy throughout the \lumen{} of the pore up until the constriction
 (\cref{fig:transport_energy_profiles}, third plot). This results in the efficient removal of cations from the
-pore \lumen{}, and explains the lower \Na{} concentration observed at positive voltages
+pore \lumen{}, and explains the lower \Na{} concentration observed at negative voltages
 (\cref{fig:transport_concentration_average}). To fully exit from the pore, however, cations must overcome a
 large energy barrier, which reduces the nanopore's ability to conduct cations compared to positive potentials
 and hence contributes to the ion current rectification. The situation for anions at negative bias voltages
@@ -1379,7 +1379,7 @@ Such a parabolic profile contrasts with the expected `plug flow' for an \gls{eof
 overlap of the electrical double layer inside the pore and the resulting uniform volume force---analogous to a
 gravity- or pressure-driven Stokes flow. At concentrations higher than \SI{0.5}{\Molar}, however, the
 increasing degree of confinement of the double layer---and its charge---to the nanopore walls
-(see~\cref{fig:transport_charge_total}, $\pav{\Qion}{s}$) results in a flattening of the central maximum and
+(see~\cref{fig:transport_charge_total}, $\pav{\Qion}{\text{PS}}$) results in a flattening of the central maximum and
 hence a plug-flow profile. Interestingly, at very high salt concentrations ($\cbulk \ge \mSI{1}{\Molar}$), the
 velocity profile in the constriction exhibits a dimple at the center of the pore
 (\cref{fig:transport_flow_profiles}). This is the result of a self-induced pressure gradient caused by the
@@ -1549,8 +1549,8 @@ increasing salt concentrations is not taken into account. The influence on the w
 effect from \SI{0.005}{\Molar} (\SI{9}{\percent} decrease) to \SI{1}{\Molar} (\SI{2}{\percent} increase),
 followed by a rapid increase of \SI{82}{\percent} between \SIlist{1;5}{\Molar}
 (\cref{fig:transport_comparison_water}, red curve). This is a direct result of the \SI{15}{\percent} increase
-of the electrolyte viscosity between \SIrange{1}{5}{\Molar}, compared to the mere \SI{5}{\percent} increase
-between \SIrange{0}{1}{\Molar} (\cref{fig:epnpns_concentration_solv_eta}).
+of the electrolyte viscosity between \SIrange[range-phrase={ and }]{1}{5}{\Molar}, compared to the mere \SI{5}{\percent} increase
+between \SIrange[range-phrase={ and }]{0}{1}{\Molar} (\cref{fig:epnpns_concentration_solv_eta}).
 
 %
 \subsubsection{Effect of disabling the steric corrections.}
@@ -1611,7 +1611,7 @@ crucial role in designing the next generation of (biological) nanopore-based bio
 elsewhere~\cite{Soskine-2012,Soskine-2013}. Briefly, \textit{E. cloni} {EXPRESS BL21} (DE3) cells (Lucigen
 Corporation, Middleton, USA) were transformed with a {pT7-SC1} plasmid containing the \gls{clya-as} gene,
 followed by overexpression after induction with \SI{0.5}{\mM} \gls{iptg} (Carl Roth, Karlsruhe, Germany). The
-\gls{clya} monomers were purified using \ce{Ni+}-NTA affinity chromatography and oligomerized by incubation in
+\gls{clya} monomers were purified using \ce{Ni-NTA} affinity chromatography and oligomerized by incubation in
 \SI{0.2}{\percent} \gls{ddm} (Sigma-Aldrich, Zwijndrecht, The Netherlands) for \SI{30}{\minute} at
 \SI{37}{\celsius}. Pure \gls{clya-as} {type I} (12-mer) nanopores were obtained using native \gls{page} on a
 \SIrange[range-phrase = --]{4}{15}{\percent} gradient gel (Bio-Rad, Veenendaal, The Netherlands) and

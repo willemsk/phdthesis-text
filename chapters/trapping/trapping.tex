@@ -140,7 +140,7 @@ on the order of \SIrange{e-6}{e-3}{\second}. These timescales have proven suffic
 information such as protein size, shape, charge, dipole moment, and
 rigidity~\cite{Fologea-2007,Larkin-2014,Waduge-2017,Hu-2018,Houghtaling-2019}, but they are too brief to
 efficiently study the enzymatic cycle of the majority of human enzymes (turnover numbers between
-\SIrange{e-3}{e3}{\per\second}).
+\SIrange[range-phrase={ and }]{e-3}{e3}{\per\second}).
 
 
 %
@@ -240,11 +240,11 @@ N-terminal tag~\cite{Mohammad-2008}.
 
 Previous work in the Maglia group on protein analysis with nanopores was centered around the biological
 nanopore \glsfirst{clya}---a protein with a highly negatively charged interior whose shape can best be
-described by a large (\SI{\approx 5.5}{\nm} diameter, \SI{\approx 10}{\nm} height, \cisi{} \lumen{}) and a
-small (\SI{\approx 3.3}{\nm} diameter, \SI{\approx 4}{\nm} height, \transi{} constriction) cylinder stacked on
-top of each other (\cref{fig:trapping_concept_clya})~\cite{Soskine-2012,Soskine-2013}. Upon capture from the
-\cisi{} side of the pore, certain proteins exhibited exceptionally long dwell times inside \gls{clya} from
-seconds up to tens of
+described by two cylinders stacked on top of each other, a large (\SI{\approx 5.5}{\nm} diameter, \SI{\approx
+10}{\nm} height, \cisi{} \lumen{}) and a small (\SI{\approx 3.3}{\nm} diameter, \SI{\approx 4}{\nm} height,
+\transi{} constriction) one (\cref{fig:trapping_concept_clya})~\cite{Soskine-2012,Soskine-2013}. Upon capture
+from the \cisi{} side of the pore, certain proteins exhibited exceptionally long dwell times inside \gls{clya}
+from seconds up to tens of
 minutes~\cite{Soskine-2012,Soskine-2013,Soskine-Biesemans-2015,Wloka-2017,VanMeervelt-2017,Galenkamp-2018},
 enabling the monitoring of conformational changes~\cite{VanMeervelt-2014, Galenkamp-2018,Biesemans-2015} and
 even of the orientation~\cite{VanMeervelt-2014} of the proteins inside the nanopore. A subset of the
@@ -266,7 +266,7 @@ nanoscale protein electrostatic simulations as a guideline, our results show tha
 \DHFR{4}{S}---a molecule identical to the above-mentioned \DHFRt{} aside from the insertion of a single
 alanine residue in its fusion tag (A174\_A175insA, \cref{fig:trapping_concept_sequence})---inside \gls{clya} can
 be increased by several orders of magnitude by manipulating the distribution of positive and negative charges on
-its surface. To elucidate the physical origin of the trapping mechanism, a double energy barrier model was
+its surface. To elucidate the physical origin of the trapping mechanism, a double-energy-barrier model was
 developed which---by fitting the voltage dependency of the dwell times for various \gls{dhfr} mutants---yields
 direct estimates of the \cisi{} and \transi{} translocation rates and the magnitude of the force exerted by the
 electro-osmotic flow on \gls{dhfr}\@. Our method provides an efficient means to increase the dwell time of the
@@ -287,10 +287,11 @@ other proteins, which we believe holds significant value for single-molecule sen
 
 To effectively study enzymes at the single-molecule level, one must be able to collect a statistically
 significant number (\ie~typically hundreds) of catalytic cycles from the same enzyme. In the case of the
-\textit{E.~coli} \gls{dhfr}, which has a turnover number of \SI{\approx0.08}{\second}~\cite{Kohen-2015}, this
-means that the protein must remain trapped inside the pore for tens of seconds. However, as detailed above,
-such long dwell times were only achieved for \gls{dhfr} by adding a positively charged polypeptide tag to the
-C-terminus of \gls{dhfr}, together with the binding of the negatively charged inhibitor
+\textit{E.~coli} \gls{dhfr}, which has a turnover time of \SI{\approx0.08}{\second} ($k_{\rm{cat}} \approx
+\SI{12}{\per\second}$)~\cite{Kohen-2015}, this means that the protein must remain trapped inside the pore for
+tens of seconds. However, as detailed above, such long dwell times were only achieved for \gls{dhfr} by adding
+a positively charged polypeptide tag to the C-terminus of \gls{dhfr}, together with the binding of the
+negatively charged inhibitor
 \gls{mtx}~\cite{Soskine-Biesemans-2015}. Although these long dwell times are encouraging, the requirement for
 \gls{mtx} excludes the study of the full enzymatic cycle. Hence, using these previous findings as a starting
 point, we aim to find out how to prolong the dwell time of a tagged \gls{dhfr} molecule inside the
@@ -410,7 +411,8 @@ through the pore (\cref{fig:trapping_apbs_model,fig:trapping_apbs_energy}), simi
 (\cref{sec:elec:frac:dna}) and \gls{dsdna} (\cref{sec:elec:clya:dna}) translocation through \gls{frac} and
 \gls{clya}, respectively. The tagged \gls{dhfr} molecule was reduced to a coarse-grained `bead' model
 (\cref{fig:trapping_apbs_model}), where the bulk of the protein (body) was defined by seven negatively charged
-beads ($r = \SI{0.8}{\nm}$, $Q_i = \SI{-1.7143}{\ec}$) in a spherical configuration (\SI{0.8}{\nm} spacing);
+beads ($r = \SI{0.8}{\nm}$, with $Q_i = \SI{-1.4286}{\ec}$, \SI{-1.7143}{\ec}, and \SI{-1.8571}{\ec} for the
+wild-type, O1, and O2 bodies, respectively) in a spherical configuration (\SI{0.8}{\nm} spacing);
 and the C-terminal fusion tag (tail) was represented by nine smaller beads ($r = \SI{0.5}{\nm}$,
 $\partialcharge{}_i = \num{-3}$ to \SI{+3}{\ec} depending on the amount of charges in their corresponding
 amino acids) each representing three amino acids in an alpha-helix (\SI{0.6}{\nm} spacing). Our reasons for
@@ -424,7 +426,7 @@ which cannot be modeled using \gls{apbs}. Hence, this also means that the magnit
 electrostatic energy landscape, which occur when the charges of the bead model come close to those of the
 pore, should be viewed as indicative and not absolute.
 
-Nevertheless, the energy profile of \DHFRt{} (\cref{fig:trapping_apbs_energy}) clearly shows that there is a
+Nevertheless, the energy profile of \DHFR{4}{S} (\cref{fig:trapping_apbs_energy}) clearly shows that there is a
 significant electrostatic barrier, $\barrier^{\trans}_{\rm{es}}$, to overcome when the body of the \gls{dhfr}
 moves through the constriction of the pore. Moreover, we observed a second smaller electrostatic barrier,
 $\barrier^{\cis}_{\rm{es}}$, toward the \cisi{} side so that an energetic minimum exists inside \gls{clya} in
@@ -593,7 +595,7 @@ of the entire protein-nanopore system to four parameters does not allow for thei
     %
     Voltage dependence of the average dwell time ($\dwelltime$) inside \gls{clya-as} for \gls{dhfr} mutants in
     (\subref{fig:trapping_dwell_times_body_model}). The solid lines represent the voltage dependency predicted
-    by fitting the double barrier model given by \cref{eq:double_barrier_simple} to the data
+    by fitting the double-barrier model given by \cref{eq:double_barrier_simple} to the data
     (see~\cref{tab:fitting_parameters_simple}). The dotted lines represent the dwell times due to the \cisi{}
     (low to high) and \transi{} (high to low) barriers. The threshold voltages at the maximum dwell time were
     estimated by inserting the fitting parameters into \cref{eq:threshold_voltage_simple}. The error envelope
@@ -675,8 +677,8 @@ work~\cite{Soskine-Biesemans-2015}.
     (\subref{fig:trapping_dwell_times_tag_data})
     %
     Voltage dependencies of the mean dwell time ($\dwelltime$) for the mutant on the left-hand side, fitted
-    with the double barrier model of \cref{eq:double_barrier_complex}. The annotated threshold voltages were
-    computed by ESI \cref{eq:threshold_voltage_complex}. Solid lines represent the double barrier dwell time,
+    with the double-barrier model of \cref{eq:double_barrier_complex}. The annotated threshold voltages were
+    computed by ESI \cref{eq:threshold_voltage_complex}. Solid lines represent the double-barrier dwell time,
     and the dotted lines show the dwell times due to the \cisi{} (low to high) and \transi{} (high to low)
     barriers. Fitting parameters can be found in \cref{tab:fitting_params_complex}. The error envelope
     represents the minimum and maximum values obtained from repeats at the same condition. Experimental
@@ -767,13 +769,13 @@ for several other proteins~\cite{VanMeervelt-2017,Galenkamp-2018}, the protein r
 applied bias voltages.
 
 
-\subsection{Double barrier model for the trapping of {DHFR}}
+\subsection{Double-barrier model for the trapping of {DHFR}}
 
 Puzzled by the strong dependence of the dwell time on the tag charge, we set out to understand the underlying
 trapping mechanism by building a quantitative model. To this end, we will focus on the data set of the dwell
 time of \DHFR{$\Ntag$}{O2} shown in \cref{fig:trapping_dwell_times_tag_data}.
 
-We propose a double barrier model that describes the trapping of the molecule as a combination of escape rates
+We propose a double-barrier model that describes the trapping of the molecule as a combination of escape rates
 toward \cisi{} and toward \transi{} (see~\cref{sec:trapping_appendix:double_barrier}). Similar to
 \cref{eq:double_barrier_simple}, the dwell time is defined in terms of the rate $\rate$, which in turn is given
 by the sum of the rate for \cisi{} exit and the rate for \transi{} exit. However, now we define the rates in
@@ -931,10 +933,10 @@ charge number is an invariant related solely to the size and shape of the molecu
 
 The quantities $\Delta x^{\cis/\trans}$ are defined as the distances from the electrostatic energy minimum to
 the \cisi{} and \transi{} barriers, which depend on the energetic landscape of \gls{clya} and on the precise
-location of residence of \gls{dhfr} within the pore. To estimate these values, we can use the APBS simulations
+location of residence of \gls{dhfr} within the pore. To estimate these values, we can use the \gls{apbs} simulations
 (\cref{fig:trapping_apbs_energy}) from which we can read off that $\dxtrans \approx \SI{3.5}{\nm}$. The
 \cisi{} distance is more difficult to define as the \cisi{} electrostatic barrier is much shallower. Without
-external fields, it has a distance of about $\SI{\approx2.7}{\nm}$, but as we shall see in
+external fields, it has a distance of $\SI{\approx2.7}{\nm}$, but as we shall see in
 \cref{fig:trapping_apbs_external_biased}, when the energy landscape is tilted by an external force, the
 barrier that needs to be overcome is actually located at the \cisi{} entrance of the pore. In practice,
 $\dxcis$ will need to be adjusted to a value between these two possibilities to give an adequate estimate and
@@ -1168,7 +1170,7 @@ the middle of the \lumen{} ($z \approx \mSI{5.7}{\nm}$) and the \cisi{} entry ($
 \subsection{Characteristics of the trapping}
 %
 
-As the double barrier model of \cref{eq:double_barrier_complex} is derived from the underlying physical
+As the double-barrier model of \cref{eq:double_barrier_complex} is derived from the underlying physical
 interactions of the molecule with the nanopore and with the externally applied field, the fitted parameters of
 \cref{tab:fitting_params_complex} are physically relevant quantities that describe the characteristics of the
 system.
@@ -1177,7 +1179,7 @@ The sizes of the electrostatic barriers $\potbar_{\rm{tag}}^{\cis/\trans}$ that 
 in direct relation to the gradients of the barrier sizes computed using the \gls{apbs} model
 (\cref{fig:trapping_apbs_barrier_tag}). We find that the change in the \transi{} barrier with respect to tag
 charge, $\potbar_{\rm{tag}}^{\trans} = \text{\SI{0.860}{\kbt\per\ec}}$, is in excellent agreement with the
-simulated gradient of \SI{0.875}{\Vt}. The change observed for the \cisi{} barrier, $\potbar_{\rm tag}^{\cis}
+simulated gradient of \SI{0.875}{\kbt\per\ec}. The change observed for the \cisi{} barrier, $\potbar_{\rm tag}^{\cis}
 = \text{\SI{0.218}{\kbt\per\ec}}$, is approximately 3-fold smaller compared to its \gls{apbs} value of
 \SI{0.621}{\kbt\per\ec}. This deviation likely results from the shallowness of the \cisi{} barrier, causing it
 to disappear when the energy landscape is tilted under an applied bias voltage
@@ -1208,7 +1210,7 @@ be roughly linearly dependent on the number of tag charges, with a decrease of \
 additional positive charge (\cref{fig:trapping_translocation_voltage}). This effect is caused by the increase
 of the net external force on the molecule with increasing tag charge, resulting in a simultaneous lowering of
 the \transi{} barrier and raising of the \cisi{} barrier. The threshold voltages and their corresponding
-dwell times for both the simple and complex double barrier models are listed in
+dwell times for both the simple and complex double-barrier models are listed in
 \cref{tab:threshold_voltages_and_dwelltimes}.
 
 Another important finding of our model is that the \gls{dhfr} variations are essentially trapped by the
@@ -1273,7 +1275,7 @@ increased, enabled us to deduce meaningful values for \gls{dhfr}'s intrinsic \ci
 translocation probabilities, as well as an estimate of the force exerted by the electro-osmotic flow on the
 protein of \SI{0.178}{\pico\newton\per\milli\volt} (\eg~\SI{9}{\pN} at \SI{-50}{\mV},
 \cref{tab:fitting_params_complex}). We also showed that the \gls{apbs} simulation results of a simple bead
-model for the molecule are directly related to the independently fitted parameters of the double barrier
+model for the molecule are directly related to the independently fitted parameters of the double-barrier
 model. In conclusion, this means that it should be possible to predict the dwell times of similar experiments
 by obtaining parameters directly from these types of \gls{apbs} simulations. Interestingly, some \DHFRt{}
 variants showed several well-defined current blockade levels, indicating the presence of several stable energy
@@ -1282,11 +1284,11 @@ presence of multiple minima in the electrostatic energy landscape of \DHFRt{}. T
 distinct current blockades observed experimentally might correspond to different physical locations of the
 protein along the length of \gls{clya}.
 
-The double barrier model of \cref{eq:double_barrier_complex} in its current form does not adequately describe
+The double-barrier model of \cref{eq:double_barrier_complex} in its current form does not adequately describe
 mutations that modify the body charge distribution of \gls{dhfr}\@. This is most likely because body charge
 variations close to the electrostatically trapped tag will impact the height of the barriers more strongly
 than modifications on the far end of the tag. Although a model accounting for this effect could be made, it
-would also make the double barrier model significantly more complex without providing any significant
+would also make the double-barrier model significantly more complex without providing any significant
 advantages over a more comprehensive atomistic simulation. A more detailed discussion can be found in
 \cref{sec:trapping_appendix:body_charge_variations}.
 
@@ -1323,7 +1325,8 @@ was prepared \textit{via} homology modeling with the MODELLER software package~\
 \gls{vmd}~\cite{Humphrey-1996} and \gls{namd} programs~\cite{Phillips-2005}. A coarse-grained bead model of
 \gls{dhfr} was placed at various locations along the central axis of the pore using custom \code{Python} code
 and the \code{Biopython} package~\cite{Cock-2009}. The bead model of \DHFRt{} consisted of a `body' of seven
-negatively charged (\SI{-1.43}{\ec}) beads (\SI{1.6}{\nm} diameter) in a spherical configuration and a
+negatively charged beads (\SI{1.6}{\nm} diameter; \SI{-1.43}{\ec}, \SI{-1.71}{\ec}, and \SI{-1.86}{\ec}
+for the wild-type, O1, and O2 bodies, respectively) in a spherical configuration and a
 `tail' of nine smaller beads (\SI{1}{\nm} diameter, \SI{0.6}{\nm} spacing) in a linear configuration with
 varying charge (depending on the net charge of the three amino acids they represent). Each atom in the
 resulting \gls{clya}-\gls{dhfr} complexes was subsequently assigned a radius and partial charge (according to
@@ -1396,7 +1399,7 @@ low-pass Bessel filter. A more detailed description can be found in
 The dwell times of the \gls{dhfr} protein blocks were extracted from single-nanopore channel recordings using
 the `single-channel search' algorithm of the pCLAMP 10.5 (Molecular Devices, San Jose, USA) software suite.
 The process was monitored manually, and any events shorter than \SI{1}{\ms} were discarded. We processed the
-dwell time data, and fitted the double barrier model to it, using custom Python code employing the
+dwell time data, and fitted the double-barrier model to it, using custom Python code employing the
 \code{NumPy}~\cite{vanderWalt-2011}, \code{pandas}~\cite{McKinney-2010}, and \code{lmfit}~\cite{Newville-2014}
 packages. Fitting of the exponential models to the data was performed using non-linear least-squares
 minimization with the Levenberg-Marquardt algorithm as implemented by \code{lmfit}. Note that to improve the
@@ -1407,7 +1410,7 @@ we fitted the natural logarithm of the equations to the natural logarithm of the
 %
 
 An analytic expression for the threshold voltage $\vthresh$---the bias voltage at maximum dwell time---can be
-found as the bias voltage for which $\dfrac{d\rate}{d\vbias} = 0$. For the simple double barrier model given
+found as the bias voltage for which $\dfrac{d\rate}{d\vbias} = 0$. For the simple double-barrier model given
 by \cref{eq:double_barrier_simple} this becomes
 %
 \begin{align}\label{eq:threshold_voltage_simple}
@@ -1428,7 +1431,7 @@ whereas for the more complex model given by \cref{eq:double_barrier_complex} it 
 	\vthresh = - \dfrac{\left[
 	\frac{%
 	\log \left( \rateft / \ratefc \right)
-	+ \log \left( \dxtrans / \dxtrans \right)
+	+ \log \left( \dxtrans / \dxcis \right)
 	+ \left( \potbar_{\rm{tag}}^{\cis} - \potbar_{\rm{tag}}^{\trans} \right)\Ntag
 	}{%
 		\left( \Nnet + \Neo \right) \left(\dxcis + \dxtrans \right) / L
