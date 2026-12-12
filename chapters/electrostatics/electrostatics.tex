@@ -50,7 +50,7 @@ nanopores are investigated \textit{in silico} using the \glsfirst{pbe}, corrobor
 previous studies. We demonstrate the extent to which their electrostatic potentials can be manipulated by
 modification of specific amino acids of the pore on the one hand, and by altering the ionic strength and the
 pH of the electrolyte on the other. Additionally, we use electrostatic energy computations to analyze the
-translocation of \gls{ssdna} and \gls{dsdna} through respectively \gls{frac} and \gls{clya} nanopores. \\
+translocation of \gls{ssdna} and \gls{dsdna} through \gls{frac} and \gls{clya} nanopores, respectively. \\
 %
 
 %
@@ -127,24 +127,24 @@ For a biological nanopore, aside from its geometry, the electrostatic interactio
 charge distribution lining its interior walls dominate the transport properties for both ions and many larger
 molecules. Direct interactions between the charges of the nanopore and the ions in the surrounding electrolyte
 lead to observable phenomena such as ion selectivity (by attracting counter-ions and repelling co-ions),
-ionic current rectification (in case of a conical geometry) and electro-osmotic flow (see~\cref{sec:np:eof}).
+ionic current rectification (in the case of a conical geometry) and electro-osmotic flow (see~\cref{sec:np:eof}).
 Indirect interactions (\ie~mediated through the external electric field) can result in voltage- or
 pH-dependent gating. For example, the direct electrostatic interactions between ions and the precisely
-positioned charges within the sub-nanometer aperture of the BK ion channel confers it not only with a
-selectivity towards ions of the opposite charge, but even allows distinguishing between ions of the same
+positioned charges within the sub-nanometer aperture of the BK ion channel confer on it not only a
+selectivity towards ions of the opposite charge, but even allow distinguishing between ions of the same
 charge and valence. In larger pores, the predominant charges on the wall either promote or hinder the
-transport of respectively opposing- and same-charge ions \textit{via} electrostatic interactions. When coupled
+transport of opposing- and same-charge ions, respectively, \textit{via} electrostatic interactions. When coupled
 with an asymmetric geometry, charged walls typically result in a higher conductance at opposing bias voltages
 of the same magnitude, a phenomenon called ionic current
 rectification~\cite{White-2008,Lin-2015,Hsu-2017b,Valisko-2019}. Charges that are not directly exposed to the
 electrolyte may also respond to changes in the electrostatic field by inducing conformational changes. These
 typically result in either an opening or closure of the channel, as is the case in the \gls{kcsa} ion
-channel~\cite{Kopec-2019}. This behavior is not limited to ion channels however and can even be engineered in
+channel~\cite{Kopec-2019}. This behavior is not limited to ion channels, however, and can even be engineered in
 larger pores. The \gls{ahl} variant \gls{7r-ahl}---in which 49 ($7\times7$) positively charged residues were
 added in the stem region---rapidly closes and opens under negative and positive bias voltages,
 respectively~\cite{Maglia-2009}.
 
-In this chapter, we have investigated the electrostatic properties of the several experimentally relevant
+In this chapter, we have investigated the electrostatic properties of several experimentally relevant
 variants of the biological nanopores \glsfirst{plyab} (\SI{5.5}{\nm} diameter), \glsfirst{frac} (\SI{1.6}{\nm}
 diameter), and \glsfirst{clya} (\SI{3.3}{\nm} diameter) by numerically solving the \glsfirst{pbe} for their
 atomistic models. After describing our computational methods, we begin with an analysis of the electrostatic
@@ -223,19 +223,19 @@ in~\cref{fig:electrostatics_overview_diagram}.
 
 \paragraph{Note on the \gls{plyab}, \gls{plya} and \gls{plyb} structures.}
 %
-As described in \cref{sec:np:plyab}, the \Gls{plyab} nanopore consist of 39 individual protein chains (26
+As described in \cref{sec:np:plyab}, the \gls{plyab} nanopore consists of 39 individual protein chains (26
 \gls{plya} and 13 \gls{plyb} chains), arranged in an \ce{(BA2)13} configuration with a 13-fold symmetry
 (\cref{fig:nanopores_plyab}). Even though a \gls{cryo-em} structure of the full pore complex is available
 (\pdbid{4V2T}~\cite{Lukoyanova-Kondos-2015}), it only contains the C\ta{} atoms of the entire protein
 backbone. Fortunately, the same authors also released full-atom crystal structures of the \gls{plya}
 (\pdbid{4OEB}~\cite{Lukoyanova-Kondos-2015}) and \gls{plyab} (\pdbid{4OEJ}~\cite{Lukoyanova-Kondos-2015})
 monomers in their water-soluble conformations, which can be used, together with the \gls{cryo-em} map and the
-C\ta{} atoms of the full pore, to create a full atom model of \gls{plyab} \textit{via} constrained homology
+C\ta{} atoms of the full pore, to create a full-atom model of \gls{plyab} \textit{via} constrained homology
 modeling and \gls{mdff}.
 
-\paragraph{Construction of an artificial full atom `prepore' complex.}
+\paragraph{Construction of an artificial full-atom `prepore' complex.}
 %
-First, an artificial `prepore' full atom structure was constructed by aligning 13 copies of the soluble
+First, an artificial `prepore' full-atom structure was constructed by aligning 13 copies of the soluble
 \gls{plyb} monomer and 26 copies of the \gls{plya} monomer to the C\ta{} atoms of the \gls{cryo-em} structure
 (with the PyMOL \code{align} command~\cite{PyMOL}), resulting in \gls{rmsd} values of \SI{0.126}{\angstrom}
 (\gls{plya} to subunit A1), \SI{0.081}{\angstrom} (\gls{plya} to subunit A2) and \SI{1.371}{\angstrom}
@@ -246,18 +246,18 @@ and \gls{plyb} match very closely, with the exception of the transmembrane regio
 \paragraph{Homology modeling of the full-atom pore structure.}
 %
 The prepore complex is a better start for building a full-atom homology model than the \gls{cryo-em}
-structure, given that the former contains realistic locations for all of the side-chains in the \gls{plya}
+structure, given that the former contains realistic locations for all of the side chains in the \gls{plya}
 subunits, and for the bulk of the residues in \gls{plyb} protomers (\ie~everything except for the pore-forming
-region). The full sequence of \gls{plyab}, together with the positional information given by the all the
-C\ta{} atoms in the \gls{cryo-em} structure and that of the pre-pore, barring those residues involved in the
-transmembrane region, were then used as input for MODELLER \code{automodel} algorithm~\cite{Sali-1993}.
+region). The full sequence of \gls{plyab}, together with the positional information given by all the
+C\ta{} atoms in the \gls{cryo-em} structure and that of the prepore, barring those residues involved in the
+transmembrane region, was then used as input for the MODELLER \code{automodel} algorithm~\cite{Sali-1993}.
 MODELLER produced five full-atom homology models, of which the best one (\ie~the one with the lowest DOPE
 score) was fitted to the PlyAB cryo-EM map using simulated annealing molecular dynamics optimization as
 implemented in the Flex-EM~\cite{Topf-2008} extension of MODELLER. This entailed a \gls{md} simulated
 annealing, constrained by the \gls{cryo-em} density map and a maximum shift of \SI{0.39}{\angstrom}, of 100
 steps at \SIlist{150;250;500;1000}{\kelvin}, followed by 200 steps at \SIlist{800;500;250;150;50;0}{\kelvin}
-and two conjugate gradients energy minimizations of 200 steps with and without density constraints. Further
-refinement of the structure was carried out using symmetry constrained \gls{mdff} (implicit solvent) to the
+and two conjugate gradient energy minimizations of 200 steps with and without density constraints. Further
+refinement of the structure was carried out using symmetry-constrained \gls{mdff} (implicit solvent) to the
 \gls{cryo-em} density map with \gls{namd}~\cite{Phillips-2005,McGreevy-2014} for \SI{5}{\ns}, followed by
 5~cycles of simulated annealing (\ie~heating from \SIrange{25}{350}{\kelvin} and cooling from
 \SIrange{350}{300}{\kelvin} in steps of \SI{10}{ps} per \SI{25}{\kelvin}) and a \SI{5}{\ns} equilibration at
@@ -302,9 +302,9 @@ harmonic constraints on the C\ta{} atoms (force constant $k=\mSI{1}{\kilo\cal\pe
 %
 The dodecameric \textit{E. coli} \gls{clya} crystal structure (\pdbid{2WCD}~\cite{Mueller-2009}) contains all
 residues, aside from short fragments at the N- (residues \numrange{1}{7}) and C-termini (residues
-\numrange{293}{303}) of each chain. Those at the C-terminus are located outside of the \lumen{} of pore and
+\numrange{293}{303}) of each chain. Those at the C-terminus are located outside of the \lumen{} of the pore and
 hence not expected to contribute significantly to the electrostatics. The missing residues at the N-terminus
-are more important however, given their location at the \transi{} entry (\cref{fig:nanopores_clya}). Hence, we
+are more important, however, given their location at the \transi{} entry (\cref{fig:nanopores_clya}). Hence, we
 opted to add a single negatively charged amino acid (Glu 7) in our models.
 
 \paragraph{Construction of the \gls{clya-as} mutant.}
@@ -321,7 +321,7 @@ the \gls{clya-as} structure, solvated with 213364 {TIP3P} water molecules (\gls{
 and neutralized to \SI{0.15}{\Molar} with 674 \ce{Na+} and 602 \ce{Cl-} ions (\gls{vmd}'s \code{autoionize}
 plugin). The resulting system was then equilibrated with \gls{md} (\gls{npt} ensemble with a Langevin dynamics
 thermostat and a Nos\'{e}-Hoover Langevin barostat, {CHARMM36} force field parameters~\cite{Best-2012}) for
-\SI{5}{\ns} at \SI{298.15}{\kelvin} while constraining the proteins C\ta{} atoms harmonically (force constant
+\SI{5}{\ns} at \SI{298.15}{\kelvin} while constraining the protein's C\ta{} atoms harmonically (force constant
 $k = \mSI{1}{\kilo\cal\per\mole\per\square\angstrom}$).
 
 \paragraph{Construction of the \gls{clya-r}, \gls{clya-rr}, \gls{clya-rr56} and \gls{clya-rr56k} mutants.}
@@ -329,7 +329,7 @@ $k = \mSI{1}{\kilo\cal\per\mole\per\square\angstrom}$).
 The other \gls{clya} mutants were constructed from the \gls{clya-as} system described above by introducing
 the relevant mutations with \code{psfgen}: \gls{clya-r} (S110R), \gls{clya-rr} (S110R/D64R), \gls{clya-rr56}
 (S110R/Q56R) and \gls{clya-rr56k} (S110R/Q56R/Q8K). The resulting systems were equilibrated with \gls{md} for
-\SI{1}{\ns} using the same conditions are those described above for \gls{clya-as} and the coordinates of the
+\SI{1}{\ns} using the same conditions as those described above for \gls{clya-as} and the coordinates of the
 pores isolated in individual files.
 
 
@@ -431,7 +431,7 @@ pores isolated in individual files.
   %
   (\subref{fig:apbs_focussing_clya_apbs_setup})
   %
-  \gls{clya}. The \gls{apbs} focussing approach uses two sequential calculations, `coarse' and `fine', to
+  \gls{clya}. The \gls{apbs} focusing approach uses two sequential calculations, `coarse' and `fine', to
   obtain a realistic potential distribution.
   %
   Molecular representations were rendered using \gls{vmd}~\cite{Humphrey-1996,Stone-1998}.
@@ -448,7 +448,7 @@ electrolyte medium can be estimated by solving the \glsfirst{pbe}~\cite{Baker-20
   \text{ ,}
 \end{equation}
 %
-with $\rpos$ the location vector, $\potential$ the electrostatic potential (normalized over the thermal
+with $\rpos$ the location vector, $\potential$ the electrostatic potential (normalized to the thermal
 voltage \si{\kT\per\ec}), $\permittivity$ the local permittivity, and $\scd$ the charge density. For a
 molecular system in an electrolyte, $\scd$ can be split into two parts
 %
@@ -457,7 +457,7 @@ molecular system in an electrolyte, $\scd$ can be split into two parts
   \text{ ,}
 \end{equation}
 %
-with $\scdfix$ the fixed charge density---resulting from the distribution of to the atomic partial
+with $\scdfix$ the fixed charge density---resulting from the distribution of the atomic partial
 charges---and $\scdmob$ the mobile charge density---resulting from the distribution of charged ions in the
 electrolyte. For $M$ atomic partial charges $\scdfix$ is given by~\cite{Baker-2001,Baker-2005}
 %
@@ -496,11 +496,11 @@ that contains all user-defined properties and (2) a ``PQR'' file that contains a
 partial charge for every atom in the system. The PQR format is similar to the PDB format and can be generated
 from a PDB file using the \gls{pdb2pqr} software package~\cite{Jurrus-2018,Dolinsky-2004,Dolinsky-2007}. We
 used the atom radius and partial charge parameters of the \gls{charmm36} force field~\cite{Huang-2013} for all
-calculations except the \gls{frac} only pore, where we used the \gls{parse} force
-field~\cite{Sitkoff-1994,Sitkoff-1996}. During conversion, \gls{pdb2pqr} assigns a protonation states to all
+calculations except the \gls{frac}-only pore, where we used the \gls{parse} force
+field~\cite{Sitkoff-1994,Sitkoff-1996}. During conversion, \gls{pdb2pqr} assigns protonation states to all
 titratable residues at any user-specified pH value using its \gls{propka} submodule~\cite{Li-2005}.
 
-To improve their accuracy, \gls{apbs} simulations consist of a initial `coarse' calculation (\ie~with grid
+To improve their accuracy, \gls{apbs} simulations consist of an initial `coarse' calculation (\ie~with grid
 lengths \SI{>1}{\angstrom}) on a large grid size and with Dirichlet boundary conditions ($\potential = 0$ or
 $\potential = \potential^{\code{mdh}}$). This is followed by a second `fine' calculation (\ie~with grid
 lengths \SI{\approx0.5}{\angstrom}) on a smaller grid size that uses the potentials obtained in the coarse
@@ -673,18 +673,18 @@ by electrolyte medium everywhere. From an electrostatic point of view, a lipid b
 uncharged and ion-impermeable dielectric slab with a low permittivity: this is indeed very different from an
 ion-containing electrolyte medium with high permittivity. Hence, it is not surprising that the presence of a
 lipid bilayer influences the distribution of the electrostatic potential~\cite{Homeyer-2015}. Even though
-\Gls{apbs} does not natively support the inclusion of a lipid bilayer, the software package does include an
+\gls{apbs} does not natively support the inclusion of a lipid bilayer, the software package does include an
 external program (\code{draw\_membrane2}) that allows adding one to the permittivity, ion-accessibility, and
 charge maps produced by \gls{apbs} in the form of a dielectric slab with a conical hole at its center. The
 relevant parameters (thickness $d_{\textrm{bilayer}}$, top cone radius $r_{\textrm{bilayer}}^{\textrm{top}}$
 and bottom cone radius $r_{\textrm{bilayer}}^{\textrm{bottom}}$) are listed in
-\cref{tab:pdb2pqr_apbs_parameters}. The use of \code{draw\_membrane2} is a very I/O intensive task, as it
+\cref{tab:pdb2pqr_apbs_parameters}. The use of \code{draw\_membrane2} is a very I/O-intensive task, as it
 requires \gls{apbs} to write out a set of 5 3D grids (typically \SI{>2}{\gibi\byte} each), for every
 individual simulation (\ie~both the coarse and the fine runs) to disk. Next, they are loaded into memory by
 \code{draw\_membrane2}, which adds in the bilayer and finally writes them out to the disk again, where they
 can be accessed by \gls{apbs}. When running many simulations in parallel, this entire process requires both
 large amounts of disk space and very high read/write speeds. Particularly the latter results in a significant
-increase of the simulation time: from \SIrange{20}{200}{\min}. Even though the presence of a bilayer has an
+increase in the simulation time: from \SIrange{20}{200}{\min}. Even though the presence of a bilayer has an
 impact on the electrostatic energy~\cite{Bonthuis-2006}, its inclusion in \gls{apbs} comes at a significant
 computational cost and its absence does not influence the qualitative outcome of our energy comparisons.
 Hence, this approach was only used when computing the electrostatic potential inside the pore-only systems
@@ -706,7 +706,7 @@ the residue will, on average, be neither fully protonated nor deprotonated. The 
 \end{align}
 %
 Hence, when $\mathrm{pH} = \pKa$, the residue will be protonated \SI{50}{\percent} of the time and
-deprotonated for other \SI{50}{\percent}. This also means that, on average, the partial charge of the residue
+deprotonated for the other \SI{50}{\percent}. This also means that, on average, the partial charge of the residue
 ($\partialcharge$) lies somewhere between \SIrange{-1}{+1}{\ec}:
 %
 \begin{align}\label{eq:pka_partial_charge}
@@ -717,7 +717,7 @@ deprotonated for other \SI{50}{\percent}. This also means that, on average, the 
 %
 with $\partialcharge_{\mathrm{HA}}$ and $\partialcharge_{\mathrm{A}^{-}}$ the partial charge of the fully
 protonated and deprotonated residue, respectively. \gls{pdb2pqr} does not take into account partial
-(de)protonation, and assigns partial charges in a discrete, all-or-nothing manner. This mean that acid
+(de)protonation, and assigns partial charges in a discrete, all-or-nothing manner. This means that acid
 residues (ASP, GLU, TYR, C-terminus) have a charge of \SI{-1}{\ec} if $\mathrm{pH} > \pKa$, and \SI{0}{\ec}
 otherwise. Likewise, basic residues (ARG, LYS, HIS, N-terminus) have a charge of \SI{+1}{\ec} if $\mathrm{pH}
 < \pKa$, and \SI{0}{\ec} otherwise. Because the side-chain $\pKa$'s of (free) amino acids are either below 6
@@ -725,7 +725,7 @@ or above 9, this is a reasonable approximation for simulations at pH values clos
 adequately represent the equilibrium situation for lower (or higher) pH values. For example, \pH{4.5} is very
 close to the $\pKa$ values of glutamate (\num{4.4}) and aspartate (4.0) residues, and most of these residues
 would hence be fractionally charged. In addition, the proximity of many charged residues tends to shift their
-effective $\pKa$'s up or down, depending on whether the de(protonated) state is energetically favorable or
+effective $\pKa$'s up or down, depending on whether the (de)protonated state is energetically favorable or
 not, which may even cause residues to be partially (de)protonated at neutral pH.
 
 To calculate the correct equilibrium electrostatic potentials of biological nanopores at lower pH values, we
@@ -758,7 +758,7 @@ force-field of choice. This approach was used to compute the electrostatics of t
   The net electrostatic energy difference $\energyelec$ for placing a particle, illustrated here as a
   \gls{dsdna} molecule, inside a nanopore can be computed from the energy of the pore+particle system
   $\gibbs^{\rm{pore+part}}$ (left) by subtracting the energies of the empty pore $\gibbs^{\rm{pore}}$
-  (middle) and particle only $\gibbs^{\rm{part}}$ (right) systems.
+  (middle) and particle-only $\gibbs^{\rm{part}}$ (right) systems.
   %
   }\label{fig:apbs_energy_scheme}
 \end{figure*}
@@ -789,10 +789,10 @@ biomolecular systems. For example, the free electrostatic energy change caused b
 \end{equation}
 %
 with $\gibbs^{\rm{pore+part}}$, $\gibbs^{\rm{pore}}$ and $\gibbs^{\rm{part}}$ the electrostatic free energies
-of systems containing respectively both the nanopore and the particle molecule, the empty nanopore and the
-particle molecule alone. A sketch of these different systems is given in \cref{fig:apbs_energy_scheme}. This
+of systems containing both the nanopore and the particle molecule, the empty nanopore, and the
+particle molecule alone, respectively. A sketch of these different systems is given in \cref{fig:apbs_energy_scheme}. This
 approach was used to map out the electrostatic energy landscape of \gls{ssdna} and \gls{dsdna} translocation
-through respectively the \gls{frac} and \gls{clya} nanopores in this chapter, and of a tagged \gls{dhfr}
+through the \gls{frac} and \gls{clya} nanopores, respectively, in this chapter, and of a tagged \gls{dhfr}
 molecule through \gls{clya} in \cref{ch:trapping}.
 
 
@@ -819,7 +819,7 @@ molecule through \gls{clya} in \cref{ch:trapping}.
 To analyze folded proteins with biological nanopores, they must interact in a characteristic manner with the
 pore for a time period that is sufficiently long to be properly sampled~\cite{Willems-VanMeervelt-2017}. For
 small nanopores such as \gls{ahl} or \gls{mspa}, this can be achieved by tethering the protein in close
-proximity to the entry of pore~\cite{Movileanu-2000,Fahie-2015,Ho-2015,Laszlo-2016,Thakur-2019}. Larger
+proximity to the entry of the pore~\cite{Movileanu-2000,Fahie-2015,Ho-2015,Laszlo-2016,Thakur-2019}. Larger
 nanopores, such as \gls{clya}, allow for the immobilization of the entire protein within the \lumen{} of the
 nanopore
 itself~\cite{Soskine-2012,Soskine-2013,Soskine-Biesemans-2015,Biesemans-2015,Wloka-2016,VanMeervelt-2017,Galenkamp-2018,Galenkamp-2020},
@@ -829,15 +829,15 @@ mandate that the protein physically fits inside the pore, which puts a strict up
 many eukaryotic proteins (average molecular weight of \SI{\approx50}{\kDa}~\cite{Kozlowski-2016}) exceed
 \SI{5}{\nm} in diameter, only \gls{clya} has been used successfully so far. Compounding the lack of suitable
 nanopores is that, for more than two decades, nanopore research was focused primarily on \gls{dna} analysis,
-resulting in a wide selection of biological nanopores with narrow diameters (\SIrange{\approx1}{2}{\nm})
+resulting in a wide selection of biological nanopores with narrow-diameter (\SIrange{\approx1}{2}{\nm})
 entries. With a \lumen{} of \SI{\approx7.2}{\nm} in diameter, the \gls{plyab} nanopore (see
 \cref{sec:np:plyab,fig:nanopores_plyab}) is the ideal candidate for analyzing larger globular proteins. Huang
 \etal. employed directed evolution to improve the electrophysiological stability of the wild-type pore,
 resulting in the variants \gls{plyab-e2} (\gls{plya}: C62S, C94S; \gls{plyb}: N26D, N107D, G218R, A328T,
-C441A, A464V; \cref{fig:plyab_mutants_residues}, middle) and \gls{plyab-r} (\gls{plya}: C62S, C94S; \gls{plyb}
+C441A, A464V; \cref{fig:plyab_mutants_residues}, middle) and \gls{plyab-r} (\gls{plya}: C62S, C94S; \gls{plyb}:
 N26D, K255E, E260R, E270R, A328T, C441A, A464V; \cref{fig:plyab_mutants_residues}, right)~\cite{Huang-2020}.
 Notably, \gls{plyab-r} showed significantly altered behavior when capturing negatively charged proteins. In
-\gls{plyab-e2}, blockades are only observed for the relatively small (\SI{24}{\kDa}) \tb-casein when it was
+\gls{plyab-e2}, blockades were only observed for the relatively small (\SI{24}{\kDa}) \tb-casein when it was
 added at the \transi{} side (at positive bias voltages), and not for the larger (\SI{66.5}{\kDa}) \gls{bsa}.
 \gls{plyab-r}, on the other hand, exhibited blockades for both \tb-casein and \gls{bsa}, and from either the
 \cisi{} (at positive bias voltages) or \transi{} (at positive bias voltages) side. In the following section, we
@@ -880,7 +880,7 @@ and finally link them to the experimentally observed differences.
   (\subref{fig:plyab_mutants_residues})
   %
   Cartoon representation of a single subunit of the \gls{plyab-wt} (left), \gls{plyab-e2} (middle), and
-  \gls{plyab-r} (right), which were investigated for their ability to capture and analyze large protein in
+  \gls{plyab-r} (right), which were investigated for their ability to capture and analyze large proteins in
   Ref.~\cite{Huang-2020}. The labels indicate the mutations w.r.t. the wild-type \gls{plyab}.
   %
   Radially averaged cross-sections ($\radpot$, left) and \SI{25}{\angstrom}-radius cylindrically averaged line
@@ -915,12 +915,12 @@ negative-to-positive (E260R, E261R, E270R) and one positive-to-negative (K255E) 
 \cisi{} constriction. At an ionic strength of \SI{0.3}{\Molar}, the effect of these mutations is reflected
 clearly in the electrostatic potential distributions within these pores
 (\cref{fig:plyab_mutants_potential_0300}). Whereas the radially averaged potential, $\radpot$, represents the
-average potential within a 2D-cross-section of the pore (\cref{fig:plyab_mutants_potential_0300}, left), the
+average potential within a 2D cross-section of the pore (\cref{fig:plyab_mutants_potential_0300}, left), the
 cylindrically averaged potential, $\cylpot$, is the average potential along the length of the pore and within
 the radius of the narrowest part of the channel, set here to \SI{25}{\angstrom}
-(\cref{fig:plyab_mutants_potential_0300}, right). From an electrostatic point-of-view, \gls{plyab-e2} is
+(\cref{fig:plyab_mutants_potential_0300}, right). From an electrostatic point of view, \gls{plyab-e2} is
 virtually identical to the wild-type, with the exception of a slightly more negative constriction (peak
-$\cylpot$ changes from \SIrange{-0.35}{-0.4}{\kTe} at $z = \mSI{90}{\angstrom}$) and a lightly more positive
+$\cylpot$ changes from \SIrange{-0.35}{-0.4}{\kTe} at $z = \mSI{90}{\angstrom}$) and a slightly more positive
 \transi{} entry (peak $\cylpot$ changes from \SIrange{+0.25}{+0.5}{\kTe} at $z = \mSI{-15}{\angstrom}$) due to
 the N26D and G218R mutations, respectively. The many charge reversals in \gls{plyab-r}, on the other hand,
 also reversed the potential inside the constriction to be strongly positive (peak $\cylpot$ changes from
@@ -932,7 +932,7 @@ dropping $\cylpot$ close to zero.
 \subsubsection{An electro-osmotic tug of war.}
 %
 
-In a (large) nanopore, the electro-osmotic flow is caused by force exerted on the \gls{edl} by the external
+In a (large) nanopore, the electro-osmotic flow is caused by the force exerted on the \gls{edl} by the external
 electric field, which results in a unidirectional movement of the \gls{edl} that drags on the fluid in the
 rest of the pore~\cite{Qiao-Aluru-2003,Mao-2014,Tagliazucchi-2015,Bonome-2017}. The electrostatic potential
 along the walls of the wild-type and E2 variants of \gls{plyab} is predominantly negative, which results in a
@@ -970,7 +970,7 @@ and \SI{1}{\Molar} \ce{NaCl}~\cite{Wloka-2016}) and a reversed ion selectivity
 \pH{7.5}~\cite{Huang-2017}). Contrary to its wild-type counterpart, \gls{refrac} was able to induce \gls{dna}
 translocation, allowing it to differentiate between homopolymeric stretches of A, C, and T
 polynucleotides~\cite{Wloka-2016}. Finally, in a subsequent study, it was shown that \gls{wtfrac}, but not
-\gls{refrac}, exhibited different peptide capture dynamics at low pH values~\cite{Huang-2017}. In this section
+\gls{refrac}, exhibited different peptide capture dynamics at low pH values~\cite{Huang-2017}. In this section,
 we aim to rationalize these findings, using electrostatic simulations as a guide. First, the difference in
 electrostatic potential between these two variants is investigated when changing the electrolyte pH from
 \numrange{7.5}{4.5}. Second, we look into their ability to translocate \gls{dna} by computing the
@@ -1001,7 +1001,7 @@ of the structure and general properties of \gls{frac} can be found in \cref{sec:
   %
   (\subref{fig:frac_mutants_pka_residues})
   %
-  Molecular representation the most salient titratable residues of \gls{wtfrac} (left) and \gls{refrac}
+  Molecular representation of the most salient titratable residues of \gls{wtfrac} (left) and \gls{refrac}
   (D10R/K159E, right), colored according to their subunit-averaged $\pKa$ values, as computed by
   \gls{propka}~\cite{Olsson-2011,Sondergaard-2011}.
   %
@@ -1026,7 +1026,7 @@ Before proceeding to the electrostatic simulations at \pHlist{7.5;4.5}, it is in
 effective $\pKa$ values of all titratable residues in \gls{wtfrac} and \gls{refrac}
 (\cref{fig:frac_mutants_pka}). These values can be calculated self-consistently by software packages such as
 \gls{propka}~\cite{Olsson-2011,Sondergaard-2011} or \gls{delphipka}~\cite{Wang-2015}. Of all the titratable
-side-chains that face the interior channel wall, only specific residues will be influenced if the pH is
+side chains that face the interior channel wall, only specific residues will be influenced if the pH is
 lowered to \num{4.5} (\cref{fig:frac_mutants_pka_residues}). For \gls{wtfrac} these comprise D10 ($\pKa =
 4.25$), D17 ($\pKa = 3.76$), E24 ($\pKa = 4.55$), E40 ($\pKa = 5.38$), H67 ($\pKa = 6.28$), H169 ($\pKa =
 4.76$), E173 ($\pKa = 4.45$) and H175 ($\pKa = 6.94$); for \gls{refrac} they consist of D17 ($\pKa = 3.80$),
@@ -1035,14 +1035,14 @@ H175 ($\pKa = 6.94$). Note that these lists are virtually identical, except for 
 the case of \gls{refrac}, since it was mutated to an arginine residue ($\pKa = 11.95$). This suggests that the
 electrostatic influence of residue 10 will remain unchanged for \gls{refrac} at \pH{4.5}
 ($\protfrac_{\mathrm{HA}} = 1.00$), whereas the D10 in \gls{wtfrac} will be in a protonated state for a
-significantly part of the time ($\protfrac_{\mathrm{HA}} = 0.36$). Inside the confined space of a nanopore
-\lumen{}, the close proximity of the like-charged and oppositely-charged residues respectively destabilizes
-and stabilizes their (de)protonated states~\cite{Olsson-2011}. This can be observed as significant $\pKa$
+significant part of the time ($\protfrac_{\mathrm{HA}} = 0.36$). Inside the confined space of a nanopore
+\lumen{}, the close proximity of the like-charged and oppositely charged residues destabilizes
+and stabilizes their (de)protonated states, respectively~\cite{Olsson-2011}. This can be observed as significant $\pKa$
 shifts relative to the typical values found inside proteins ($\Delta \pKa = \pKa^{\textrm{effective}} -
 \pKa^{\textrm{baseline}}$). In \cref{fig:frac_mutants_pka_scatter}, we plotted the chain-averaged $\pKa$
 values of all titratable residues in \gls{wtfrac} and \gls{refrac} together with their conventional baseline
-values, as used by \gls{propka}. These values are also summarized \cref{tab:frac_pka_summary}. The effective
-$\pKa$ of most charged residues---acidic and basic---are lower compared to their baseline values. This
+values, as used by \gls{propka}. These values are also summarized in \cref{tab:frac_pka_summary}. The effective
+$\pKa$ values of most charged residues---acidic and basic---are lower compared to their baseline values. This
 suggests that the deprotonated states of the \num{\approx10} acidic residues (Glu + Asp) are stabilized, at
 the cost of the destabilization of their \num{\approx20} basic counterparts (Lys + Arg). Given this 2:1 ratio,
 this is a logical result.
@@ -1055,7 +1055,7 @@ this is a logical result.
   \centering
 
   %
-  \caption{Summary of the WtFraC's and ReFraC's $\pKa$ values.}
+  \caption{Summary of WtFraC's and ReFraC's $\pKa$ values.}
   \label{tab:frac_pka_summary}
   %
 
@@ -1126,7 +1126,7 @@ this is a logical result.
   (\subref{fig:frac_mutants_potential_1000})
   %
   Radially averaged cross-sections ($\radpot$, left) and \SI{6}{\angstrom}-radius cylindrically averaged line
-  plots ($\cylpot$, right) of the electrostatic potentials at at \SI{1}{\Molar} ionic strength and for
+  plots ($\cylpot$, right) of the electrostatic potentials at \SI{1}{\Molar} ionic strength and for
   \pHlist{7.5;4.5}, computed from the fractionally charged PQR files with \gls{apbs}.
   %
   Computations were performed using \gls{apbs}~\cite{Baker-2001,Baker-2005}.
@@ -1158,8 +1158,8 @@ full charge at low pH.
 As evidenced by the radially averaged cross-sections and the cylindrical averages of \gls{wtfrac}'s and
 \gls{refrac}'s electrostatic potentials at \pH{7.5} and \SI{1}{\Molar} ionic strength
 (\cref{fig:frac_mutants_potential_1000}), the D10R mutation fully reverses the electrostatic potential inside
-the constriction from negative to positive. Because arginine is significantly bulkier compared to glutamate,
-the charged groups are packed closer together inside the constriction, resulting in an increase of the peak
+the constriction from negative to positive. Because arginine is significantly bulkier than glutamate,
+the charged groups are packed closer together inside the constriction, resulting in an increase in the peak
 cylindrically averaged potential ($\cylpot$) from \SI{\approx-2.5}{\kTe} in \gls{wtfrac} to
 \SI{\approx+5}{\kTe} in \gls{refrac}. The central part of \gls{frac} (at $z \approx
 \mSI{30}{\angstrom}$) is strongly positive, whereas the rest of the \cisi{} side ($z > \mSI{30}{\angstrom}$)
@@ -1167,7 +1167,7 @@ is negative.
 
 Lowering the pH to \num{4.5} has a large effect on the constriction of \gls{wtfrac}, which becomes
 significantly less negative. The $\cylpot$ amplitude inside the constriction reduces by \SI{40}{\percent},
-from \SIrange{-2.5}{-1.5}{\kTe}. In contrast, maximum $\cylpot$ value inside the constriction of \gls{refrac}
+from \SIrange{-2.5}{-1.5}{\kTe}. In contrast, the maximum $\cylpot$ value inside the constriction of \gls{refrac}
 remains steady at \SI{+5}{\kTe}. Finally, at low pH, the interior walls of the larger
 \cisi{} side ($z > \mSI{30}{\angstrom}$) also reverse their potential, which becomes predominantly positive
 instead of negative in both \gls{frac} variants.
@@ -1179,9 +1179,9 @@ instead of negative in both \gls{frac} variants.
 
 The electrostatic potentials described in the previous section corroborate the experimentally determined ion
 selectivities at \pHlist{7.5;4.5}~\cite{Huang-2017}. Whereas \gls{wtfrac} becomes less cation-selective, as
-evidenced by the \SI{\approx42}{\percent} drop of its potassium permeability ratio
+evidenced by the \SI{\approx42}{\percent} drop in its potassium permeability ratio
 ($\permeabilityratio{\ce{K+}}{\ce{Cl-}}$) from \num{3.64(37)} (\pH{7.5}) to \num{2.11(23)} (\pH{4.5}),
-\gls{refrac} becomes more anion-selective, with a \SI{\approx60}{\percent} increase of its chloride
+\gls{refrac} becomes more anion-selective, with a \SI{\approx60}{\percent} increase in its chloride
 permeability ratio ($\permeabilityratio{\ce{Cl-}}{\ce{K+}}$) from \num{1.75(12)} (\pH{7.5}) to \num{2.78(62)}
 (\pH{4.5}). Overall, these findings are in agreement with changes observed in the electrostatic potential of
 these pores, but the increase in anion selectivity for \gls{refrac} at \pH{4.5} indicates that all charges
@@ -1206,14 +1206,14 @@ current through the pore at a given bias voltage, $\vbias$, and $\ec$ the elemen
 additional drag on the fluid---due to the unidirectional movement of the electrical double layer---into
 account (see~\cref{sec:np:eof}).
 
-Assuming an hydration shell of 10 water molecules (\ie~$N_{w} = 10$)~\cite{Boukhet-2016,Piguet-2014} and a
+Assuming a hydration shell of 10 water molecules (\ie~$N_{w} = 10$)~\cite{Boukhet-2016,Piguet-2014} and a
 bias voltage of \SI{-50}{\mV}, \gls{wtfrac} transports water molecules from \cisi{} to \transi{} at rates of
 \SI{6.1e9}{\per\second} (\pH{7.5}, $\current = \mSI{-171}{\pA}$) and \SI{2.5e9}{\per\second} (\pH{4.5},
-$\current = \mSI{-111}{\pA}$). A reduction of \SI{\approx59}{\percent} from \pHrange{7.5}{4.5}. Because
-\Gls{refrac} is anion-selective, water will flow in the opposite direction, or from \cisi{} to \transi{} at
+$\current = \mSI{-111}{\pA}$, a reduction of \SI{\approx59}{\percent} from \pHrange{7.5}{4.5}. Because
+\gls{refrac} is anion-selective, water will flow in the opposite direction, or from \cisi{} to \transi{} at
 positive potentials. Using \gls{refrac}'s current at \SI{+50}{\mV} in \cref{eq:water_flux_permeability} yields
 rates of \SI{1.4e9}{\per\second} (\pH{7.5}, $\current = \mSI{80}{\pA}$) and \SI{2.1e9}{\per\second} (\pH{4.5},
-$\current = \mSI{71}{\pA}$). An increase of \SI{\approx51}{\percent} from \pHrange{7.5}{4.5}. The flow rates
+$\current = \mSI{71}{\pA}$, an increase of \SI{\approx51}{\percent} from \pHrange{7.5}{4.5}. The flow rates
 can be translated to velocities using
 %
 \begin{equation}\label{eq:water_flux_to_velocity}
@@ -1230,8 +1230,8 @@ size~\cite{Boukhet-2016,Piguet-2014,Pederson-2015}.
 
 Overall, these data confirm the experimental finding from Huang \etal{} (see~\cite{Huang-2017}), that, at
 least for larger proteins such as chymotrypsin, the \gls{eof} drives their interaction with \gls{frac}. The
-observed reduction and increase in capture rates for respectively \gls{wtfrac} (at negative bias) and
-\gls{refrac} (at positive bias) when lowering the pH from \numrange{7.5}{4.5}, is in agreement with the
+observed reduction and increase in capture rates for \gls{wtfrac} (at negative bias) and
+\gls{refrac} (at positive bias), respectively, when lowering the pH from \numrange{7.5}{4.5} are in agreement with the
 respective trends of their electro-osmotic flow velocities at these pH values.
 
 
@@ -1289,11 +1289,11 @@ respective trends of their electro-osmotic flow velocities at these pH values.
 %
 
 When observing the contrary electrostatic potentials within the constriction of \gls{wtfrac} and \gls{refrac}
-(\cref{fig:frac_mutants_bead-ssdna_1000_potential}), it is unsurprising that only the latter is able to
+(\cref{fig:frac_mutants_bead-ssdna_1000_potential}), it is not surprising that only the latter is able to
 translocate \gls{dna}. As evinced by the rotaxane experiments performed by Wloka \etal{}, \gls{refrac} is able
 to translocate both \gls{ssdna} and \gls{dsdna}~\cite{Wloka-2016}. The fact that the diameter of \gls{dsdna}
-(\SI{22}{\angstrom}) is almost twice the width of constriction (\SI{12}{\angstrom}) implies that the
-N-terminal \ta-helices of \gls{refrac}'s are pushed apart during \gls{dsdna} translocation. Due to the static
+(\SI{22}{\angstrom}) is almost twice the width of the constriction (\SI{12}{\angstrom}) implies that the
+N-terminal \ta-helices of \gls{refrac} are pushed apart during \gls{dsdna} translocation. Due to the static
 nature of our simulations, we cannot model this without resorting to \gls{md} simulations and are thus
 limited to \gls{ssdna} (\SI{\approx10}{\angstrom} diameter). However, the short persistence length of
 \gls{ssdna} (\SI{13}{\angstrom}~\cite{Tinland-1997}) makes it difficult to model atomistically with a
@@ -1313,7 +1313,7 @@ When translocating the \gls{ssdna} model from \cisi{} to \transi{}
 between the \gls{dna} entering the pore ($\zdna = \mSI{150}{\angstrom}$,
 \cref{fig:frac_mutants_bead-ssdna_1000_potential}, left) up until the moment it reaches the top of the
 constriction ($\zdna = \mSI{110}{\angstrom}$). Entering the constriction, however, is accompanied by a steep
-increase of $\energyelec$ between $ \mSI{110}{\angstrom} > \zdna > \mSI{85}{\angstrom}$
+increase in $\energyelec$ between $ \mSI{110}{\angstrom} > \zdna > \mSI{85}{\angstrom}$
 (\cref{fig:frac_mutants_bead-ssdna_1000_potential}, right) from \SI{\approx0}{\kT} to \SI{38}{\kT} and
 \SI{14}{\kT} for \gls{wtfrac} and \gls{refrac}, respectively. Both energy changes are positive, and hence
 energetically unfavorable. Even though the interactions between the positively charged R10 residues in
@@ -1323,8 +1323,8 @@ electrostatically favorable. However, the electrostatic energy also includes the
 charges due to changes in permittivity (see~\cref{eq:nanopores_electrostatic_force}). It is therefore likely
 that the displacement of the electrolyte (high permittivity) by the \gls{dna} strand (low permittivity) in the
 confined area of the constriction results in a repulsive dielectric boundary force, which would contribute
-significantly to total energy cost. Once inside the constriction, the energy level remains stable at their
-respective maxima until drops rapidly to \SI{0}{\kT} once the \gls{ssdna} exits from the pore at the \transi{}
+significantly to the total energy cost. Once inside the constriction, the energy levels remain stable at their
+respective maxima until they drop rapidly to \SI{0}{\kT} once the \gls{ssdna} exits from the pore at the \transi{}
 entry ($\mSI{-90}{\angstrom} > \zdna > \mSI{-120}{\angstrom}$).
 
 The electrostatic energy barriers computed above for \gls{ssdna} translocation through \gls{wtfrac}
@@ -1341,11 +1341,11 @@ similar importance.
 For the piece of \gls{ssdna} to translocate (at positive bias potentials), it must overcome the energy barrier
 presented by the constriction: \SI{\approx38}{\kT} for \gls{wtfrac} and \SI{\approx14}{\kT} for \gls{refrac}.
 In the case of \gls{wtfrac}, the energy barrier is not only more than twice as high as the one in
-\gls{refrac}, the effective force exerted on the \gls{dna} at any given bias voltage will also be less due to
-the opposing \gls{eof}. Nevertheless, if we ignore the \gls{eof}, and assume that, in order for it to
+\gls{refrac}, but the effective force exerted on the \gls{dna} at any given bias voltage will also be less due to
+the opposing \gls{eof}. Nevertheless, we will ignore the \gls{eof} and assume that, in order for it to
 translocate, the \gls{dna} only uses the electrophoretic force exerted on it as the first base moves from the
 \cisi{} entry ($\zdnac = \mSI{150}{\angstrom}$, \cref{fig:frac_mutants_bead-ssdna_1000_potential}, left) to
-the bottom of \transi{} constriction ($\zdnat = \mSI{85}{\angstrom}$,
+the bottom of the \transi{} constriction ($\zdnat = \mSI{85}{\angstrom}$,
 \cref{fig:frac_mutants_bead-ssdna_1000_potential}, right). The electrophoretic energy ($\Delta
 \gibbs^{\textrm{ep}}$) gained by moving a piece of \gls{ssdna} from positions $z_1$ to $z_2$ along the length
 of the pore is given by
@@ -1356,7 +1356,7 @@ of the pore is given by
   \text{ ,}
 \end{align}
 %
-with $\forceep (z)$ the electrophoretic force, $\chargeq (z)$ the amount of charge inside the pore, and the
+with $\forceep (z)$ the electrophoretic force, $\chargeq (z)$ the amount of charge inside the pore, and
 $\efield (z)$ the electric field, all a function of \gls{dna} position $z$. Assuming a uniform decay of the
 applied potential $\vbias$ along the length of the pore ($\length$), $\efield$ can be simplified to
 %
@@ -1376,10 +1376,10 @@ for our back-of-the-envelope calculations. Using a linear function, $\chargeq (z
   \text{ ,}
 \end{equation}
 %
-with $n_1$ and $n_2$ the number of bases inside the pore when the $z$ is at positions $z_1$ and $z_2$,
+with $n_1$ and $n_2$ the number of bases inside the pore when $z$ is at positions $z_1$ and $z_2$,
 respectively, and $q_{\textrm{base}}$ the net charge of a single base.
 
-Finally, plugging \cref{eq:linear_efield,eq:ssdna_charge_in_pore} in \cref{eq:ep_energy} and integrating
+Finally, plugging \cref{eq:linear_efield,eq:ssdna_charge_in_pore} into \cref{eq:ep_energy} and integrating
 yields
 %
 \begin{align}\label{eq:ep_energy_dna}
@@ -1394,7 +1394,7 @@ yields
 \end{align}
 %
 Using the parameters $n_1 = 0$, $n_2 = 7$, $z_1 = \mSI{150}{\angstrom}$, $z_2 = \mSI{85}{\angstrom}$,
-$q_{\textrm{base}} = \mSI{-1}{\ec}$, $\vbias = \mSI{+100}{\mV}$ and $\length = \mSI{65}{\angstrom}$, in
+$q_{\textrm{base}} = \mSI{-1}{\ec}$, $\vbias = \mSI{+100}{\mV}$ and $\length = \mSI{65}{\angstrom}$ in
 \cref{eq:ep_energy_dna} yields $\Delta \gibbs^{\textrm{ep}} = \mSI{-13.6}{\kT}$. Indeed, this value is very
 close to the barrier height of \SI{14}{\kT} observed for \gls{refrac}, but it is far from sufficient for
 crossing the \SI{38}{\kT} barrier presented by \gls{wtfrac}. Additionally, because the \gls{eof} works with
@@ -1463,7 +1463,7 @@ mutations are indicated in \cref{fig:clya_mutants_residues}.
   %
   (\subref{fig:clya_mutants_residues})
   %
-  Cartoon representation of a single subunit of the ClyA-AS, -R, -RR, RR$_{56}$ and -RR$_{56}$K pores, all of
+  Cartoon representation of a single subunit of the ClyA-AS, -R, -RR, -RR$_{56}$ and -RR$_{56}$K pores, all of
   which were investigated for their ability to translocate DNA under physiological ionic strength in
   ref.~\cite{Franceschini-2016}. The labels indicate the mutations w.r.t. the \textit{S. typhi} wild-type (for
   AS), or w.r.t. \gls{clya-as} (for the others).
@@ -1507,23 +1507,23 @@ positive (from \SIrange{-0.32}{+0.20}{\kTe}). This large change towards a positi
 the \lumen{} of \gls{clya-rr} may allow the \gls{dna} to penetrate sufficiently deep into the pore and hence to
 build up enough force from the external electric field to overcome the high negative potential at the
 \transi{} constriction. At the bottom of the \lumen{} ($z \approx \mSI{30}{\angstrom}$), the electrostatic
-potential falls rapidly to high negative values. The influence of the Q8K mutation, which is located in at
+potential falls rapidly to high negative values. The influence of the Q8K mutation, which is located at the
 bottom of the constriction ($z \approx \mSI{-10}{\angstrom}$), is not clearly visible when comparing
 \gls{clya-as} with \gls{clya-rr56k} since the potential decreases from \SIrange{-1.44}{-1.84}{\kTe}.
 Nevertheless, relative to the other mutants, \gls{clya-rr56k} does have the least negative constriction. The
 discrepancies between the peak values inside the constrictions are likely caused by minor conformational
-changes in the side chains the residues that make up \gls{clya}'s \gls{tmd}.\footnotemark%
+changes in the side chains of the residues that make up \gls{clya}'s \gls{tmd}.\footnotemark%
 %
 \footnotetext{
   %
   Because all \gls{apbs} simulations for each pore were performed with a single set of atomic coordinates,
-  each the result of its own (random) energy minimization, not all of the non-mutated side-chains are necessarily
-  at exactly the same position across all variants. This is particularly likely in case a mutated amino acid
+  each the result of its own (random) energy minimization, not all of the non-mutated side chains are necessarily
+  at exactly the same position across all variants. This is particularly likely when a mutated amino acid
   is nearby.
   %
 }
 %
-Given that they are located at the protein's N-terminus, they enjoy much more conformational freedom that the
+Given that they are located at the protein's N-terminus, they enjoy much more conformational freedom than the
 other mutated residues, and hence may have moved more during the \gls{md} equilibration phase of the model
 creation (see \cref{sec:elec:methods:molec}). Regardless of its conformation, the Q8K mutation does not
 significantly impact the negative potential inside the constriction and as such is not expected to impact
@@ -1599,7 +1599,7 @@ barrier must be overcome to complete the translocation.
 %
 
 Using the same methodology that was used with \gls{ssdna} translocation through \gls{frac} in
-\cref{sec:elec:frac}, we used a full atom \gls{dsdna} model to map out the electrostatic energy landscape of
+\cref{sec:elec:frac}, we used a full-atom \gls{dsdna} model to map out the electrostatic energy landscape of
 \gls{dna} translocation through the \gls{clya} variants discussed above at \SI{0.15}{\Molar}
 (\cref{fig:clya_mutants_dsdna_0150}) and \SI{2.5}{\Molar} (\cref{fig:clya_mutants_dsdna_2500}) ionic
 strengths. Here, a bead model is not needed since the long persistence length of \gls{dsdna}
@@ -1613,7 +1613,7 @@ sufficiently wide (\SI{33}{\angstrom}) to accommodate the full width of a \gls{d
 
 Upon entry into the pore from the \cisi{} side ($\zdna = \mSI{200}{\angstrom}$,
 \cref{fig:clya_mutants_dsdna_0150_potential}, top), the S110R mutation interacts favorably with the \gls{dna}
-strand, preventing the gradual \SI{+8}{\kT} rise in energy observed when \gls{clya-as} when the \gls{dna}
+strand, preventing the gradual \SI{+8}{\kT} rise in energy observed for \gls{clya-as} when the \gls{dna}
 moves towards the location of the  D64R (or Q56R) mutation in the middle of the lumen ($\zdna =
 \mSI{150}{\angstrom}$, \cref{fig:clya_mutants_dsdna_0150_potential}, middle). When moving further down, the
 Q56R mutation in \gls{clya-rr56} and \gls{clya-rr56k} manages to limit the energy increase compared to
@@ -1656,7 +1656,7 @@ concentrations and will hence be discussed in the next section.
   Net electrostatic energy ($\energyelec$, \cref{eq:electrostatic_energy}), at physiological ionic strength
   (\SI{150}{\mM}), for a \SI{51}{\bp} piece of \gls{dsdna} (\SI{\approx175}{\angstrom}) as a function of its
   $z$-position ($z_{\mathrm{DNA}}$) inside the \gls{clya} variants AS, R, RR, RR$_{56}$ and RR$_{56}$K. The
-  mutation S110R eliminates the \SI{8}{\kT} energy penalty for \gls{dsdna} to enter \lumen{} of \gls{clya}
+  mutation S110R eliminates the \SI{8}{\kT} energy penalty for \gls{dsdna} to enter the \lumen{} of \gls{clya}
   from the \cisi{} side up until \SI{150}{\angstrom}. In contrast to D64R, which briefly promotes the
   downwards motion up of \gls{dsdna} starting from \SI{150}{\angstrom}, Q56R only manages to slow the rise of
   the energy barrier. Once inside the constriction, the Q8K mutation results in an energy drop from
@@ -1666,7 +1666,7 @@ concentrations and will hence be discussed in the next section.
   %
   Vertical and horizontal cross-sections of the electrostatic potential ($\potential$) inside the \gls{clya}
   variants as the \gls{dsdna} begins to enter the \cisi{} entrance (\SI{200}{\angstrom}, top), reaches the
-  center of the \lumen{} (\SI{150}{\angstrom}, middle) and fully entered the \transi{} constriction
+  center of the \lumen{} (\SI{150}{\angstrom}, middle) and has fully entered the \transi{} constriction
   (\SI{65}{\angstrom}, bottom). The locations of the horizontal slices are indicated using a gray line
   (\sliceline).
   %
@@ -1729,12 +1729,12 @@ concentrations and will hence be discussed in the next section.
 
 As we shall see in the next chapter, at positive bias voltages the \gls{eof} in \gls{clya} flows from
 \transi{} to \cisi{} and hence exerts a significant amount of upward force on the \gls{dna}, pushing it back
-towards \cisi{} entry. If the electro-osmotic force is equal to half the electrophoretic force---a
+towards the \cisi{} entry. If the electro-osmotic force is equal to half the electrophoretic force---a
 conservative estimate---any energy gains due to the electrophoretic force will be cut in half. In other words,
 this would equate to an effective charge of \SI{-1}{\ec\per\bp} instead of \SI{-2}{\ec\per\bp}. In order to
 successfully translocate, the \gls{dsdna} strand must reduce its energy sufficiently to overcome the
 \SI{\approx60}{\kT} energy barrier presented by the constriction.  Moving the \gls{dna} strand from the
-\cisi{} entry to top of the energy barrier (\cref{eq:ep_energy_dna}, $n_1 = 0$, $n_2 = 41$, $z_1 =
+\cisi{} entry to the top of the energy barrier (\cref{eq:ep_energy_dna}, $n_1 = 0$, $n_2 = 41$, $z_1 =
 \mSI{200}{\angstrom}$, $z_2 = \mSI{65}{\angstrom}$, $q_{\textrm{base}} = \mSI{-1}{\ec}$, $\vbias =
 \mSI{+100}{\mV}$) yields an energy reduction of $\Delta \gibbs^{\textrm{ep}} = \mSI{-76}{\kT}$, which should
 indeed be sufficient to overcome the barrier. However, for the \gls{dna} to reduce its energy by such amounts,
@@ -1750,16 +1750,16 @@ mutation, allowing it to sufficiently reduce its energy and eventually overcome 
 constriction. Note that this analysis presents the situation where the \gls{dsdna} is aligned perfectly with
 the entry of the pore, which will often not be the case in reality. Additionally, outside of the pore, the
 relative magnitude of the electro-osmotic force is likely to be significantly stronger than its
-electrophoretic counterpart, which would further reduce the chances of \gls{dna} to enter \gls{clya} in the
+electrophoretic counterpart, which would further reduce the chances of \gls{dna} entering \gls{clya} in the
 first place.
 
 
 \subsubsection{High ionic strength smooths out and lowers energy barriers.} 
 %
 
-At an ionic strength of \SI{2.5}{\Molar}, no large differences are observed between energy landscapes of the
+At an ionic strength of \SI{2.5}{\Molar}, no large differences are observed between the energy landscapes of the
 different \gls{clya} mutants (\cref{fig:clya_mutants_dsdna_2500_energy}). As the \gls{dsdna} enters the pore
-from \cisi{} side, its $\energyelec$ remains flat until the it reaches the constriction ($200 > \zdna >
+from the \cisi{} side, its $\energyelec$ remains flat until it reaches the constriction ($200 > \zdna >
 \mSI{100}{\angstrom}$), after which it rises rapidly by \SI{\approx+10}{\kT} inside the constriction. As
 discussed in the previous paragraph, at $\zdna = \mSI{100}{\angstrom}$ the \gls{dna} strand will have
 decreased its energy by $\Delta \gibbs^{\textrm{ep}} = \mSI{-76}{\kT}$, which exceeds the energy barrier at
@@ -1837,7 +1837,7 @@ properly model the behavior of the \gls{ssdna}- and \gls{dsdna}-rotaxanes within
 \subsubsection{System setup and energy calculation.}
 %
 
-The same piece of \SI{51}{\bp} \gls{dsdna} from previous sections was placed inside \gls{clya-as} at a fixed
+The same piece of \SI{51}{\bp} \gls{dsdna} from the previous sections was placed inside \gls{clya-as} at a fixed
 height ($\zdna = \mSI{60}{\angstrom}$). Next, the \gls{dna} was moved away from the center of the
 constriction ($x = 0$, $y = 0$), using cylindrical coordinates $\rpos_{\mathrm{DNA}} = (r, \phi)$ such that
 $x = r \cos{\phi}$ and $y = r \sin{\phi}$:
@@ -1853,7 +1853,7 @@ $x = r \cos{\phi}$ and $y = r \sin{\phi}$:
 %
 resulting in 177 unique systems (\ie~1 reference system with only the pore, 88 reference systems with only the
 DNA and 88 systems containing the pore and the DNA). The electrostatic potentials and energies at an ionic
-strength of \SI{2}{\Molar} where computed as before with \gls{apbs}, using two sequential focusing
+strength of \SI{2}{\Molar} were computed as before with \gls{apbs}, using two sequential focusing
 calculations (coarse grid: \apbsgrid{500}{500}{700}{\angstrom} size with
 \apbsgrid{1.42}{1.42}{0.87}{\angstrom} spacing; fine grid: \apbsgrid{175}{175}{400}{\angstrom} size with
 \apbsgrid{0.50}{0.50}{0.50}{\angstrom} spacing). The energy cost (or gain) for moving the \gls{dna} away from
@@ -1885,11 +1885,11 @@ which do not (explicitly) include the electrostatic interaction between them. He
 lack of repulsion between the \gls{dna} strand and the walls of the pore, one approach could be to
 artificially increase the confinement by reducing the diameter of the latter to an `effective' pore size.
 The angle-averaged relative energy $\langle \Delta \energyelec_{r=0} \rangle_{\phi}$
-(\cref{fig:clya_dsdna_constriction_energy_averaged}) reveals a quasi exponential increase of energy required to
+(\cref{fig:clya_dsdna_constriction_energy_averaged}) reveals a quasi-exponential increase in energy required to
 move a mere \SI{5}{\angstrom} away from the center of the pore: from \SIrange{0}{7}{\kT}. Even a small offset confers a
 significant electrostatic energy penalty, with shifts of \SI{2.0}{\angstrom} and \SI{3.5}{\angstrom} giving
 rise to increases of \SI{1}{\kT} and \SI{3}{\kT}, respectively. Assuming Boltzmann statistics, the probability
-$\probability$ of the \gls{dna} to be present at a certain offset from the center of the pore
+$\probability$ of the \gls{dna} being present at a certain offset from the center of the pore
 (\cref{fig:clya_dsdna_constriction_energy_averaged}) is given by 
 %
 \begin{align}\label{eq:electrostatics_probability}
@@ -1900,7 +1900,7 @@ $\probability$ of the \gls{dna} to be present at a certain offset from the cente
 \end{align}
 %
 This means that at any given time, \SI{63}{\percent} and \SI{95}{\percent} of \gls{dna} molecules will be
-within radius of \SI{2.0}{\angstrom} and \SI{3.5}{\angstrom} from the center of the pore, respectively. Hence,
+within a radius of \SI{2.0}{\angstrom} and \SI{3.5}{\angstrom} from the center of the pore, respectively. Hence,
 when placing a cut-off at \SI{3}{\kT}, the electrostatic energy confines the DNA to a circular region with a
 radius of \SI{14.5}{\angstrom} ($\mSI{11}{\angstrom} + \mSI{3.5}{\angstrom}$), yielding an effective
 constriction size of \SI{29}{\angstrom}, instead of the traditional \SI{33}{\angstrom}.
@@ -1917,7 +1917,7 @@ on the distribution of the equilibrium electrostatic potential (\ie~without an e
 several variants of the \gls{plyab}, \gls{frac} and \gls{clya} nanopores. This enabled us to provide insights
 into experimentally observed properties such as the ion-selectivity and postulate the influence on second-order
 effects such as the electro-osmotic flow. Self-consistent computation of the electrostatic interaction
-energies between a translocating \gls{dna} strand and the \gls{frac} and \gls{clya} nanopores, provided
+energies between a translocating \gls{dna} strand and the \gls{frac} and \gls{clya} nanopores provided
 further insights into the \gls{dna} translocation mechanisms of these pores, confirming experimental
 observations.
 
@@ -1925,7 +1925,7 @@ The large (interior) size of the \gls{plyab} nanopore makes it particularly well
 proteins in their native state. However, experiments on the protein capture of three \gls{plyab}
 variants---namely wild-type, E2, and R---showed that only \gls{plyab-r} yielded blockades that provide
 sufficient information for protein identification~\cite{Huang-2020}. Analysis of the electrostatics of these
-three pores revealed the \lumen{} of all three pores was predominantly negative, but that \gls{plyab-r}
+three pores revealed that the \lumen{} of all three pores was predominantly negative, but that \gls{plyab-r}
 displayed a positive potential at its constriction, rather than a negative one. As expected, increasing the
 ionic strength from \SIrange{0.3}{1.0}{\Molar} significantly reduced the influence of the potential within the
 center of the pore. As a consequence of the competing forces on the \gls{edl} in \gls{plyab-r}, we propose
@@ -1940,7 +1940,7 @@ lowering the electrolyte pH from \pHrange{4.5}{7.5}~\cite{Huang-2017}. The compu
 analysis, which took into account the partial protonation of all titratable residues, revealed two key
 conclusions that support the experimental data. (1) The single charge reversal inside \gls{refrac} was
 sufficient to fully switch the electrostatic potential within the pore \lumen{} from negative to positive,
-indicating that also the direction of the is \gls{eof} reversed. (2) Whereas the lowering of the pH to 4.5
+indicating that the direction of the \gls{eof} is also reversed. (2) Whereas the lowering of the pH to 4.5
 also reduced the magnitude of the potential in \gls{wtfrac} by \SI{40}{\percent}, it remained similar for
 \gls{refrac}. Originally, the \gls{refrac} pore was developed to enable \gls{frac} to be used for \gls{dna}
 analysis~\cite{Wloka-2016}. To quantify the differences in the ability of both pores to translocate \gls{dna},
@@ -1948,8 +1948,8 @@ we computed the electrostatic energy cost of moving a piece of \gls{ssdna} acros
 even though the high energy barrier observed in \gls{wtfrac} was reduced by \SI{63}{\percent} in \gls{refrac},
 the energy barrier was still there, despite the favorable electrostatic interactions between the positively
 charged constriction and the negatively charged \gls{dna}. Likely, it is caused by a repulsive dielectric
-boundary force (see~\cref{eq:nanopores_electrostatic_force}), which results from the displacement of the high
-permittivity electrolyte by a low permittivity \gls{dna} strand. Nevertheless, a rough estimation indicates
+boundary force (see~\cref{eq:nanopores_electrostatic_force}), which results from the displacement of the
+high-permittivity electrolyte by a low-permittivity \gls{dna} strand. Nevertheless, a rough estimation indicates
 that the force exerted by the electric field on the \gls{dna} is sufficiently high to overcome the
 barrier in the case of \gls{refrac}, but not \gls{wtfrac}, in agreement with the experiments.
 
@@ -1964,7 +1964,7 @@ electrostatic potential differences within these pores at \SI{0.15}{\Molar} show
 \gls{dna} to be captured more easily. More importantly, we found that only \gls{clya-rr}'s D64R mutation, a
 charge reversal positioned in the center of the \lumen{}, was able to produce a positive potential within an
 otherwise highly negative environment. Subsequent energy calculations of a piece of translocating \gls{dsdna}
-at physiological conditions show that favorable interactions present in \gls{clya-rr} result in a lowering of
+under physiological conditions show that favorable interactions present in \gls{clya-rr} result in a lowering of
 the energy as it nears the high energy barrier (\SI{\approx60}{\kT}) located at the constriction. This
 suggests that, by allowing it to enter so deeply into the \lumen{} of the pore, only \gls{clya-rr} lets the
 \gls{dna} strand build up a sufficient amount of force to punch through the barrier of the constriction. At high ionic

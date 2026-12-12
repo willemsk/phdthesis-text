@@ -27,13 +27,13 @@ radius $r_{\text{int}}$
 \end{align}
 %
 with $x_i$, $y_i$ and $r_{\text{vdW},i}$ the $x$-coordinate, $y$-coordinate and van der Waals radius of atom
-$i$. All structure were aligned to minimize their RSMD to the initial structure, which has its center of mass
+$i$. All structures were aligned to minimize their RMSD to the initial structure, which has its center of mass
 at $(0,0,55)$.
 
 Our comparison shows that the \gls{md} structure does not deviate significantly from the crystal and
 \gls{cryo-em} structures in overall geometry. Moreover, the average nanopore diameter in the \cisi{} \lumen{}
-is closer to \SI{6}{\nm} than the \SI{5.5}{\nm} reported earlier~\cite{Willems-Ruic-Biesemans-2019} The value
-of \SI{5.5}{\nm} should be considered as a measure for the maximum size of a protein that can fit inside
+is closer to \SI{6}{\nm} than the \SI{5.5}{\nm} reported earlier~\cite{Willems-Ruic-Biesemans-2019}. The value
+of \SI{5.5}{\nm} should be considered as a measure of the maximum size of a protein that can fit inside
 dodecameric \gls{clya} without it touching the walls. The \SI{6}{\nm} diameter value given is the average
 \lumen{} diameter, which is slightly larger than \SI{5.5}{\nm} given that it includes---rather than
 excludes---all corrugations. 
@@ -53,8 +53,8 @@ excludes---all corrugations.
     Side and top view of the molecular surface of the \gls{clya-as} equilibrated with \gls{md} (left), with
     the crystal \pdbid{2WCD}~\cite{Mueller-2009} (middle) and \gls{cryo-em} \pdbid{6MRT}~\cite{Peng-2019}
     (right) structures. Surfaces were colored according to $r_{\text{int}}$, the distance of each atom from
-    the central axis of the pore, reduced with its van der Waals radius (see~\cref{eq:internal_radius}). The
-    traditional diameter of \SI{5.5}{\nm} and the \SI{6.0}{\nm} are outlined in orange and pink respectively.
+    the central axis of the pore, reduced by its van der Waals radius (see~\cref{eq:internal_radius}). The
+    traditional diameter of \SI{5.5}{\nm} and the \SI{6.0}{\nm} are outlined in orange and pink, respectively.
     Images were rendered using \gls{vmd}~\cite{Humphrey-1996}.
     %
   }\label{fig:transport_radius_comparison_surface}
@@ -144,7 +144,7 @@ ratio $\pna$ for various salt concentrations and voltages can be found in \cref{
 \section{Peak values of the radial potential profiles inside {ClyA-AS}}
 %
 
-The peak values of the radial electrostatic potential $\radpot$ at the \cisi{} entry, middle of the lumen and
+The peak values of the radial electrostatic potential $\radpot$ at the \cisi{} entry, the middle of the lumen, and
 the \transi{} constriction for \SIlist{0.005;0.05;0.15;0.5;5}{\Molar} \ce{NaCl} are summarized in
 \cref{tab:radial_potential}.
 
@@ -179,10 +179,10 @@ the \transi{} constriction for \SIlist{0.005;0.05;0.15;0.5;5}{\Molar} \ce{NaCl} 
 
 \clearpage
 
-\section{Surface integration to compute pore averaged values}
+\section{Surface integration to compute pore-averaged values}
 %
 
-The average pore values for quantity of interest $X$ were computed by \cref{eq:pore_surface_integral}
+The average pore values for a quantity of interest $X$ were computed by \cref{eq:pore_surface_integral}
 %
 \begin{align}\label{eq:pore_surface_integral}
   \left< X \right>_{\alpha} =
@@ -222,7 +222,7 @@ and
   \end{cases}
 \end{align}
 %
-with $d$ the distance from the nanopore wall and $r_\text{p}(z)$ is the radius of the pore at height $z$.
+with $d$ the distance from the nanopore wall and $r_\text{p}(z)$ the radius of the pore at height $z$.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Keep the following \cleardoublepage at the end of this file, 

@@ -34,7 +34,7 @@ distributions and what the distributions of multi-level bound states look like.
 %
 
 The simplest scenario is the decay of a single, bound state. Suppose we measure the duration of the bound state
-many times in an experiment. This involves measuring the time trace noting the capture and release times and
+many times in an experiment. This involves measuring the time trace, noting the capture and release times, and
 then plotting a histogram of events vs.~dwell time in the bound state. Since the energy obtained for the
 release of the molecule is thermal, the process is stochastic in nature and with growing event numbers the
 histogram approaches the underlying distribution associated with the kinetics of escaping from the bound
@@ -109,7 +109,7 @@ The variance is defined as the squared deviation from the expectation value
     \text{ .}
 \end{align*}
 %
-In case of an event distribution $F$, we also need to normalize by $\langle 1\rangle_F$ as above.  The
+In the case of an event distribution $F$, we also need to normalize by $\langle 1\rangle_F$ as above.  The
 expectation value of the squared time is given by
 %
 \begin{align*}
@@ -145,7 +145,7 @@ assume that each bound state can decay into another state \textit{via} the rate 
 more of the states to represent a free state where the molecule escapes, we can in principle describe trapping
 events with an arbitrary number of transitions between meta states before the escape of the molecule. The
 rates $m_{ij}$ of \cref{eq:multi_ode} are not entirely unrelated as they need to conserve probability. An
-obvious choice is to simply express the decrease of probability of a state as the increase of the other
+obvious choice is to simply express the decrease in probability of a state as the increase in the other
 states:
 %
 \begin{align}\label{eq:matrix_elements}
@@ -194,12 +194,12 @@ Finally using \cref{eq:matrix_elements}, we find
     \text{ .}
 \end{align}
 %
-\cref{eq:finalcoeffs} is a manifestation of the probability conservation in terms of a constraint on the
+\cref{eq:finalcoeffs} is a manifestation of probability conservation in terms of a constraint on the
 possible values of the coefficients.
 
 This derivation tells us that we can express probability distributions of an arbitrary state in an $N$-level
 system by a simple linear combination of all the exponentials with the transition rates present in the
-systems. Moreover, the coefficients of the exponential terms in the distribution functions are directly
+system. Moreover, the coefficients of the exponential terms in the distribution functions are directly
 related to the rates.
 
 
@@ -207,14 +207,14 @@ related to the rates.
 
 Extracting events from time-series data and plotting a histogram of the dwell time will yield the event
 distribution function. In a multi-state system, the observed event may be a consequence of multiple different
-states with transition rates between each other. If the experiment or the data analysis technique does not
+states with transition rates between them. If the experiment or the data analysis technique does not
 distinguish between these states but groups them together, what we observe may be the sum of multiple event
 distributions.
 
 Event distributions are, as shown \eg~in \cref{eq:event_distri}, mathematically equivalent to probability
 distributions, only their interpretation differs. When solving the \gls{ode} of \cref{eq:multi_ode} for event
 distributions instead of probability distributions, we can proceed completely analogously.  Only when we apply
-the initial conditions, we need to choose a normalization to events as in \cref{eq:event_distri}, rather than
+the initial conditions do we need to choose a normalization to events as in \cref{eq:event_distri}, rather than
 a normalization to probabilities. This is then also reflected in the way that expectation values are
 calculated, as was shown in \cref{eq:event_distri_norm}.
 
@@ -230,7 +230,7 @@ distinguish between the levels $\alpha,\dots,\beta$, we observe a compound event
 Now $F_{\alpha,\dots,\beta}$ not only contains the sum of all independent event distributions in the states
 $\alpha,\dots,\beta$, it also contains all interactions between the states $\alpha,\dots,\beta$ and all other
 states. Note that we only need a single overall event normalization $F_0$ since the probabilities of finding
-the molecule in one of the many states at $t=0$ is set by the initial conditions chosen when solving the
+the molecule in one of the many states at $t=0$ are set by the initial conditions chosen when solving the
 \gls{ode} of \cref{eq:multi_ode}. All differences between the distributions at time $t$ are then a consequence
 of the intrinsic rates between states.
 
@@ -309,7 +309,7 @@ from different experiments. The compound distribution function can then be expre
 \end{align*}
 %
 where $\xi$ denotes the experiment and $F^{\xi}_{\alpha,\dots,\beta}$ is the compound distribution function of
-experiment $\xi$. Using \cref{eq:compound_distri} we find
+experiment $\xi$. Using \cref{eq:compound_distri}, we find
 %
 \begin{align}\label{eq:exp_sum_distri}
     \mathcal{F} = \sum_\xi\sum_{\ell, m=1}^N F_0^\xi A_{\ell m}\rate^{\xi} _{\ell m}
@@ -328,7 +328,7 @@ can assume the rates to be independent of the experiments, \textit{i.e.},
    \text{ .}
 \end{align}
 %
-Using \cref{eq:exp_sum_distri,eq:exp_independent} we can therefore express the average dwell time as
+Using \cref{eq:exp_sum_distri,eq:exp_independent}, we can therefore express the average dwell time as
 %
 \begin{align*}
     \tau = \frac{\langle t\rangle_{\mathcal{F}}}{\langle 1\rangle_{\mathcal{F}}}
@@ -341,7 +341,7 @@ Using \cref{eq:exp_sum_distri,eq:exp_independent} we can therefore express the a
 %
 which is identical to \cref{eq:exp_dwell_time}. This means that as long as the experimental conditions are
 sufficiently close, we can simply sum up the results of experiments. On the other hand, if we have systematic
-differences in rates (\ie~$\rate^\xi_{\ell m}$ varies systematically between experiments) the above treatment
+differences in rates (\ie~$\rate^\xi_{\ell m}$ varies systematically between experiments), the above treatment
 can be easily extended to generalize the computation of average dwell times in the presence of systematic
 errors.
 
@@ -361,7 +361,7 @@ In that case, we find that the total measured event distribution function is giv
 The main observation, in that case, is that $F^A$ and $F^B$ may contain completely different rates and that the
 rates of $F^A$ and $F^B$ are not related as in \cref{eq:finalcoeffs}. A way to distinguish these types of
 distribution functions would be to quantify the capture ratio $F^A_0/F^B_0$ in terms of experimental
-conditions. Modifying the capture ratio would then yield predictable behavior of the ratio $F^A/F^B$ which can
+conditions. Modifying the capture ratio would then yield predictable behavior of the ratio $F^A/F^B$, which can
 be used to untangle the two independent physical processes.
 
 
@@ -372,7 +372,7 @@ be used to untangle the two independent physical processes.
 
 We want to derive an expression for the dwell time of a molecule confined in a potential well with a single
 barrier as illustrated in \cref{fig:single_barrier}. This treatment will be useful as a stepping stone to a
-double barrier model but it will also tell us why the molecule trapped in a nanopore cannot be described by a
+double barrier model, but it will also tell us why the molecule trapped in a nanopore cannot be described by a
 single barrier model.
 
 \onefiguresource{%
@@ -452,9 +452,9 @@ Then the scattering rate $\rate$ into some final state can be expressed as
 \end{align}
 %
 where $Z$ is the density of states and $c$ is the transition rate from an initial state at energy $\kinetic$
-into a final state. The density of states is assumed to be energy independent which means that the molecule
+into a final state. The density of states is assumed to be energy independent, which means that the molecule
 can only have a fixed number of internal states, irrespective of the kinetic energy it picks up. Note that the
-transition rate $c$ could in principle depend on the internal states of the molecule but we neglected this as
+transition rate $c$ could in principle depend on the internal states of the molecule, but we neglected this as
 well. We will view the escape rate of the molecule from the potential well as an instantaneous scattering
 event that takes it over the barrier.
 
@@ -497,7 +497,7 @@ contributions:
 \end{align}
 %
 where the steric contribution $\barrier^{\cis}_{\steric,0}$ accounts for all interactions of the molecule
-within the potential well that are not electrostatic in nature (\textit{e.g.}~size related effects). The
+within the potential well that are not electrostatic in nature (\textit{e.g.}~size-related effects). The
 barrier contribution from the electrostatic interactions can be expressed as
 %
 \begin{align}\label{eq:barrier_static}
@@ -521,7 +521,7 @@ and a force due to the electro-osmotic flow and can therefore be split up as
     \text{ .}
 \end{align}
 %
-We will assume that both of these external forces are constant throughout the nanopore and therefore the
+We will assume that both of these external forces are constant throughout the nanopore, and therefore the
 associated energy potentials are linear in space as is illustrated in \cref{fig:single_barrier}. Thus we can
 express the potential energies due to the external forces as
 %
@@ -535,7 +535,7 @@ where $\forceep$ is the constant electrophoretic force and $\forceosm$ is the co
 electro-osmotic force on the molecule. Note the sign in front of the force since the force points down the
 slope of the potential energy.
 
-Using the energy potentials we can compute the effect of the external fields on the energy barrier as
+Using the energy potentials, we can compute the effect of the external fields on the energy barrier as
 %
 \begin{align*}
     \Delta \Eep^\cis = \Eep(\xcis) - \Eep(\xmin)
@@ -584,7 +584,7 @@ force of \cref{eq:forceep}, where we defined the parameter $\Neo$ that we will r
 order to experience the same force \textit{via} electrophoresis. Thus if $\Nnet = -\Neo$, the net external
 force on the molecule vanishes.
 
-Using \cref{eq:barrier,eq:barrier_static,eq:barrier_ext} we find for the total barrier height
+Using \cref{eq:barrier,eq:barrier_static,eq:barrier_ext}, we find for the total barrier height
 %
 \begin{align}\label{eq:cisbarrier}
     \barrier^\cis = \barrier^{\cis}_{\steric,0} + \barrier^{\cis}_{\static,0}
@@ -612,7 +612,7 @@ $\barrier^{\cis}_{\static,0}$, respectively, have been absorbed into the effecti
 $\rate^{\cis}_{\rm{eff}}$.
 
 We immediately see that in a single barrier model the dwell time has to monotonically increase or decrease
-with the applied bias.  Data that exhibits a maximum as a function of $\vbias$, such as the dwell time data of
+with the applied bias.  Data that exhibit a maximum as a function of $\vbias$, such as the dwell time data of
 \cref{ch:trapping}, cannot be described by the single barrier model.
 
 
@@ -674,7 +674,7 @@ with the applied bias.  Data that exhibits a maximum as a function of $\vbias$, 
   \textbf{Escape from a double barrier system.}
   %
   Molecule (blue ball) trapped in between two energy barriers $\barrier^\cis$ and $\barrier^\trans$. By
-  picking up kinetic energy $\kinetic$ from its environment it can transition through either barrier towards
+  picking up kinetic energy $\kinetic$ from its environment, it can transition through either barrier towards
   \cisi{} or \transi{}.
   %
 }{b}
@@ -696,7 +696,7 @@ molecule can escape towards the \transi{} side with a finite probability. We can
         \text{ .}
 \end{align*}
 %
-Note, however, the opposite sign in front of the external barrier contribution. This indicated that
+Note, however, the opposite sign in front of the external barrier contribution. This indicates that
 the external force points in the same direction as the \transi{} exit, rather than the opposite.
 
 Then the dwell time is given by the inverse of the sum of rates over either barrier
@@ -732,7 +732,7 @@ The translocation probability is given by the ratio of the \transi{} escape rate
 The intrinsic, size-related probability for translocation without any trapping of the tag or applied fields
 can be directly computed as the ratio $\rate^{\trans}_{\rm{eff}}/(\rate^{\cis}_{\rm{eff}} +
 \rate^{\trans}_{\rm eff})$, which is a small number in the case of a large molecule trying to pass through a
-nanopore with a narrow \transi{} constriction as shown in the \cref{ch:trapping}.
+nanopore with a narrow \transi{} constriction as shown in \cref{ch:trapping}.
 
 
 \section{Experimentally observed behavior of tagged {DHFR}}
@@ -835,13 +835,13 @@ induced by the \DHFR{4}{S} variants (\cref{fig:trapping_traces,tab:dhfr_iresp}) 
 ($\ilevel{1}$) with relative residual current values ($\iresp$), expressed as a percentage of the open-pore
 current ($\iopen$), of \SI{67.4 \pm 2.1}{\percent}, \SI{71.3 \pm 0.6}{\percent}, \SI{72.8 \pm 1.0}{\percent},
 \SI{74.1 \pm 0.4}{\percent} and \SI{74.9 \pm 0.7}{\percent} for \DHFR{4}{S}, \DHFR{4}{I}, \DHFR{4}{C},
-\DHFR{4}{O1}, \DHFR{4}{O2}, respectively. As observed for other proteins~\cite{Soskine-2012,Soskine-2013,
+\DHFR{4}{O1} and \DHFR{4}{O2}, respectively. As observed for other proteins~\cite{Soskine-2012,Soskine-2013,
 Soskine-Biesemans-2015,Biesemans-2015}, \DHFR{4}{S}, \DHFR{4}{O1} and \DHFR{4}{O2} also displayed a second
-current level ($\ilevel{2}$) with $\iresp$ values of \SI{46.4 \pm 0.2}{\percent} \SI{57.0 \pm 1.0}{\percent}
+current level ($\ilevel{2}$) with $\iresp$ values of \SI{46.4 \pm 0.2}{\percent}, \SI{57.0 \pm 1.0}{\percent}, and
 \SI{58.0 \pm 0.9}{\percent}, respectively (\cref{tab:dhfr_iresp}). \DHFR{4}{I} and \DHFR{4}{C} also
-occasionally dwelled on a second current level, however, the dwell time at this level was too short to allow
+occasionally dwelled on a second current level; however, the dwell time at this level was too short to allow
 reliable determination of the $\iresp$ (\cref{fig:trapping_blockades}). \DHFR{4}{O1} often visited a third
-current level ($\ilevel{3}$) with $\iresp$ of \SI{38.7\pm 1.1}{\percent}. It is likely that the multiple
+current level ($\ilevel{3}$) with an $\iresp$ of \SI{38.7\pm 1.1}{\percent}. It is likely that the multiple
 current levels observed for the different \gls{dhfr} variants reflect the residence of the protein in
 different physical locations inside the nanopore~\cite{Soskine-2012}.
 
@@ -980,17 +980,17 @@ proteins remain folded and active inside \gls{clya}.
 
 The double barrier model of \cref{eq:double_barrier_complex} in its current form cannot adequately account for
 the body charge variations of \gls{dhfr}\@. Consider for example the body charge variants \DHFR{4}{I},
-\DHFR{4}{C}, and \DHFR{4}{O1} which share the same number of body charges, so that our model would predict the
+\DHFR{4}{C}, and \DHFR{4}{O1}, which share the same number of body charges, so that our model would predict the
 same dwell time (\cref{fig:trapping_model_comparison_body_complex}). However, the body charges of these
-variations are at different locations and as a consequence, they exhibit different dwell times as can be seen
+variations are at different locations and, as a consequence, they exhibit different dwell times as can be seen
 in \cref{fig:trapping_dwell_times_body_data} of \cref{ch:trapping}. The reason for this is that the model
-describes the trapping mechanism as a function of the tag charge number $\Ntag$ only, while body charge-related
+describes the trapping mechanism as a function of the tag charge number $\Ntag$ only, while body-charge-related
 barrier modifications are absorbed into the constant terms $\barrier^{\cis/\trans}_{\static,0}$ of
 \cref{eq:static-barrier}.
 
-If we wanted to modify \cref{eq:static-barrier} such that it can account for changes in the trapping behavior
+If we wanted to modify \cref{eq:static-barrier} such that it can account for changes in the trapping behavior,
 we would need to account for the location of the body charges as is evident from the dwell time data sets of
-\DHFR{4}{I}, \DHFR{4}{C}, and \DHFR{4}{O1}. Such a model would drastically increase in complexity and it is
+\DHFR{4}{I}, \DHFR{4}{C}, and \DHFR{4}{O1}. Such a model would drastically increase in complexity, and it is
 not clear whether it can still be formulated analytically in a reasonable way. In that case, it may in fact be
 more workable to use more refined APBS simulations or even a full molecular dynamics simulation to compute
 parameters for the trapping.
@@ -1041,9 +1041,9 @@ parameters for the trapping.
     \DHFR{$\Ntag$}{O1}, fitted with the simple barrier model of \cref{eq:double_barrier_simple} and the full
     double barrier model of \cref{eq:double_barrier_complex}, respectively. The annotated threshold voltages
     for (\subref{fig:trapping_model_comparison_o1_simple}) and
-    (\subref{fig:trapping_model_comparison_o1_complex}) were computed by respectively
-    \cref{eq:threshold_voltage_simple} and \cref{eq:threshold_voltage_complex}. Solid lines represent the
-    double barrier dwell time while the dotted lines show the dwell times due the \cisi{} (low to high) and
+    (\subref{fig:trapping_model_comparison_o1_complex}) were computed by
+    \cref{eq:threshold_voltage_simple} and \cref{eq:threshold_voltage_complex}, respectively. Solid lines represent the
+    double barrier dwell time while the dotted lines show the dwell times due to the \cisi{} (low to high) and
     \transi{} (high to low) barriers. Fitting parameters can be found in \cref{tab:fitting_parameters_simple}.
     %
     }\label{fig:trapping_model_comparison}
@@ -1057,7 +1057,7 @@ parameters for the trapping.
 Despite this limitation, the double barrier model is essentially a representation of how the tag is anchored
 to the electrostatic minimum in the pore, and hence we can deduce the way the body charge variations will
 impact trapping. For example, if we modify the charge on the far end of the body with respect to the tag
-location (\textit{i.e.},~far away from the tag). We hypothesize that the barriers responsible for trapping the
+location (\textit{i.e.},~far away from the tag), we hypothesize that the barriers responsible for trapping the
 tag will not be changed meaningfully---aside from the electrophoretic force which is included in the double
 barrier model (\cref{eq:double_barrier_complex}). Indeed, taking the model parameters of
 \cref{tab:fitting_params_complex} obtained from the fit to the \DHFR{$\Ntag$}{O2} data set and predicting the
@@ -1110,7 +1110,7 @@ effectively modifying the net charge on the tag. In that case, we expect that ou
   \end{tabularx}
   %
   \begin{tablenotes}
-    \item[a] Fitting coefficients for \cref{eq:double_barrier_simple} of the \cref{ch:trapping}.
+    \item[a] Fitting coefficients for \cref{eq:double_barrier_simple} of \cref{ch:trapping}.
     \item[b] Errors represent one sigma confidence intervals.
   \end{tablenotes}
   %
@@ -1123,7 +1123,7 @@ effectively modifying the net charge on the tag. In that case, we expect that ou
 \subsection{Material suppliers}
 %
 
-Unless otherwise specified all chemicals were bought from Sigma-Aldrich (Overijse, Belgium). \Gls{dna} was
+Unless otherwise specified, all chemicals were bought from Sigma-Aldrich (Overijse, Belgium). \Gls{dna} was
 purchased from Integrated DNA Technologies (IDT, Leuven, Belgium), enzymes from Fermentas (Merelbeke, Belgium)
 and lipids from Avanti Polar Lipids (Alabaster, USA).
 
@@ -1137,16 +1137,16 @@ and lipids from Avanti Polar Lipids (Alabaster, USA).
 
 The \DHFR{4}{S} \gls{dna} construct was built from the \DHFRt\ construct~\cite{Soskine-Biesemans-2015} by
 inserting an additional alanine residue at position 175 (located in the fusion tag). \DHFRt\ contains two
-mutations with respect to wild type \textit{E. coli} \gls{dhfr} (C85A and C152S) and has a C-terminal fusion
+mutations with respect to wild-type \textit{E. coli} \gls{dhfr} (C85A and C152S) and has a C-terminal fusion
 tag which possesses five net positive charges and ends with a Strep-tag. To construct \DHFR{4}{S}, the \DHFRt\
 circular \gls{dna} template was amplified using the \code{175Ala frwd} (forward) and \code{T7 terminator}
 (reverse) primers (\cref{tab:primers}) in the following \gls{pcr} reaction: \SI{\approx200}{\nano\gram} of
 template plasmid and \SI{\approx16}{\uM} of forward and reverse primers were mixed in \SI{0.3}{\milli\litre}
 final volume of \gls{pcr} mix, which contained \SI{150}{\micro\litre} RED Taq Ready Mix (Sigma-Aldrich). We
-performed 34 \gls{pcr} cycles following a pre-incubation step at \SI{98}{\celsius} for \SI{30}{\second}cycling
-protocol: denaturation at \SI{98}{\celsius} for \SI{10}{\second}, annealing at \SI{52}{\celsius} for
+performed 34 \gls{pcr} cycles following a pre-incubation step at \SI{98}{\celsius} for \SI{30}{\second}; the cycling
+protocol was: denaturation at \SI{98}{\celsius} for \SI{10}{\second}, annealing at \SI{52}{\celsius} for
 \SI{30}{\second}, extension at \SI{72}{\celsius} for \SI{60}{\second}; and a final elongation step at
-\SI{72}{\celsius} for \SI{10}{\minute}. The resulting \gls{pcr} product was clean-upped using the QIAquick
+\SI{72}{\celsius} for \SI{10}{\minute}. The resulting \gls{pcr} product was cleaned up using the QIAquick
 \gls{pcr} purification kit (Qiagen) and further gel purified using the QIAquick Gel Extraction Kit (Qiagen)
 before it was cloned into a pT7 expression plasmid (pT7-SC1)~\cite{Miles-2001} by the MEGAWHOP
 procedure~\cite{Miyazaki-2011}: \SI{\approx400}{\nano\gram} of the purified \gls{pcr} product was mixed with
@@ -1205,9 +1205,9 @@ SAWSHPQFEK**
 
 The positions for introduction of negatively charged glutamate residues into \DHFR{4}{S} were chosen after
 multiple sequence alignment of \textit{E. coli} \gls{dhfr} (\pdbid{1RH3}, BLAST, 250 results) and
-identification of the residues that were located on the opposite end of the molecule than the 4+tag, and which
+identification of the residues that were located on the opposite end of the molecule from the 4+tag, and which
 during evolution had already converted to glutamate in some sequences. In all \DHFR{4}{S} variants described
-in this work two native residues of \DHFR{4}{S} were mutated, resulting in \gls{dhfr} constructs with two
+in this work, two native residues of \DHFR{4}{S} were mutated, resulting in \gls{dhfr} constructs with two
 (\DHFR{4}{C}; A82E/A83E), (\DHFR{4}{I}; V88E/P89E), (\DHFR{4}{O1}; T68E/R71Q) or three (\DHFR{4}{O2};
 T68E/R71E) extra negative charges. To construct the \DHFR{4}{C}, \DHFR{4}{I} and \DHFR{4}{O2} mutants, the
 \DHFR{4}{S} gene was amplified using the \code{C-frwd}, \code{I-frwd} or \code{O2-frwd} primer, respectively,
@@ -1280,16 +1280,16 @@ transformed into E. cloni\textsuperscript{\textregistered} EXPRESS BL21(DE3) cel
 and transformants were selected on LB agar plates supplemented with \SI{100}{\micro\gram\per\milli\litre}
 ampicillin after overnight growth at \SI{37}{\celsius}. The resulting colonies were grown at \SI{37}{\celsius}
 in 2xYT medium supplemented with \SI{100}{\micro\gram\per\milli\litre} ampicillin until the O.D. at
-\SI{600}{\nano\meter} was \num{\approx 0.8} (\SI{200}{rpm} shaking). The \gls{dhfr} expression was
+\SI{600}{\nano\meter} was \num{\approx 0.8} (\SI{200}{rpm} shaking). \Gls{dhfr} expression was
 subsequently induced by addition of \SI{0.5}{\mM} \ce{IPTG} (isopropyl \textbeta-D-1-thiogalactopyranoside),
 and the temperature was switched to \SI{25}{\celsius} for overnight growth (200~rpm shaking). The next day the
 bacteria were harvested by centrifugation at \SI{6000}{g} at \SI{4}{\celsius} for \SI{25}{\minute} and the
 resulting pellets were frozen at \SI{-80}{\celsius} until further use.
 
-Bacterial pellets originating from \SI{50}{\milli\litre} culture were resuspended in \SI{30}{\milli\litre}
+Bacterial pellets originating from a \SI{50}{\milli\litre} culture were resuspended in \SI{30}{\milli\litre}
 lysis buffer (\SI{150}{\mM} \ce{NaCl}, \SI{15}{\mM} \ce{Tris-HCl} \pH{7.5}, \SI{1}{\mM} \ce{MgCl2},
 \SI{0.2}{units\per\milli\litre} DNase, \SI{10}{\micro\gram\per\milli\litre} lysozyme) and incubated at
-\SI{37}{\celsius} for \SI{20}{\minute}. After further disruption of the bacteria by probe sonification the
+\SI{37}{\celsius} for \SI{20}{\minute}. After further disruption of the bacteria by probe sonication, the
 crude lysate was clarified by centrifugation at \SI{6000}{g} at \SI{4}{\celsius} for \SI{30}{\minute}. The
 supernatant was allowed to bind to \SI{\approx 150}{\micro\litre} (bead volume) of
 Strep-Tactin\textsuperscript{\textregistered} Sepharose\textsuperscript{\textregistered} (IBA Lifesciences,
@@ -1311,20 +1311,20 @@ ClyA-WT: C87A, L99Q, E103G, F166Y, I203V, C285S, K294R and H307Y (the H307Y muta
 hexahistidine-tag added for purification)~\cite{Soskine-2013}. Transformants were selected after overnight
 growth at \SI{37}{\celsius} on LB agar plates supplemented with \SI{100}{\micro\gram\per\milli\litre}
 ampicillin. The resulting colonies were grown at \SI{37}{\celsius} (\SI{200}{rpm} shaking) in 2xYT medium
-supplemented with \SI{100}{\micro\gram\per\milli\litre} ampicillin until the O.D. at \SI{600}{\nano\metre} was
+supplemented with \SI{100}{\micro\gram\per\milli\litre} ampicillin until the O.D. at \SI{600}{\nano\meter} was
 \num{\approx 0.8}. \gls{clya-as} expression was then induced by addition of \SI{0.5}{\mM} IPTG, and the
 temperature was switched to \SI{25}{\celsius} for overnight growth (\SI{200}{rpm} shaking). The next day the
 bacteria were harvested by centrifugation at \SI{6000}{g} for \SI{25}{\minute} at \SI{4}{\celsius} and the
 pellets were stored at \SI{-80}{\celsius}.
 
-Pellets containing monomeric \gls{clya-as} arising from \SI{50}{\milli\litre} culture were thawed and
+Pellets containing monomeric \gls{clya-as} arising from a \SI{50}{\milli\litre} culture were thawed and
 resuspended in \SI{20}{\milli\litre} of wash buffer (\SI{10}{\mM} imidazole, \SI{150}{\mM} \ce{NaCl},
 \SI{15}{\mM} \ce{Tris-HCl} \pH{7.5}), supplemented with \SI{1}{\mM} \ce{MgCl2} and
 \SI{0.05}{units\per\milli\litre} of DNaseI. After lysis of the bacteria by probe sonication, the crude lysates
 were clarified by centrifugation at \SI{6000}{g} for \SI{20}{\minute} at \SI{4}{\celsius} and the supernatant
 was mixed with \SI{200}{\micro\litre} of \ce{Ni-NTA} resin (Qiagen, Hilden, Germany) equilibrated in wash
 buffer. After \SI{60}{\minute}, the resin was loaded into a Micro Bio Spin column (Bio-Rad, Hercules, USA) and
-washed with \SI{\approx 5}{\milli\litre} of the wash buffer. \gls{clya-as} was eluted with approximately
+washed with \SI{\approx 5}{\milli\litre} of the wash buffer. \gls{clya-as} was eluted with
 \SI{\approx0.5}{\milli\litre} of wash buffer containing \SI{300}{\mM} imidazole. \gls{clya-as} monomers were
 stored at \SI{4}{\celsius} until further use.
 
@@ -1353,7 +1353,7 @@ containing an orifice of \SI{\approx 100}{\micro\meter} in diameter. After pre-t
 \SI{\approx 5}{\micro\litre} of \SI{10}{\percent} hexadecane in pentane, a bilayer was formed by the addition
 of \SI{\approx 10}{\micro\litre} of 1,2-diphytanoyl-sn-glycero-3-phosphocholine (DPhPC) in pentane
 (\SI{10}{\milli\gram\per\milli\litre}) to both electrophysiology chambers. Typically, the addition of
-\SIrange{0.01}{0.1}{\nano\gram} of pre-oligomerised \gls{clya-as} to the \cisi{} compartment
+\SIrange{0.01}{0.1}{\nano\gram} of pre-oligomerized \gls{clya-as} to the \cisi{} compartment
 (\SI{0.5}{\milli\litre}) was sufficient to obtain a single channel. Since \gls{clya-as} nanopores displayed a
 higher open-pore current at positive than at negative applied potentials, the orientation of the pore could be
 easily assessed. All electrical recordings were carried out in \SI{150}{\mM} \ce{NaCl}, \SI{15}{\mM}
@@ -1372,7 +1372,7 @@ Ionic currents were sampled at \SI{10}{\kilo\hertz} and filtered with a \SI{2}{\
 filter.
 
 Residual current values ($\iresp$) of the different \gls{dhfr} variants were calculated by $\iresp =
-\rm{I}_b/\rm{I}_o$, in which $\rm{I}_b$ and $\rm{I}_o$ represent the blocked an open-pore current values,
+\rm{I}_b/\rm{I}_o$, in which $\rm{I}_b$ and $\rm{I}_o$ represent the blocked and open-pore current values,
 respectively. $\rm{I}_b$ and $\rm{I}_o$ values were calculated from Gaussian fits to all point current
 histograms (\SI{0.1}{\pA} bin size) from at least 3 individual single channels each displaying at least 50
 current blockades. The average residence time of the \gls{dhfr} mutants was determined using the `single
@@ -1383,7 +1383,7 @@ event collection was monitored manually.
 
 The average of the mean dwell times obtained from at least three single channels each displaying at least 100
 blockades was used to describe the average dwell time ($\dwelltime$) at every potential. For analysis of
-\gls{nadph} binding events to \DHFR{$\Ntag$}{O2}, traces were filtered digitally with a 8-pole low-pass Bessel
+\gls{nadph} binding events to \DHFR{$\Ntag$}{O2}, traces were filtered digitally with an 8-pole low-pass Bessel
 filter with a \SI{500}{\hertz} cutoff. Current transitions from L1 to L1\textsubscript{NADPH} were analyzed
 with the `single channel search' option in \code{Clampfit}. The detection threshold to collect the
 \gls{nadph}-induced events was set to \SI{2}{\pA} and events shorter than \SI{0.1}{\ms} were ignored. The
