@@ -24,7 +24,7 @@
 
 When measuring the dwell time of molecules in bound states such as when they are trapped in nanopores, we
 typically obtain a distribution of dwell times whose appearance yields direct information about the kinetics
-of the bound state. In this section, we will discuss how to extract kinematic information from such
+of the bound state. In this section, we will discuss how to extract kinetic information from such
 distributions and what the distributions of multi-level bound states look like.
 
 
@@ -44,7 +44,7 @@ For a single bound state with a rate of escape $\rate$, the probability distribu
 the bound state is given by the typical exponential distribution
 %
 \begin{align*}
-    f(t) = \rate \; e^{-\kbt}
+    f(t) = \rate \; e^{-\rate t}
     \text{ .}
 \end{align*}
 %
@@ -245,7 +245,7 @@ distribution function can be split up into exponential terms using \cref{eq:ansa
     \text{ .}
 \end{align}
 %
-Note that the rate $\rate_{\ell m}$ defined as appearing in the amplitude is to keep the analogy to the
+Note that the rate $\rate_{\ell m}$ is included in the amplitude to keep the analogy with the
 probability distribution of \cref{sec:trapping_appendix:single_bound_state}.  By fitting with a sum of
 exponentials, we can simply ignore the results for the coefficients $F_{0}$ and $A_{\ell m}$ and extract the
 rates $\rate_{\ell m}$ that are directly related to individual transitions between states.
@@ -365,15 +365,15 @@ conditions. Modifying the capture ratio would then yield predictable behavior of
 be used to untangle the two independent physical processes.
 
 
-\subsection{Escape from a single barrier system}
+\subsection{Escape from a single-barrier system}
 %
 \label{sec:trapping_appendix:single_barrier_system}
 %
 
 We want to derive an expression for the dwell time of a molecule confined in a potential well with a single
 barrier as illustrated in \cref{fig:single_barrier}. This treatment will be useful as a stepping stone to a
-double barrier model, but it will also tell us why the molecule trapped in a nanopore cannot be described by a
-single barrier model.
+double-barrier model, but it will also tell us why the molecule trapped in a nanopore cannot be described by a
+single-barrier model.
 
 \onefiguresource{%
 \begin{tikzpicture}[scale=1.5]
@@ -423,9 +423,9 @@ single barrier model.
 
 \end{tikzpicture}
 }{fig:single_barrier}{%
-  Escape from a single barrier system.
+  Escape from a single-barrier system.
 }{%
-  \textbf{Escape from a single barrier system.}
+  \textbf{Escape from a single-barrier system.}
   %
   Molecule (blue circle) trapped in a potential well defined by a nanopore and trying to overcome the energy
   barrier $\barrier^\cis$ by picking up the kinetic energy $\kinetic$ from its environment and then
@@ -531,8 +531,8 @@ express the potential energies due to the external forces as
     \text{ ,}
 \end{align*}
 %
-where $\forceep$ is the constant electrophoretic force and $\forceosm$ is the constant force due to the
-electro-osmotic force on the molecule. Note the sign in front of the force since the force points down the
+where $\forceep$ is the constant electrophoretic force and $\forceosm$ is the constant force exerted on the
+molecule by the electro-osmotic flow. Note the sign in front of the force since the force points down the
 slope of the potential energy.
 
 Using the energy potentials, we can compute the effect of the external fields on the energy barrier as
@@ -611,9 +611,9 @@ where the constant steric and electrostatic terms $\barrier^{\cis}_{\steric,0}$ 
 $\barrier^{\cis}_{\static,0}$, respectively, have been absorbed into the effective attempt rate
 $\rate^{\cis}_{\rm{eff}}$.
 
-We immediately see that in a single barrier model the dwell time has to monotonically increase or decrease
+We immediately see that in a single-barrier model the dwell time has to monotonically increase or decrease
 with the applied bias.  Data that exhibit a maximum as a function of $\vbias$, such as the dwell time data of
-\cref{ch:trapping}, cannot be described by the single barrier model.
+\cref{ch:trapping}, cannot be described by the single-barrier model.
 
 
 \onefiguresource{%
@@ -669,9 +669,9 @@ with the applied bias.  Data that exhibit a maximum as a function of $\vbias$, s
     \draw[->, thick, black] (-4,-1) --++ (1,0) node[anchor=north]{$x$};
 \end{tikzpicture}
 }{fig:second_barrier}{%
-  Escape from a double barrier system.
+  Escape from a double-barrier system.
   }{%
-  \textbf{Escape from a double barrier system.}
+  \textbf{Escape from a double-barrier system.}
   %
   Molecule (blue ball) trapped in between two energy barriers $\barrier^\cis$ and $\barrier^\trans$. By
   picking up kinetic energy $\kinetic$ from its environment, it can transition through either barrier towards
@@ -679,7 +679,7 @@ with the applied bias.  Data that exhibit a maximum as a function of $\vbias$, s
   %
 }{b}
 
-\subsection{Escape from a double barrier system}
+\subsection{Escape from a double-barrier system}
 %
 \label{sec:trapping_appendix:double_barrier}
 %
@@ -978,7 +978,7 @@ proteins remain folded and active inside \gls{clya}.
 \subsection{Not all charges on the body are equivalent}
 
 
-The double barrier model of \cref{eq:double_barrier_complex} in its current form cannot adequately account for
+The double-barrier model of \cref{eq:double_barrier_complex} in its current form cannot adequately account for
 the body charge variations of \gls{dhfr}\@. Consider for example the body charge variants \DHFR{4}{I},
 \DHFR{4}{C}, and \DHFR{4}{O1}, which share the same number of body charges, so that our model would predict the
 same dwell time (\cref{fig:trapping_model_comparison_body_complex}). However, the body charges of these
@@ -1027,7 +1027,7 @@ parameters for the trapping.
     \textbf{Effect of body and tag charge on the dwell time of {DHFR}.}
     %
     (\subref{fig:trapping_model_comparison_body_complex}) Predicted dwell times of the body charge variations
-    \DHFR{4}{S, -I, -C, -O1 and -O2} by \cref{eq:double_barrier} and using the parameters in
+    \DHFR{4}{S, -I, -C, -O1 and -O2} by \cref{eq:double_barrier_complex} and using the parameters in
     \cref{tab:fitting_params_complex}. Clearly, the location of the body charge plays an important, but
     uncaptured, role in determining the dwell time of \gls{dhfr}.
     %
@@ -1039,11 +1039,11 @@ parameters for the trapping.
     %
     are the voltage dependencies of the mean dwell time ($\dwelltime$) for several tag charge variants of
     \DHFR{$\Ntag$}{O1}, fitted with the simple barrier model of \cref{eq:double_barrier_simple} and the full
-    double barrier model of \cref{eq:double_barrier_complex}, respectively. The annotated threshold voltages
+    double-barrier model of \cref{eq:double_barrier_complex}, respectively. The annotated threshold voltages
     for (\subref{fig:trapping_model_comparison_o1_simple}) and
     (\subref{fig:trapping_model_comparison_o1_complex}) were computed by
     \cref{eq:threshold_voltage_simple} and \cref{eq:threshold_voltage_complex}, respectively. Solid lines represent the
-    double barrier dwell time while the dotted lines show the dwell times due to the \cisi{} (low to high) and
+    double-barrier dwell time while the dotted lines show the dwell times due to the \cisi{} (low to high) and
     \transi{} (high to low) barriers. Fitting parameters can be found in \cref{tab:fitting_parameters_simple}.
     %
     }\label{fig:trapping_model_comparison}
@@ -1054,7 +1054,7 @@ parameters for the trapping.
 \subsection{The distance from the tag matters}
 %
 
-Despite this limitation, the double barrier model is essentially a representation of how the tag is anchored
+Despite this limitation, the double-barrier model is essentially a representation of how the tag is anchored
 to the electrostatic minimum in the pore, and hence we can deduce the way the body charge variations will
 impact trapping. For example, if we modify the charge on the far end of the body with respect to the tag
 location (\textit{i.e.},~far away from the tag), we hypothesize that the barriers responsible for trapping the
@@ -1076,8 +1076,8 @@ effectively modifying the net charge on the tag. In that case, we expect that ou
 
   %
   \captionsetup{width=11cm}
-  \caption[Fitting parameters for the simple double barrier model.]{%
-          \textbf{Fitting parameters for the simple double barrier model.}\tnote{a}}
+  \caption[Fitting parameters for the simple double-barrier model.]{%
+          \textbf{Fitting parameters for the simple double-barrier model.}\tnote{a}}
   \label{tab:fitting_parameters_simple}
   %
 
@@ -1159,7 +1159,7 @@ for \SI{1}{\hour} at \SI{37}{\celsius} and the enzyme was inactivated by incubat
 \SI{5}{\minute}. Finally, \SI{0.5}{\micro\litre} of the resulting mixture was transformed into
 \SI{50}{\micro\litre} of E.~cloni\textsuperscript{\textregistered} 10G electrocompetent cells (Lucigen) by
 electroporation. The transformed bacteria were grown overnight at \SI{37}{\celsius} on LB agar plates
-supplemented with \SI{100} {\micro\gram\per\milli\litre} ampicillin. The identity of the clones was confirmed
+supplemented with \SI{100}{\micro\gram\per\milli\litre} ampicillin. The identity of the clones was confirmed
 by sequencing. \gls{dna} and protein sequences of \DHFR{4}{S} are listed below.
 
 %
@@ -1208,7 +1208,7 @@ multiple sequence alignment of \textit{E. coli} \gls{dhfr} (\pdbid{1RH3}, BLAST,
 identification of the residues that were located on the opposite end of the molecule from the 4+tag, and which
 during evolution had already converted to glutamate in some sequences. In all \DHFR{4}{S} variants described
 in this work, two native residues of \DHFR{4}{S} were mutated, resulting in \gls{dhfr} constructs with two
-(\DHFR{4}{C}; A82E/A83E), (\DHFR{4}{I}; V88E/P89E), (\DHFR{4}{O1}; T68E/R71Q) or three (\DHFR{4}{O2};
+(\DHFR{4}{C}: A82E/A83E; \DHFR{4}{I}: V88E/P89E; \DHFR{4}{O1}: T68E/R71Q) or three (\DHFR{4}{O2}:
 T68E/R71E) extra negative charges. To construct the \DHFR{4}{C}, \DHFR{4}{I} and \DHFR{4}{O2} mutants, the
 \DHFR{4}{S} gene was amplified using the \code{C-frwd}, \code{I-frwd} or \code{O2-frwd} primer, respectively,
 and the \code{T7 terminator} primer. The \gls{pcr} conditions and subsequent purification and cloning steps
@@ -1391,8 +1391,8 @@ process of event collection was monitored manually. The resulting event dwell ti
 the times between events ($\tau_{\rm{on}}$) were binned together as cumulative distributions and fitted to a
 single exponential to retrieve the \gls{nadph}-induced lifetimes ($\tau_{\rm{off}}$) and the
 \gls{nadph}-induced inter-event times ($\tau_{\rm{on}}$). The average amplitude of the events was derived from
-Gaussian fits to the conventional distributions of the events' amplitudes. Values for off and on rates were
-determined as $\rate_{\rm{off}} = 1/\tau_{\rm{off}}$ and $\rate_{\rm{off}} = \left(\tau_{\rm{on}} c
+Gaussian fits to the histograms of the events' amplitudes. Values for off and on rates were
+determined as $\rate_{\rm{off}} = 1/\tau_{\rm{off}}$ and $\rate_{\rm{on}} = \left(\tau_{\rm{on}} c
 \right)^{-1}$ with $c$ the concentration of \gls{nadph} added to the \transi{} solution. Final values for
 $\tau_{\rm{on}}$, $\tau_{\rm{off}}$, $\rate_{\rm{on}}$, $\rate_{\rm{off}}$ and event amplitudes are the
 averages derived from three single channel experiments, each analyzing at least 100 binding events on more
