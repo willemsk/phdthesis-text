@@ -1733,7 +1733,9 @@ De appendices kunnen desgevallend worden gebundeld in een apart boekdeel.
 \begin{textblock}{160}(0,210.0)
 \textblockcolour{}
 \vspace{-\parskip}
-\begin{center} \@date \end{center}
+\begin{center} \@date
+\ifdefined\thesisversion \\[0.5ex] {\small Version~\thesisversion}\fi
+\end{center}
 \end{textblock}
 % NEW PAGE
 %\pagenumbering{roman}

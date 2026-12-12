@@ -1,8 +1,8 @@
 # Versioning
 
 The thesis uses semantic versioning adapted to a document: `MAJOR.MINOR.PATCH`, tagged as `vMAJOR.MINOR.PATCH`.
-The version lives in [`version.tex`](version.tex) (`\thesisversion`). It is printed on the copyright page and
-added to the PDF keywords.
+The version lives in [`version.tex`](version.tex) (`\thesisversion`). It is printed on the title page (under the
+date), on the copyright page, and in the PDF keywords.
 
 | Part | Bump when a change… | Examples |
 |---|---|---|
