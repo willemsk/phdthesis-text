@@ -1,0 +1,1912 @@
+{
+ "all_scientific": {
+  "words": 53834,
+  "sentences": 1939,
+  "paragraphs": 466,
+  "sentence_length": {
+   "mean": 27.8,
+   "sd": 11.1,
+   "p10": 15.0,
+   "p50": 27.0,
+   "p90": 42.0,
+   "share_short_lt12": 0.046,
+   "share_long_gt40": 0.121,
+   "mean_abs_diff_consecutive": 11.5
+  },
+  "paragraph": {
+   "sentences_mean": 4.2,
+   "words_mean": 115.5,
+   "words_p10": 30,
+   "words_p90": 238
+  },
+  "per_1000_words": {
+   "comma": 62.62,
+   "semicolon": 0.52,
+   "colon": 2.17,
+   "em_dash": 2.23,
+   "en_dash": 0.69,
+   "parenthesis": 25.3,
+   "quote_marks": 2.38,
+   "question": 0.04,
+   "exclamation": 0.02,
+   "we": 4.98,
+   "our": 2.19,
+   "i": 0.32,
+   "passive": 14.58,
+   "hedges": 9.79,
+   "intensifiers": 3.94,
+   "citations": 12.41,
+   "contractions": 0.0,
+   "ie": 2.88,
+   "eg": 1.02
+  },
+  "sentence_initial_connective_share": 0.198,
+  "connectives_per_1000": {
+   "hence": 1.54,
+   "however": 1.11,
+   "because": 0.85,
+   "whereas": 0.65,
+   "note that": 0.63,
+   "rather": 0.58,
+   "for example": 0.54,
+   "first": 0.54,
+   "finally": 0.5,
+   "nevertheless": 0.35,
+   "additionally": 0.32,
+   "second": 0.3,
+   "that is": 0.3,
+   "moreover": 0.28,
+   "overall": 0.28,
+   "since": 0.26,
+   "thus": 0.22,
+   "although": 0.22,
+   "while": 0.22,
+   "indeed": 0.2,
+   "therefore": 0.19,
+   "interestingly": 0.19,
+   "instead": 0.19,
+   "to this end": 0.15,
+   "in contrast": 0.15,
+   "notably": 0.15,
+   "similarly": 0.15,
+   "in addition": 0.13,
+   "specifically": 0.13,
+   "in other words": 0.11,
+   "furthermore": 0.09,
+   "in particular": 0.09,
+   "importantly": 0.07,
+   "likewise": 0.07,
+   "yet": 0.07,
+   "as such": 0.06,
+   "as a result": 0.06,
+   "consequently": 0.02,
+   "for instance": 0.02,
+   "alternatively": 0.02,
+   "in summary": 0.02
+  },
+  "sentence_starts_top": {
+   "the": 349,
+   "this": 136,
+   "in": 124,
+   "for": 69,
+   "to": 55,
+   "hence": 51,
+   "with": 51,
+   "as": 49,
+   "we": 47,
+   "however": 40,
+   "even": 36,
+   "note": 34,
+   "because": 33,
+   "where": 33,
+   "at": 29,
+   "it": 28,
+   "a": 28,
+   "these": 27,
+   "finally": 23,
+   "when": 19,
+   "nevertheless": 19,
+   "additionally": 17,
+   "given": 17,
+   "next": 17,
+   "by": 15
+  },
+  "hedges_per_1000": {
+   "can": 4.66,
+   "typically": 0.74,
+   "may": 0.69,
+   "could": 0.65,
+   "likely": 0.61,
+   "often": 0.5,
+   "relatively": 0.28,
+   "approximately": 0.26,
+   "possible": 0.19,
+   "suggests": 0.19,
+   "roughly": 0.19,
+   "might": 0.17,
+   "suggesting": 0.11,
+   "appear": 0.11,
+   "partially": 0.11,
+   "suggest": 0.07,
+   "appears": 0.07,
+   "potentially": 0.07,
+   "somewhat": 0.04,
+   "possibly": 0.02,
+   "seem": 0.02,
+   "largely": 0.02,
+   "generally": 0.02
+  },
+  "intensifiers_per_1000": {
+   "significantly": 1.24,
+   "very": 0.59,
+   "strongly": 0.48,
+   "particularly": 0.41,
+   "highly": 0.32,
+   "fully": 0.24,
+   "clearly": 0.19,
+   "intrinsically": 0.13,
+   "dramatically": 0.11,
+   "truly": 0.06,
+   "extremely": 0.04,
+   "entirely": 0.04,
+   "inherently": 0.04,
+   "substantially": 0.02,
+   "greatly": 0.02,
+   "considerably": 0.02
+  },
+  "llm_tells_per_10k": 25.8,
+  "llm_tells_found": {
+   "landscape": 35,
+   "not only": 15,
+   "a wide range of": 11,
+   "key": 9,
+   "notably": 8,
+   "crucial": 7,
+   "novel": 6,
+   "comprehensive": 5,
+   "elucidate": 5,
+   "furthermore": 5,
+   "valuable insights": 3,
+   "overall,": 3,
+   "delving": 2,
+   "profound": 2,
+   "enhances": 2,
+   "enhancing": 2,
+   "plays a crucial role": 2,
+   "crucially": 1,
+   "robust": 1,
+   "robustly": 1,
+   "intricate": 1,
+   "facilitate": 1,
+   "facilitating": 1,
+   "utilize": 1,
+   "endeavor": 1,
+   "vital": 1,
+   "profoundly": 1,
+   "meticulously": 1,
+   "empower": 1,
+   "enhance": 1,
+   "shed light": 1,
+   "it is important to note": 1,
+   "in conclusion": 1,
+   "ultimately": 1
+  },
+  "spelling": {
+   "-ize vs -ise": {
+    "us": 202,
+    "uk": 3
+   },
+   "-or vs -our": {
+    "us": 46,
+    "uk": 0
+   },
+   "single vs double l": {
+    "us": 29,
+    "uk": 0
+   },
+   "toward vs towards": {
+    "us": 19,
+    "uk": 25
+   },
+   "analyze vs analyse": {
+    "us": 12,
+    "uk": 1
+   },
+   "center vs centre": {
+    "us": 31,
+    "uk": 0
+   }
+  },
+  "oxford_comma": {
+   "with": 96,
+   "without": 13
+  },
+  "windows": {
+   "window_words": 300,
+   "sentence_mean_p05": 20.2,
+   "sentence_mean_p95": 34.2,
+   "sentence_sd_p05": 6.0,
+   "sentence_sd_p95": 15.8
+  }
+ },
+ "results": {
+  "words": 14540,
+  "sentences": 518,
+  "paragraphs": 119,
+  "sentence_length": {
+   "mean": 28.1,
+   "sd": 10.8,
+   "p10": 16.0,
+   "p50": 27.0,
+   "p90": 41.3,
+   "share_short_lt12": 0.046,
+   "share_long_gt40": 0.116,
+   "mean_abs_diff_consecutive": 11.4
+  },
+  "paragraph": {
+   "sentences_mean": 4.4,
+   "words_mean": 122.2,
+   "words_p10": 42,
+   "words_p90": 224
+  },
+  "per_1000_words": {
+   "comma": 59.28,
+   "semicolon": 1.1,
+   "colon": 1.79,
+   "em_dash": 1.72,
+   "en_dash": 0.69,
+   "parenthesis": 32.46,
+   "quote_marks": 1.79,
+   "question": 0.0,
+   "exclamation": 0.0,
+   "we": 4.75,
+   "our": 1.86,
+   "i": 0.0,
+   "passive": 11.55,
+   "hedges": 8.67,
+   "intensifiers": 5.43,
+   "citations": 5.71,
+   "contractions": 0.0,
+   "ie": 2.27,
+   "eg": 0.62
+  },
+  "sentence_initial_connective_share": 0.205,
+  "connectives_per_1000": {
+   "hence": 2.2,
+   "however": 1.31,
+   "because": 1.17,
+   "whereas": 0.83,
+   "for example": 0.55,
+   "finally": 0.55,
+   "first": 0.55,
+   "note that": 0.48,
+   "overall": 0.48,
+   "second": 0.41,
+   "nevertheless": 0.34,
+   "rather": 0.34,
+   "moreover": 0.28,
+   "indeed": 0.28,
+   "although": 0.28,
+   "instead": 0.28,
+   "additionally": 0.21,
+   "thus": 0.21,
+   "therefore": 0.21,
+   "in contrast": 0.21,
+   "interestingly": 0.21,
+   "similarly": 0.21,
+   "that is": 0.21,
+   "since": 0.21,
+   "to this end": 0.14,
+   "notably": 0.14,
+   "in other words": 0.14,
+   "while": 0.14,
+   "furthermore": 0.07,
+   "in addition": 0.07,
+   "as such": 0.07,
+   "likewise": 0.07,
+   "as a result": 0.07
+  },
+  "sentence_starts_top": {
+   "the": 99,
+   "this": 56,
+   "in": 24,
+   "as": 21,
+   "at": 20,
+   "hence": 20,
+   "to": 17,
+   "for": 16,
+   "we": 14,
+   "with": 11,
+   "these": 10,
+   "because": 10,
+   "however": 10,
+   "where": 8,
+   "finally": 7,
+   "note": 7,
+   "even": 7,
+   "when": 6,
+   "given": 5,
+   "whereas": 5,
+   "assuming": 5,
+   "a": 5,
+   "using": 5,
+   "nevertheless": 5,
+   "here": 5
+  },
+  "hedges_per_1000": {
+   "can": 3.65,
+   "likely": 1.17,
+   "suggests": 0.48,
+   "may": 0.41,
+   "often": 0.41,
+   "could": 0.34,
+   "approximately": 0.34,
+   "relatively": 0.34,
+   "typically": 0.28,
+   "suggest": 0.21,
+   "roughly": 0.21,
+   "might": 0.14,
+   "suggesting": 0.14,
+   "appear": 0.14,
+   "possibly": 0.07,
+   "possible": 0.07,
+   "appears": 0.07,
+   "seem": 0.07,
+   "potentially": 0.07,
+   "largely": 0.07
+  },
+  "intensifiers_per_1000": {
+   "significantly": 1.93,
+   "strongly": 1.03,
+   "clearly": 0.69,
+   "very": 0.41,
+   "fully": 0.41,
+   "highly": 0.34,
+   "particularly": 0.34,
+   "dramatically": 0.28
+  },
+  "llm_tells_per_10k": 27.5,
+  "llm_tells_found": {
+   "landscape": 16,
+   "a wide range of": 5,
+   "crucial": 3,
+   "not only": 3,
+   "overall,": 3,
+   "key": 2,
+   "notably": 2,
+   "elucidate": 1,
+   "enhances": 1,
+   "enhancing": 1,
+   "valuable insights": 1,
+   "plays a crucial role": 1,
+   "furthermore": 1
+  },
+  "spelling": {
+   "-ize vs -ise": {
+    "us": 30,
+    "uk": 2
+   },
+   "-or vs -our": {
+    "us": 14,
+    "uk": 0
+   },
+   "single vs double l": {
+    "us": 2,
+    "uk": 0
+   },
+   "toward vs towards": {
+    "us": 13,
+    "uk": 10
+   },
+   "analyze vs analyse": {
+    "us": 6,
+    "uk": 0
+   },
+   "center vs centre": {
+    "us": 15,
+    "uk": 0
+   }
+  },
+  "oxford_comma": {
+   "with": 16,
+   "without": 2
+  },
+  "windows": {
+   "window_words": 300,
+   "sentence_mean_p05": 22.8,
+   "sentence_mean_p95": 34.1,
+   "sentence_sd_p05": 6.4,
+   "sentence_sd_p95": 14.8
+  }
+ },
+ "review": {
+  "words": 15192,
+  "sentences": 532,
+  "paragraphs": 112,
+  "sentence_length": {
+   "mean": 28.5,
+   "sd": 10.4,
+   "p10": 16.0,
+   "p50": 28.0,
+   "p90": 42.0,
+   "share_short_lt12": 0.023,
+   "share_long_gt40": 0.124,
+   "mean_abs_diff_consecutive": 11.5
+  },
+  "paragraph": {
+   "sentences_mean": 4.8,
+   "words_mean": 135.6,
+   "words_p10": 48,
+   "words_p90": 245
+  },
+  "per_1000_words": {
+   "comma": 72.14,
+   "semicolon": 0.13,
+   "colon": 2.17,
+   "em_dash": 3.16,
+   "en_dash": 0.86,
+   "parenthesis": 22.64,
+   "quote_marks": 4.41,
+   "question": 0.13,
+   "exclamation": 0.07,
+   "we": 1.71,
+   "our": 1.05,
+   "i": 0.2,
+   "passive": 12.51,
+   "hedges": 11.52,
+   "intensifiers": 4.21,
+   "citations": 20.41,
+   "contractions": 0.0,
+   "ie": 3.82,
+   "eg": 2.37
+  },
+  "sentence_initial_connective_share": 0.229,
+  "connectives_per_1000": {
+   "hence": 1.71,
+   "however": 1.51,
+   "because": 1.12,
+   "note that": 0.92,
+   "first": 0.79,
+   "whereas": 0.66,
+   "for example": 0.66,
+   "rather": 0.59,
+   "nevertheless": 0.53,
+   "finally": 0.53,
+   "additionally": 0.46,
+   "while": 0.39,
+   "second": 0.33,
+   "that is": 0.26,
+   "overall": 0.26,
+   "moreover": 0.2,
+   "thus": 0.2,
+   "indeed": 0.2,
+   "in contrast": 0.2,
+   "although": 0.2,
+   "notably": 0.2,
+   "specifically": 0.2,
+   "in other words": 0.2,
+   "importantly": 0.13,
+   "similarly": 0.13,
+   "since": 0.13,
+   "therefore": 0.07,
+   "consequently": 0.07,
+   "as such": 0.07,
+   "to this end": 0.07,
+   "interestingly": 0.07,
+   "in particular": 0.07,
+   "likewise": 0.07,
+   "yet": 0.07,
+   "instead": 0.07
+  },
+  "sentence_starts_top": {
+   "the": 89,
+   "this": 36,
+   "in": 35,
+   "for": 28,
+   "however": 18,
+   "with": 16,
+   "even": 14,
+   "because": 14,
+   "hence": 13,
+   "note": 12,
+   "as": 12,
+   "it": 10,
+   "a": 8,
+   "nevertheless": 8,
+   "where": 8,
+   "given": 7,
+   "finally": 7,
+   "when": 7,
+   "next": 7,
+   "additionally": 7,
+   "to": 5,
+   "whereas": 5,
+   "we": 4,
+   "up": 3,
+   "nanopores": 3
+  },
+  "hedges_per_1000": {
+   "can": 5.73,
+   "typically": 1.25,
+   "often": 0.72,
+   "may": 0.66,
+   "likely": 0.66,
+   "approximately": 0.39,
+   "relatively": 0.39,
+   "roughly": 0.33,
+   "possible": 0.26,
+   "partially": 0.26,
+   "could": 0.13,
+   "appear": 0.13,
+   "appears": 0.13,
+   "potentially": 0.13,
+   "somewhat": 0.13,
+   "might": 0.07,
+   "suggests": 0.07,
+   "generally": 0.07
+  },
+  "intensifiers_per_1000": {
+   "particularly": 0.86,
+   "significantly": 0.79,
+   "very": 0.72,
+   "highly": 0.39,
+   "intrinsically": 0.39,
+   "strongly": 0.26,
+   "fully": 0.2,
+   "extremely": 0.13,
+   "dramatically": 0.13,
+   "truly": 0.13,
+   "inherently": 0.13,
+   "considerably": 0.07
+  },
+  "llm_tells_per_10k": 19.1,
+  "llm_tells_found": {
+   "landscape": 4,
+   "comprehensive": 4,
+   "notably": 3,
+   "not only": 3,
+   "delving": 2,
+   "novel": 2,
+   "crucial": 1,
+   "robust": 1,
+   "intricate": 1,
+   "elucidate": 1,
+   "facilitate": 1,
+   "facilitating": 1,
+   "vital": 1,
+   "empower": 1,
+   "enhances": 1,
+   "enhancing": 1,
+   "it is important to note": 1
+  },
+  "spelling": {
+   "-ize vs -ise": {
+    "us": 64,
+    "uk": 0
+   },
+   "-or vs -our": {
+    "us": 13,
+    "uk": 0
+   },
+   "single vs double l": {
+    "us": 8,
+    "uk": 0
+   },
+   "toward vs towards": {
+    "us": 0,
+    "uk": 8
+   },
+   "analyze vs analyse": {
+    "us": 2,
+    "uk": 0
+   },
+   "center vs centre": {
+    "us": 0,
+    "uk": 0
+   }
+  },
+  "oxford_comma": {
+   "with": 26,
+   "without": 8
+  },
+  "windows": {
+   "window_words": 300,
+   "sentence_mean_p05": 23.6,
+   "sentence_mean_p95": 34.4,
+   "sentence_sd_p05": 5.8,
+   "sentence_sd_p95": 14.1
+  }
+ },
+ "appendix": {
+  "words": 5531,
+  "sentences": 237,
+  "paragraphs": 87,
+  "sentence_length": {
+   "mean": 23.3,
+   "sd": 11.2,
+   "p10": 11.0,
+   "p50": 22.0,
+   "p90": 37.4,
+   "share_short_lt12": 0.118,
+   "share_long_gt40": 0.051,
+   "mean_abs_diff_consecutive": 10.6
+  },
+  "paragraph": {
+   "sentences_mean": 2.7,
+   "words_mean": 63.6,
+   "words_p10": 19,
+   "words_p90": 124
+  },
+  "per_1000_words": {
+   "comma": 42.85,
+   "semicolon": 1.27,
+   "colon": 3.07,
+   "em_dash": 0.54,
+   "en_dash": 0.0,
+   "parenthesis": 17.9,
+   "quote_marks": 0.36,
+   "question": 0.0,
+   "exclamation": 0.0,
+   "we": 9.58,
+   "our": 2.35,
+   "i": 0.36,
+   "passive": 26.76,
+   "hedges": 10.85,
+   "intensifiers": 0.54,
+   "citations": 1.63,
+   "contractions": 0.0,
+   "ie": 1.27,
+   "eg": 0.36
+  },
+  "sentence_initial_connective_share": 0.101,
+  "connectives_per_1000": {
+   "since": 1.45,
+   "note that": 1.27,
+   "thus": 0.9,
+   "however": 0.72,
+   "therefore": 0.72,
+   "rather": 0.72,
+   "moreover": 0.54,
+   "for example": 0.54,
+   "second": 0.54,
+   "overall": 0.36,
+   "hence": 0.18,
+   "indeed": 0.18,
+   "finally": 0.18,
+   "first": 0.18,
+   "that is": 0.18,
+   "because": 0.18,
+   "while": 0.18,
+   "instead": 0.18
+  },
+  "sentence_starts_top": {
+   "the": 57,
+   "this": 11,
+   "where": 11,
+   "in": 10,
+   "note": 9,
+   "we": 7,
+   "clya-as": 7,
+   "for": 6,
+   "with": 6,
+   "since": 5,
+   "thus": 5,
+   "on": 4,
+   "it": 4,
+   "if": 4,
+   "all": 4,
+   "after": 4,
+   "and": 3,
+   "now": 3,
+   "moreover": 3,
+   "by": 3,
+   "a": 3,
+   "to": 3,
+   "[math]": 3,
+   "when": 2,
+   "suppose": 2
+  },
+  "hedges_per_1000": {
+   "can": 6.87,
+   "may": 1.08,
+   "could": 0.72,
+   "often": 0.54,
+   "appear": 0.36,
+   "typically": 0.36,
+   "likely": 0.18,
+   "possible": 0.18,
+   "suggesting": 0.18,
+   "approximately": 0.18,
+   "potentially": 0.18
+  },
+  "intensifiers_per_1000": {
+   "very": 0.18,
+   "significantly": 0.18,
+   "entirely": 0.18
+  },
+  "llm_tells_per_10k": 3.6,
+  "llm_tells_found": {
+   "landscape": 1,
+   "not only": 1
+  },
+  "spelling": {
+   "-ize vs -ise": {
+    "us": 19,
+    "uk": 1
+   },
+   "-or vs -our": {
+    "us": 4,
+    "uk": 0
+   },
+   "single vs double l": {
+    "us": 0,
+    "uk": 0
+   },
+   "toward vs towards": {
+    "us": 0,
+    "uk": 2
+   },
+   "analyze vs analyse": {
+    "us": 2,
+    "uk": 0
+   },
+   "center vs centre": {
+    "us": 1,
+    "uk": 0
+   }
+  },
+  "oxford_comma": {
+   "with": 6,
+   "without": 1
+  },
+  "windows": {
+   "window_words": 300,
+   "sentence_mean_p05": 18.6,
+   "sentence_mean_p95": 31.4,
+   "sentence_sd_p05": 6.2,
+   "sentence_sd_p95": 24.3
+  }
+ },
+ "methods": {
+  "words": 6524,
+  "sentences": 253,
+  "paragraphs": 72,
+  "sentence_length": {
+   "mean": 25.8,
+   "sd": 11.9,
+   "p10": 13.0,
+   "p50": 24.0,
+   "p90": 41.0,
+   "share_short_lt12": 0.067,
+   "share_long_gt40": 0.107,
+   "mean_abs_diff_consecutive": 11.4
+  },
+  "paragraph": {
+   "sentences_mean": 3.5,
+   "words_mean": 90.6,
+   "words_p10": 25,
+   "words_p90": 180
+  },
+  "per_1000_words": {
+   "comma": 66.68,
+   "semicolon": 0.46,
+   "colon": 4.45,
+   "em_dash": 2.15,
+   "en_dash": 1.23,
+   "parenthesis": 34.33,
+   "quote_marks": 1.84,
+   "question": 0.0,
+   "exclamation": 0.0,
+   "we": 5.67,
+   "our": 3.22,
+   "i": 0.77,
+   "passive": 22.23,
+   "hedges": 4.29,
+   "intensifiers": 3.37,
+   "citations": 15.02,
+   "contractions": 0.0,
+   "ie": 4.6,
+   "eg": 0.0
+  },
+  "sentence_initial_connective_share": 0.126,
+  "connectives_per_1000": {
+   "hence": 1.53,
+   "finally": 0.77,
+   "because": 0.77,
+   "in addition": 0.46,
+   "instead": 0.46,
+   "however": 0.31,
+   "indeed": 0.31,
+   "for example": 0.31,
+   "first": 0.31,
+   "likewise": 0.31,
+   "rather": 0.31,
+   "additionally": 0.15,
+   "furthermore": 0.15,
+   "therefore": 0.15,
+   "note that": 0.15,
+   "to this end": 0.15,
+   "whereas": 0.15,
+   "interestingly": 0.15,
+   "second": 0.15,
+   "similarly": 0.15,
+   "overall": 0.15,
+   "in summary": 0.15,
+   "while": 0.15,
+   "yet": 0.15
+  },
+  "sentence_starts_top": {
+   "the": 58,
+   "with": 18,
+   "for": 12,
+   "this": 12,
+   "to": 11,
+   "we": 7,
+   "hence": 6,
+   "a": 6,
+   "all": 6,
+   "where": 6,
+   "even": 5,
+   "in": 5,
+   "as": 4,
+   "finally": 4,
+   "[math]": 4,
+   "because": 4,
+   "briefly": 4,
+   "after": 4,
+   "next": 3,
+   "both": 3,
+   "experimental": 3,
+   "first": 2,
+   "when": 2,
+   "likewise": 2,
+   "[ref]": 2
+  },
+  "hedges_per_1000": {
+   "can": 3.07,
+   "typically": 0.31,
+   "may": 0.15,
+   "might": 0.15,
+   "could": 0.15,
+   "approximately": 0.15,
+   "roughly": 0.15,
+   "partially": 0.15
+  },
+  "intensifiers_per_1000": {
+   "very": 1.53,
+   "significantly": 0.77,
+   "fully": 0.46,
+   "strongly": 0.15,
+   "particularly": 0.15,
+   "substantially": 0.15,
+   "entirely": 0.15
+  },
+  "llm_tells_per_10k": 7.7,
+  "llm_tells_found": {
+   "landscape": 3,
+   "not only": 1,
+   "furthermore": 1
+  },
+  "spelling": {
+   "-ize vs -ise": {
+    "us": 35,
+    "uk": 0
+   },
+   "-or vs -our": {
+    "us": 2,
+    "uk": 0
+   },
+   "single vs double l": {
+    "us": 5,
+    "uk": 0
+   },
+   "toward vs towards": {
+    "us": 0,
+    "uk": 0
+   },
+   "analyze vs analyse": {
+    "us": 0,
+    "uk": 0
+   },
+   "center vs centre": {
+    "us": 8,
+    "uk": 0
+   }
+  },
+  "oxford_comma": {
+   "with": 10,
+   "without": 0
+  },
+  "windows": {
+   "window_words": 300,
+   "sentence_mean_p05": 20.0,
+   "sentence_mean_p95": 34.7,
+   "sentence_sd_p05": 6.5,
+   "sentence_sd_p95": 16.0
+  }
+ },
+ "caption": {
+  "words": 6622,
+  "sentences": 333,
+  "paragraphs": 56,
+  "sentence_length": {
+   "mean": 19.9,
+   "sd": 11.8,
+   "p10": 6.0,
+   "p50": 19.0,
+   "p90": 35.0,
+   "share_short_lt12": 0.294,
+   "share_long_gt40": 0.051,
+   "mean_abs_diff_consecutive": 12.7
+  },
+  "paragraph": {
+   "sentences_mean": 5.9,
+   "words_mean": 118.2,
+   "words_p10": 54,
+   "words_p90": 201
+  },
+  "per_1000_words": {
+   "comma": 48.32,
+   "semicolon": 0.3,
+   "colon": 3.78,
+   "em_dash": 1.36,
+   "en_dash": 0.0,
+   "parenthesis": 60.86,
+   "quote_marks": 3.02,
+   "question": 0.0,
+   "exclamation": 0.0,
+   "we": 0.15,
+   "our": 0.15,
+   "i": 0.45,
+   "passive": 14.65,
+   "hedges": 1.81,
+   "intensifiers": 1.66,
+   "citations": 10.57,
+   "contractions": 0.0,
+   "ie": 2.27,
+   "eg": 0.3
+  },
+  "sentence_initial_connective_share": 0.066,
+  "connectives_per_1000": {
+   "note that": 1.51,
+   "hence": 0.91,
+   "because": 0.91,
+   "while": 0.76,
+   "however": 0.45,
+   "whereas": 0.45,
+   "first": 0.45,
+   "in contrast": 0.3,
+   "similarly": 0.3,
+   "therefore": 0.15,
+   "although": 0.15,
+   "second": 0.15,
+   "as a result": 0.15,
+   "overall": 0.15
+  },
+  "sentence_starts_top": {
+   "[ref]": 97,
+   "the": 54,
+   "note": 11,
+   "molecular": 9,
+   "electrostatic": 9,
+   "computations": 7,
+   "all": 6,
+   "images": 6,
+   "because": 5,
+   "structure": 4,
+   "effect": 4,
+   "at": 3,
+   "in": 3,
+   "nadph": 3,
+   "concentration": 3,
+   "circles": 3,
+   "this": 2,
+   "due": 2,
+   "however": 2,
+   "figure": 2,
+   "forces": 2,
+   "once": 2,
+   "radially": 2,
+   "summary": 2,
+   "current": 2
+  },
+  "hedges_per_1000": {
+   "can": 1.21,
+   "may": 0.15,
+   "approximately": 0.15,
+   "partially": 0.15,
+   "often": 0.15
+  },
+  "intensifiers_per_1000": {
+   "fully": 0.91,
+   "significantly": 0.3,
+   "highly": 0.15,
+   "clearly": 0.15,
+   "strongly": 0.15
+  },
+  "llm_tells_per_10k": 12.1,
+  "llm_tells_found": {
+   "landscape": 6,
+   "key": 2
+  },
+  "spelling": {
+   "-ize vs -ise": {
+    "us": 8,
+    "uk": 0
+   },
+   "-or vs -our": {
+    "us": 16,
+    "uk": 0
+   },
+   "single vs double l": {
+    "us": 5,
+    "uk": 0
+   },
+   "toward vs towards": {
+    "us": 0,
+    "uk": 2
+   },
+   "analyze vs analyse": {
+    "us": 1,
+    "uk": 0
+   },
+   "center vs centre": {
+    "us": 5,
+    "uk": 0
+   }
+  },
+  "oxford_comma": {
+   "with": 9,
+   "without": 0
+  },
+  "windows": {
+   "window_words": 300,
+   "sentence_mean_p05": 16.1,
+   "sentence_mean_p95": 25.3,
+   "sentence_sd_p05": 8.1,
+   "sentence_sd_p95": 17.8
+  }
+ },
+ "conclusion": {
+  "words": 5738,
+  "sentences": 191,
+  "paragraphs": 35,
+  "sentence_length": {
+   "mean": 30.0,
+   "sd": 11.0,
+   "p10": 17.0,
+   "p50": 30.0,
+   "p90": 45.0,
+   "share_short_lt12": 0.031,
+   "share_long_gt40": 0.178,
+   "mean_abs_diff_consecutive": 12.7
+  },
+  "paragraph": {
+   "sentences_mean": 5.5,
+   "words_mean": 163.9,
+   "words_p10": 68,
+   "words_p90": 329
+  },
+  "per_1000_words": {
+   "comma": 66.4,
+   "semicolon": 0.0,
+   "colon": 0.87,
+   "em_dash": 1.57,
+   "en_dash": 0.52,
+   "parenthesis": 18.3,
+   "quote_marks": 1.74,
+   "question": 0.0,
+   "exclamation": 0.0,
+   "we": 6.27,
+   "our": 2.79,
+   "i": 0.87,
+   "passive": 9.41,
+   "hedges": 12.2,
+   "intensifiers": 4.18,
+   "citations": 9.06,
+   "contractions": 0.0,
+   "ie": 2.44,
+   "eg": 1.05
+  },
+  "sentence_initial_connective_share": 0.257,
+  "connectives_per_1000": {
+   "rather": 1.57,
+   "whereas": 1.39,
+   "however": 1.05,
+   "nevertheless": 0.87,
+   "interestingly": 0.87,
+   "hence": 0.7,
+   "for example": 0.7,
+   "first": 0.7,
+   "that is": 0.7,
+   "additionally": 0.52,
+   "in addition": 0.52,
+   "note that": 0.52,
+   "although": 0.52,
+   "finally": 0.52,
+   "furthermore": 0.35,
+   "in contrast": 0.35,
+   "notably": 0.35,
+   "specifically": 0.35,
+   "while": 0.35,
+   "moreover": 0.17,
+   "therefore": 0.17,
+   "indeed": 0.17,
+   "importantly": 0.17,
+   "in particular": 0.17,
+   "for instance": 0.17,
+   "similarly": 0.17,
+   "in other words": 0.17,
+   "as a result": 0.17,
+   "because": 0.17,
+   "instead": 0.17
+  },
+  "sentence_starts_top": {
+   "the": 23,
+   "in": 21,
+   "this": 12,
+   "we": 10,
+   "as": 7,
+   "it": 6,
+   "however": 5,
+   "to": 5,
+   "nevertheless": 5,
+   "interestingly": 5,
+   "even": 5,
+   "hence": 4,
+   "these": 4,
+   "for": 4,
+   "by": 4,
+   "at": 3,
+   "our": 3,
+   "note": 3,
+   "additionally": 3,
+   "self-consistent": 2,
+   "analysis": 2,
+   "next": 2,
+   "whereas": 2,
+   "furthermore": 2,
+   "a": 2
+  },
+  "hedges_per_1000": {
+   "can": 4.36,
+   "could": 2.61,
+   "may": 1.22,
+   "likely": 0.87,
+   "might": 0.7,
+   "possible": 0.52,
+   "typically": 0.52,
+   "suggesting": 0.35,
+   "suggest": 0.17,
+   "suggests": 0.17,
+   "appears": 0.17,
+   "relatively": 0.17,
+   "partially": 0.17,
+   "often": 0.17
+  },
+  "intensifiers_per_1000": {
+   "significantly": 1.74,
+   "strongly": 0.7,
+   "highly": 0.52,
+   "particularly": 0.52,
+   "very": 0.17,
+   "greatly": 0.17,
+   "fully": 0.17,
+   "truly": 0.17
+  },
+  "llm_tells_per_10k": 68.0,
+  "llm_tells_found": {
+   "landscape": 8,
+   "not only": 5,
+   "key": 4,
+   "crucial": 2,
+   "notably": 2,
+   "profound": 2,
+   "novel": 2,
+   "a wide range of": 2,
+   "furthermore": 2,
+   "robustly": 1,
+   "comprehensive": 1,
+   "utilize": 1,
+   "endeavor": 1,
+   "profoundly": 1,
+   "meticulously": 1,
+   "enhance": 1,
+   "valuable insights": 1,
+   "shed light": 1,
+   "in conclusion": 1
+  },
+  "spelling": {
+   "-ize vs -ise": {
+    "us": 25,
+    "uk": 0
+   },
+   "-or vs -our": {
+    "us": 4,
+    "uk": 0
+   },
+   "single vs double l": {
+    "us": 10,
+    "uk": 0
+   },
+   "toward vs towards": {
+    "us": 3,
+    "uk": 3
+   },
+   "analyze vs analyse": {
+    "us": 0,
+    "uk": 0
+   },
+   "center vs centre": {
+    "us": 5,
+    "uk": 0
+   }
+  },
+  "oxford_comma": {
+   "with": 16,
+   "without": 1
+  },
+  "windows": {
+   "window_words": 300,
+   "sentence_mean_p05": 25.1,
+   "sentence_mean_p95": 35.7,
+   "sentence_sd_p05": 6.5,
+   "sentence_sd_p95": 13.9
+  }
+ },
+ "introduction": {
+  "words": 3627,
+  "sentences": 120,
+  "paragraphs": 23,
+  "sentence_length": {
+   "mean": 30.2,
+   "sd": 10.5,
+   "p10": 18.0,
+   "p50": 28.5,
+   "p90": 44.0,
+   "share_short_lt12": 0.008,
+   "share_long_gt40": 0.175,
+   "mean_abs_diff_consecutive": 11.6
+  },
+  "paragraph": {
+   "sentences_mean": 5.2,
+   "words_mean": 157.7,
+   "words_p10": 91,
+   "words_p90": 277
+  },
+  "per_1000_words": {
+   "comma": 55.14,
+   "semicolon": 0.0,
+   "colon": 0.55,
+   "em_dash": 3.58,
+   "en_dash": 0.83,
+   "parenthesis": 19.02,
+   "quote_marks": 1.38,
+   "question": 0.0,
+   "exclamation": 0.0,
+   "we": 3.86,
+   "our": 3.58,
+   "i": 0.55,
+   "passive": 15.44,
+   "hedges": 10.75,
+   "intensifiers": 2.76,
+   "citations": 29.78,
+   "contractions": 0.0,
+   "ie": 2.76,
+   "eg": 0.55
+  },
+  "sentence_initial_connective_share": 0.233,
+  "connectives_per_1000": {
+   "hence": 1.65,
+   "however": 1.1,
+   "because": 1.1,
+   "that is": 0.83,
+   "moreover": 0.55,
+   "note that": 0.55,
+   "whereas": 0.55,
+   "although": 0.55,
+   "for example": 0.55,
+   "finally": 0.55,
+   "nevertheless": 0.28,
+   "notably": 0.28,
+   "specifically": 0.28,
+   "in particular": 0.28,
+   "first": 0.28,
+   "second": 0.28,
+   "similarly": 0.28,
+   "alternatively": 0.28,
+   "as a result": 0.28,
+   "since": 0.28
+  },
+  "sentence_starts_top": {
+   "in": 15,
+   "the": 15,
+   "to": 9,
+   "these": 7,
+   "this": 4,
+   "hence": 4,
+   "because": 4,
+   "as": 3,
+   "for": 3,
+   "we": 3,
+   "it": 3,
+   "however": 3,
+   "next": 2,
+   "finally": 2,
+   "moreover": 2,
+   "although": 2,
+   "nanopores": 2,
+   "a": 2,
+   "our": 2,
+   "note": 2,
+   "at": 1,
+   "here": 1,
+   "direct": 1,
+   "indirect": 1,
+   "when": 1
+  },
+  "hedges_per_1000": {
+   "can": 3.86,
+   "typically": 2.21,
+   "could": 1.38,
+   "may": 0.83,
+   "relatively": 0.83,
+   "often": 0.55,
+   "might": 0.28,
+   "possible": 0.28,
+   "suggests": 0.28,
+   "roughly": 0.28
+  },
+  "intensifiers_per_1000": {
+   "significantly": 2.48,
+   "highly": 0.28
+  },
+  "llm_tells_per_10k": 27.6,
+  "llm_tells_found": {
+   "elucidate": 2,
+   "not only": 2,
+   "crucial": 1,
+   "landscape": 1,
+   "key": 1,
+   "notably": 1,
+   "plays a crucial role": 1,
+   "ultimately": 1
+  },
+  "spelling": {
+   "-ize vs -ise": {
+    "us": 19,
+    "uk": 0
+   },
+   "-or vs -our": {
+    "us": 5,
+    "uk": 0
+   },
+   "single vs double l": {
+    "us": 0,
+    "uk": 0
+   },
+   "toward vs towards": {
+    "us": 0,
+    "uk": 2
+   },
+   "analyze vs analyse": {
+    "us": 1,
+    "uk": 1
+   },
+   "center vs centre": {
+    "us": 2,
+    "uk": 0
+   }
+  },
+  "oxford_comma": {
+   "with": 11,
+   "without": 1
+  },
+  "windows": {
+   "window_words": 300,
+   "sentence_mean_p05": 25.3,
+   "sentence_mean_p95": 40.1,
+   "sentence_sd_p05": 6.0,
+   "sentence_sd_p95": 13.4
+  }
+ },
+ "preface": {
+  "words": 1900,
+  "sentences": 112,
+  "paragraphs": 12,
+  "sentence_length": {
+   "mean": 16.9,
+   "sd": 8.1,
+   "p10": 8.0,
+   "p50": 15.0,
+   "p90": 28.0,
+   "share_short_lt12": 0.286,
+   "share_long_gt40": 0.0,
+   "mean_abs_diff_consecutive": 7.6
+  },
+  "paragraph": {
+   "sentences_mean": 9.3,
+   "words_mean": 158.3,
+   "words_p10": 16,
+   "words_p90": 220
+  },
+  "per_1000_words": {
+   "comma": 72.63,
+   "semicolon": 0.53,
+   "colon": 1.05,
+   "em_dash": 1.58,
+   "en_dash": 0.0,
+   "parenthesis": 8.95,
+   "quote_marks": 4.74,
+   "question": 1.58,
+   "exclamation": 21.05,
+   "we": 4.21,
+   "our": 1.05,
+   "i": 47.89,
+   "passive": 1.05,
+   "hedges": 4.21,
+   "intensifiers": 2.63,
+   "citations": 0.0,
+   "contractions": 1.05,
+   "ie": 0.0,
+   "eg": 0.0
+  },
+  "sentence_initial_connective_share": 0.009,
+  "connectives_per_1000": {
+   "first": 1.58,
+   "finally": 1.05,
+   "however": 0.53,
+   "since": 0.53,
+   "yet": 0.53
+  },
+  "sentence_starts_top": {
+   "i": 7,
+   "it": 3,
+   "even": 3,
+   "en": 3,
+   "the": 2,
+   "so": 2,
+   "your": 2,
+   "thank": 2,
+   "je": 2,
+   "ik": 2,
+   "johan": 2,
+   "a": 2,
+   "dit": 2,
+   "you": 2,
+   "ruben": 2,
+   "hoewel": 2,
+   "as": 1,
+   "of": 1,
+   "but": 1,
+   "anyhow": 1,
+   "quote": 1,
+   "for": 1,
+   "finding": 1,
+   "however": 1,
+   "to": 1
+  },
+  "hedges_per_1000": {
+   "can": 2.63,
+   "might": 0.53,
+   "could": 0.53,
+   "often": 0.53
+  },
+  "intensifiers_per_1000": {
+   "truly": 2.63
+  },
+  "llm_tells_per_10k": 5.3,
+  "llm_tells_found": {
+   "profound": 1
+  },
+  "spelling": {
+   "-ize vs -ise": {
+    "us": 1,
+    "uk": 0
+   },
+   "-or vs -our": {
+    "us": 2,
+    "uk": 0
+   },
+   "single vs double l": {
+    "us": 0,
+    "uk": 0
+   },
+   "toward vs towards": {
+    "us": 0,
+    "uk": 0
+   },
+   "analyze vs analyse": {
+    "us": 0,
+    "uk": 0
+   },
+   "center vs centre": {
+    "us": 0,
+    "uk": 0
+   }
+  },
+  "oxford_comma": {
+   "with": 4,
+   "without": 3
+  },
+  "windows": {
+   "window_words": 300,
+   "sentence_mean_p05": 13.3,
+   "sentence_mean_p95": 20.9,
+   "sentence_sd_p05": 5.3,
+   "sentence_sd_p95": 9.8
+  }
+ },
+ "abstract": {
+  "words": 1427,
+  "sentences": 49,
+  "paragraphs": 9,
+  "sentence_length": {
+   "mean": 29.1,
+   "sd": 10.4,
+   "p10": 17.0,
+   "p50": 27.0,
+   "p90": 41.0,
+   "share_short_lt12": 0.041,
+   "share_long_gt40": 0.143,
+   "mean_abs_diff_consecutive": 12.5
+  },
+  "paragraph": {
+   "sentences_mean": 5.4,
+   "words_mean": 158.6,
+   "words_p10": 19,
+   "words_p90": 226
+  },
+  "per_1000_words": {
+   "comma": 60.27,
+   "semicolon": 0.0,
+   "colon": 1.4,
+   "em_dash": 0.7,
+   "en_dash": 0.0,
+   "parenthesis": 13.31,
+   "quote_marks": 2.1,
+   "question": 0.0,
+   "exclamation": 0.0,
+   "we": 13.31,
+   "our": 6.31,
+   "i": 0.0,
+   "passive": 7.01,
+   "hedges": 10.51,
+   "intensifiers": 5.61,
+   "citations": 0.0,
+   "contractions": 0.0,
+   "ie": 1.4,
+   "eg": 0.0
+  },
+  "sentence_initial_connective_share": 0.224,
+  "connectives_per_1000": {
+   "to this end": 2.1,
+   "hence": 1.4,
+   "however": 0.7,
+   "additionally": 0.7,
+   "as such": 0.7,
+   "whereas": 0.7,
+   "importantly": 0.7,
+   "in particular": 0.7,
+   "first": 0.7,
+   "that is": 0.7,
+   "yet": 0.7
+  },
+  "sentence_starts_top": {
+   "to": 4,
+   "in": 4,
+   "the": 4,
+   "this": 3,
+   "further": 3,
+   "despite": 2,
+   "even": 2,
+   "hence": 2,
+   "here": 2,
+   "these": 2,
+   "throughout": 1,
+   "biological": 1,
+   "when": 1,
+   "it": 1,
+   "beyond": 1,
+   "mapping": 1,
+   "additionally": 1,
+   "concretely": 1,
+   "a": 1,
+   "by": 1,
+   "we": 1,
+   "as": 1,
+   "whereas": 1,
+   "recently": 1,
+   "however": 1
+  },
+  "hedges_per_1000": {
+   "can": 5.61,
+   "could": 1.4,
+   "often": 1.4,
+   "may": 0.7,
+   "suggesting": 0.7,
+   "typically": 0.7
+  },
+  "intensifiers_per_1000": {
+   "very": 2.1,
+   "highly": 1.4,
+   "significantly": 1.4,
+   "strongly": 0.7
+  },
+  "llm_tells_per_10k": 63.1,
+  "llm_tells_found": {
+   "landscape": 2,
+   "novel": 2,
+   "a wide range of": 2,
+   "crucially": 1,
+   "elucidate": 1,
+   "key": 1
+  },
+  "spelling": {
+   "-ize vs -ise": {
+    "us": 8,
+    "uk": 0
+   },
+   "-or vs -our": {
+    "us": 0,
+    "uk": 0
+   },
+   "single vs double l": {
+    "us": 2,
+    "uk": 0
+   },
+   "toward vs towards": {
+    "us": 2,
+    "uk": 0
+   },
+   "analyze vs analyse": {
+    "us": 0,
+    "uk": 0
+   },
+   "center vs centre": {
+    "us": 0,
+    "uk": 0
+   }
+  },
+  "oxford_comma": {
+   "with": 5,
+   "without": 0
+  },
+  "windows": {
+   "window_words": 300,
+   "sentence_mean_p05": 26.2,
+   "sentence_mean_p95": 34.0,
+   "sentence_sd_p05": 5.6,
+   "sentence_sd_p95": 11.7
+  }
+ },
+ "aims": {
+  "words": 951,
+  "sentences": 29,
+  "paragraphs": 5,
+  "sentence_length": {
+   "mean": 32.8,
+   "sd": 11.5,
+   "p10": 19.8,
+   "p50": 32.0,
+   "p90": 49.2,
+   "share_short_lt12": 0.0,
+   "share_long_gt40": 0.241,
+   "mean_abs_diff_consecutive": 12.9
+  },
+  "paragraph": {
+   "sentences_mean": 5.8,
+   "words_mean": 190.2,
+   "words_p10": 149,
+   "words_p90": 233
+  },
+  "per_1000_words": {
+   "comma": 63.09,
+   "semicolon": 0.0,
+   "colon": 3.15,
+   "em_dash": 7.36,
+   "en_dash": 0.0,
+   "parenthesis": 21.03,
+   "quote_marks": 3.15,
+   "question": 0.0,
+   "exclamation": 0.0,
+   "we": 8.41,
+   "our": 1.05,
+   "i": 0.0,
+   "passive": 12.62,
+   "hedges": 13.67,
+   "intensifiers": 2.1,
+   "citations": 8.41,
+   "contractions": 0.0,
+   "ie": 1.05,
+   "eg": 0.0
+  },
+  "sentence_initial_connective_share": 0.31,
+  "connectives_per_1000": {
+   "moreover": 2.1,
+   "hence": 2.1,
+   "rather": 2.1,
+   "however": 1.05,
+   "additionally": 1.05,
+   "furthermore": 1.05,
+   "thus": 1.05,
+   "whereas": 1.05,
+   "specifically": 1.05,
+   "in particular": 1.05,
+   "overall": 1.05,
+   "because": 1.05,
+   "yet": 1.05
+  },
+  "sentence_starts_top": {
+   "in": 6,
+   "even": 3,
+   "the": 3,
+   "hence": 2,
+   "moreover": 2,
+   "given": 1,
+   "among": 1,
+   "whereas": 1,
+   "this": 1,
+   "specifically": 1,
+   "due": 1,
+   "unfortunately": 1,
+   "nanopores": 1,
+   "because": 1,
+   "additionally": 1,
+   "a": 1,
+   "by": 1,
+   "furthermore": 1
+  },
+  "hedges_per_1000": {
+   "can": 5.26,
+   "may": 3.15,
+   "often": 2.1,
+   "could": 1.05,
+   "approximately": 1.05,
+   "typically": 1.05
+  },
+  "intensifiers_per_1000": {
+   "strongly": 1.05,
+   "intrinsically": 1.05
+  },
+  "llm_tells_per_10k": 42.1,
+  "llm_tells_found": {
+   "key": 1,
+   "valuable insights": 1,
+   "a wide range of": 1,
+   "furthermore": 1
+  },
+  "spelling": {
+   "-ize vs -ise": {
+    "us": 1,
+    "uk": 0
+   },
+   "-or vs -our": {
+    "us": 3,
+    "uk": 0
+   },
+   "single vs double l": {
+    "us": 2,
+    "uk": 0
+   },
+   "toward vs towards": {
+    "us": 0,
+    "uk": 0
+   },
+   "analyze vs analyse": {
+    "us": 0,
+    "uk": 0
+   },
+   "center vs centre": {
+    "us": 0,
+    "uk": 0
+   }
+  },
+  "oxford_comma": {
+   "with": 5,
+   "without": 0
+  },
+  "windows": {
+   "window_words": 300,
+   "sentence_mean_p05": 30.8,
+   "sentence_mean_p95": 38.4,
+   "sentence_sd_p05": 7.5,
+   "sentence_sd_p95": 14.5
+  }
+ },
+ "chapter_intro": {
+  "words": 304,
+  "sentences": 10,
+  "paragraphs": 4,
+  "sentence_length": {
+   "mean": 30.4,
+   "sd": 8.0,
+   "p10": 19.7,
+   "p50": 32.0,
+   "p90": 39.1,
+   "share_short_lt12": 0.0,
+   "share_long_gt40": 0.0,
+   "mean_abs_diff_consecutive": 12.3
+  },
+  "paragraph": {
+   "sentences_mean": 2.5,
+   "words_mean": 76,
+   "words_p10": 66,
+   "words_p90": 89
+  },
+  "per_1000_words": {
+   "comma": 46.05,
+   "semicolon": 0.0,
+   "colon": 0.0,
+   "em_dash": 0.0,
+   "en_dash": 0.0,
+   "parenthesis": 32.89,
+   "quote_marks": 0.0,
+   "question": 0.0,
+   "exclamation": 0.0,
+   "we": 19.74,
+   "our": 6.58,
+   "i": 0.0,
+   "passive": 6.58,
+   "hedges": 3.29,
+   "intensifiers": 0.0,
+   "citations": 0.0,
+   "contractions": 0.0,
+   "ie": 0.0,
+   "eg": 0.0
+  },
+  "sentence_initial_connective_share": 0.2,
+  "connectives_per_1000": {
+   "additionally": 3.29,
+   "to this end": 3.29
+  },
+  "sentence_starts_top": {
+   "in": 4,
+   "we": 1,
+   "additionally": 1,
+   "it": 1,
+   "the": 1,
+   "to": 1,
+   "this": 1
+  },
+  "hedges_per_1000": {
+   "can": 3.29
+  },
+  "intensifiers_per_1000": {},
+  "llm_tells_per_10k": 32.9,
+  "llm_tells_found": {
+   "a wide range of": 1
+  },
+  "spelling": {
+   "-ize vs -ise": {
+    "us": 1,
+    "uk": 0
+   },
+   "-or vs -our": {
+    "us": 1,
+    "uk": 0
+   },
+   "single vs double l": {
+    "us": 0,
+    "uk": 0
+   },
+   "toward vs towards": {
+    "us": 1,
+    "uk": 0
+   },
+   "analyze vs analyse": {
+    "us": 1,
+    "uk": 0
+   },
+   "center vs centre": {
+    "us": 0,
+    "uk": 0
+   }
+  },
+  "oxford_comma": {
+   "with": 1,
+   "without": 0
+  },
+  "windows": {}
+ }
+}

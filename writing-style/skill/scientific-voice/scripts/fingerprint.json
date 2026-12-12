@@ -1,0 +1,537 @@
+{
+ "_note": "Author fingerprint. Thesis (2020, post-Grammarly), scientific prose; 'grant' from a grant draft by the author. Rates are per 1000 words.",
+ "all_scientific": {
+  "words": 53834,
+  "sentence_length": {
+   "mean": 27.8,
+   "sd": 11.1,
+   "p10": 15.0,
+   "p50": 27.0,
+   "p90": 42.0,
+   "share_short_lt12": 0.046,
+   "share_long_gt40": 0.121,
+   "mean_abs_diff_consecutive": 11.5
+  },
+  "paragraph": {
+   "sentences_mean": 4.2,
+   "words_mean": 115.5,
+   "words_p10": 30,
+   "words_p90": 238
+  },
+  "per_1000_words": {
+   "we": 4.98,
+   "our": 2.19,
+   "i": 0.32,
+   "passive": 14.58,
+   "hedges": 9.79,
+   "intensifiers": 3.94,
+   "em_dash": 2.23,
+   "en_dash": 0.69,
+   "semicolon": 0.52,
+   "colon": 2.17,
+   "parenthesis": 25.3,
+   "quote_marks": 2.38,
+   "comma": 62.62,
+   "ie": 2.88,
+   "eg": 1.02,
+   "question": 0.04
+  },
+  "sentence_initial_connective_share": 0.198,
+  "windows": {
+   "window_words": 300,
+   "sentence_mean_p05": 20.2,
+   "sentence_mean_p95": 34.2,
+   "sentence_sd_p05": 6.0,
+   "sentence_sd_p95": 15.8
+  }
+ },
+ "review": {
+  "words": 15192,
+  "sentence_length": {
+   "mean": 28.5,
+   "sd": 10.4,
+   "p10": 16.0,
+   "p50": 28.0,
+   "p90": 42.0,
+   "share_short_lt12": 0.023,
+   "share_long_gt40": 0.124,
+   "mean_abs_diff_consecutive": 11.5
+  },
+  "paragraph": {
+   "sentences_mean": 4.8,
+   "words_mean": 135.6,
+   "words_p10": 48,
+   "words_p90": 245
+  },
+  "per_1000_words": {
+   "we": 1.71,
+   "our": 1.05,
+   "i": 0.2,
+   "passive": 12.51,
+   "hedges": 11.52,
+   "intensifiers": 4.21,
+   "em_dash": 3.16,
+   "en_dash": 0.86,
+   "semicolon": 0.13,
+   "colon": 2.17,
+   "parenthesis": 22.64,
+   "quote_marks": 4.41,
+   "comma": 72.14,
+   "ie": 3.82,
+   "eg": 2.37,
+   "question": 0.13
+  },
+  "sentence_initial_connective_share": 0.229,
+  "windows": {
+   "window_words": 300,
+   "sentence_mean_p05": 23.6,
+   "sentence_mean_p95": 34.4,
+   "sentence_sd_p05": 5.8,
+   "sentence_sd_p95": 14.1
+  }
+ },
+ "introduction": {
+  "words": 3627,
+  "sentence_length": {
+   "mean": 30.2,
+   "sd": 10.5,
+   "p10": 18.0,
+   "p50": 28.5,
+   "p90": 44.0,
+   "share_short_lt12": 0.008,
+   "share_long_gt40": 0.175,
+   "mean_abs_diff_consecutive": 11.6
+  },
+  "paragraph": {
+   "sentences_mean": 5.2,
+   "words_mean": 157.7,
+   "words_p10": 91,
+   "words_p90": 277
+  },
+  "per_1000_words": {
+   "we": 3.86,
+   "our": 3.58,
+   "i": 0.55,
+   "passive": 15.44,
+   "hedges": 10.75,
+   "intensifiers": 2.76,
+   "em_dash": 3.58,
+   "en_dash": 0.83,
+   "semicolon": 0.0,
+   "colon": 0.55,
+   "parenthesis": 19.02,
+   "quote_marks": 1.38,
+   "comma": 55.14,
+   "ie": 2.76,
+   "eg": 0.55,
+   "question": 0.0
+  },
+  "sentence_initial_connective_share": 0.233,
+  "windows": {
+   "window_words": 300,
+   "sentence_mean_p05": 25.3,
+   "sentence_mean_p95": 40.1,
+   "sentence_sd_p05": 6.0,
+   "sentence_sd_p95": 13.4
+  }
+ },
+ "methods": {
+  "words": 6524,
+  "sentence_length": {
+   "mean": 25.8,
+   "sd": 11.9,
+   "p10": 13.0,
+   "p50": 24.0,
+   "p90": 41.0,
+   "share_short_lt12": 0.067,
+   "share_long_gt40": 0.107,
+   "mean_abs_diff_consecutive": 11.4
+  },
+  "paragraph": {
+   "sentences_mean": 3.5,
+   "words_mean": 90.6,
+   "words_p10": 25,
+   "words_p90": 180
+  },
+  "per_1000_words": {
+   "we": 5.67,
+   "our": 3.22,
+   "i": 0.77,
+   "passive": 22.23,
+   "hedges": 4.29,
+   "intensifiers": 3.37,
+   "em_dash": 2.15,
+   "en_dash": 1.23,
+   "semicolon": 0.46,
+   "colon": 4.45,
+   "parenthesis": 34.33,
+   "quote_marks": 1.84,
+   "comma": 66.68,
+   "ie": 4.6,
+   "eg": 0.0,
+   "question": 0.0
+  },
+  "sentence_initial_connective_share": 0.126,
+  "windows": {
+   "window_words": 300,
+   "sentence_mean_p05": 20.0,
+   "sentence_mean_p95": 34.7,
+   "sentence_sd_p05": 6.5,
+   "sentence_sd_p95": 16.0
+  }
+ },
+ "results": {
+  "words": 14540,
+  "sentence_length": {
+   "mean": 28.1,
+   "sd": 10.8,
+   "p10": 16.0,
+   "p50": 27.0,
+   "p90": 41.3,
+   "share_short_lt12": 0.046,
+   "share_long_gt40": 0.116,
+   "mean_abs_diff_consecutive": 11.4
+  },
+  "paragraph": {
+   "sentences_mean": 4.4,
+   "words_mean": 122.2,
+   "words_p10": 42,
+   "words_p90": 224
+  },
+  "per_1000_words": {
+   "we": 4.75,
+   "our": 1.86,
+   "i": 0.0,
+   "passive": 11.55,
+   "hedges": 8.67,
+   "intensifiers": 5.43,
+   "em_dash": 1.72,
+   "en_dash": 0.69,
+   "semicolon": 1.1,
+   "colon": 1.79,
+   "parenthesis": 32.46,
+   "quote_marks": 1.79,
+   "comma": 59.28,
+   "ie": 2.27,
+   "eg": 0.62,
+   "question": 0.0
+  },
+  "sentence_initial_connective_share": 0.205,
+  "windows": {
+   "window_words": 300,
+   "sentence_mean_p05": 22.8,
+   "sentence_mean_p95": 34.1,
+   "sentence_sd_p05": 6.4,
+   "sentence_sd_p95": 14.8
+  }
+ },
+ "conclusion": {
+  "words": 5738,
+  "sentence_length": {
+   "mean": 30.0,
+   "sd": 11.0,
+   "p10": 17.0,
+   "p50": 30.0,
+   "p90": 45.0,
+   "share_short_lt12": 0.031,
+   "share_long_gt40": 0.178,
+   "mean_abs_diff_consecutive": 12.7
+  },
+  "paragraph": {
+   "sentences_mean": 5.5,
+   "words_mean": 163.9,
+   "words_p10": 68,
+   "words_p90": 329
+  },
+  "per_1000_words": {
+   "we": 6.27,
+   "our": 2.79,
+   "i": 0.87,
+   "passive": 9.41,
+   "hedges": 12.2,
+   "intensifiers": 4.18,
+   "em_dash": 1.57,
+   "en_dash": 0.52,
+   "semicolon": 0.0,
+   "colon": 0.87,
+   "parenthesis": 18.3,
+   "quote_marks": 1.74,
+   "comma": 66.4,
+   "ie": 2.44,
+   "eg": 1.05,
+   "question": 0.0
+  },
+  "sentence_initial_connective_share": 0.257,
+  "windows": {
+   "window_words": 300,
+   "sentence_mean_p05": 25.1,
+   "sentence_mean_p95": 35.7,
+   "sentence_sd_p05": 6.5,
+   "sentence_sd_p95": 13.9
+  }
+ },
+ "abstract": {
+  "words": 1427,
+  "sentence_length": {
+   "mean": 29.1,
+   "sd": 10.4,
+   "p10": 17.0,
+   "p50": 27.0,
+   "p90": 41.0,
+   "share_short_lt12": 0.041,
+   "share_long_gt40": 0.143,
+   "mean_abs_diff_consecutive": 12.5
+  },
+  "paragraph": {
+   "sentences_mean": 5.4,
+   "words_mean": 158.6,
+   "words_p10": 19,
+   "words_p90": 226
+  },
+  "per_1000_words": {
+   "we": 13.31,
+   "our": 6.31,
+   "i": 0.0,
+   "passive": 7.01,
+   "hedges": 10.51,
+   "intensifiers": 5.61,
+   "em_dash": 0.7,
+   "en_dash": 0.0,
+   "semicolon": 0.0,
+   "colon": 1.4,
+   "parenthesis": 13.31,
+   "quote_marks": 2.1,
+   "comma": 60.27,
+   "ie": 1.4,
+   "eg": 0.0,
+   "question": 0.0
+  },
+  "sentence_initial_connective_share": 0.224,
+  "windows": {
+   "window_words": 300,
+   "sentence_mean_p05": 26.2,
+   "sentence_mean_p95": 34.0,
+   "sentence_sd_p05": 5.6,
+   "sentence_sd_p95": 11.7
+  }
+ },
+ "aims": {
+  "words": 951,
+  "sentence_length": {
+   "mean": 32.8,
+   "sd": 11.5,
+   "p10": 19.8,
+   "p50": 32.0,
+   "p90": 49.2,
+   "share_short_lt12": 0.0,
+   "share_long_gt40": 0.241,
+   "mean_abs_diff_consecutive": 12.9
+  },
+  "paragraph": {
+   "sentences_mean": 5.8,
+   "words_mean": 190.2,
+   "words_p10": 149,
+   "words_p90": 233
+  },
+  "per_1000_words": {
+   "we": 8.41,
+   "our": 1.05,
+   "i": 0.0,
+   "passive": 12.62,
+   "hedges": 13.67,
+   "intensifiers": 2.1,
+   "em_dash": 7.36,
+   "en_dash": 0.0,
+   "semicolon": 0.0,
+   "colon": 3.15,
+   "parenthesis": 21.03,
+   "quote_marks": 3.15,
+   "comma": 63.09,
+   "ie": 1.05,
+   "eg": 0.0,
+   "question": 0.0
+  },
+  "sentence_initial_connective_share": 0.31,
+  "windows": {
+   "window_words": 300,
+   "sentence_mean_p05": 30.8,
+   "sentence_mean_p95": 38.4,
+   "sentence_sd_p05": 7.5,
+   "sentence_sd_p95": 14.5
+  }
+ },
+ "appendix": {
+  "words": 5531,
+  "sentence_length": {
+   "mean": 23.3,
+   "sd": 11.2,
+   "p10": 11.0,
+   "p50": 22.0,
+   "p90": 37.4,
+   "share_short_lt12": 0.118,
+   "share_long_gt40": 0.051,
+   "mean_abs_diff_consecutive": 10.6
+  },
+  "paragraph": {
+   "sentences_mean": 2.7,
+   "words_mean": 63.6,
+   "words_p10": 19,
+   "words_p90": 124
+  },
+  "per_1000_words": {
+   "we": 9.58,
+   "our": 2.35,
+   "i": 0.36,
+   "passive": 26.76,
+   "hedges": 10.85,
+   "intensifiers": 0.54,
+   "em_dash": 0.54,
+   "en_dash": 0.0,
+   "semicolon": 1.27,
+   "colon": 3.07,
+   "parenthesis": 17.9,
+   "quote_marks": 0.36,
+   "comma": 42.85,
+   "ie": 1.27,
+   "eg": 0.36,
+   "question": 0.0
+  },
+  "sentence_initial_connective_share": 0.101,
+  "windows": {
+   "window_words": 300,
+   "sentence_mean_p05": 18.6,
+   "sentence_mean_p95": 31.4,
+   "sentence_sd_p05": 6.2,
+   "sentence_sd_p95": 24.3
+  }
+ },
+ "caption": {
+  "words": 6622,
+  "sentence_length": {
+   "mean": 19.9,
+   "sd": 11.8,
+   "p10": 6.0,
+   "p50": 19.0,
+   "p90": 35.0,
+   "share_short_lt12": 0.294,
+   "share_long_gt40": 0.051,
+   "mean_abs_diff_consecutive": 12.7
+  },
+  "paragraph": {
+   "sentences_mean": 5.9,
+   "words_mean": 118.2,
+   "words_p10": 54,
+   "words_p90": 201
+  },
+  "per_1000_words": {
+   "we": 0.15,
+   "our": 0.15,
+   "i": 0.45,
+   "passive": 14.65,
+   "hedges": 1.81,
+   "intensifiers": 1.66,
+   "em_dash": 1.36,
+   "en_dash": 0.0,
+   "semicolon": 0.3,
+   "colon": 3.78,
+   "parenthesis": 60.86,
+   "quote_marks": 3.02,
+   "comma": 48.32,
+   "ie": 2.27,
+   "eg": 0.3,
+   "question": 0.0
+  },
+  "sentence_initial_connective_share": 0.066,
+  "windows": {
+   "window_words": 300,
+   "sentence_mean_p05": 16.1,
+   "sentence_mean_p95": 25.3,
+   "sentence_sd_p05": 8.1,
+   "sentence_sd_p95": 17.8
+  }
+ },
+ "chapter_intro": {
+  "words": 304,
+  "sentence_length": {
+   "mean": 30.4,
+   "sd": 8.0,
+   "p10": 19.7,
+   "p50": 32.0,
+   "p90": 39.1,
+   "share_short_lt12": 0.0,
+   "share_long_gt40": 0.0,
+   "mean_abs_diff_consecutive": 12.3
+  },
+  "paragraph": {
+   "sentences_mean": 2.5,
+   "words_mean": 76,
+   "words_p10": 66,
+   "words_p90": 89
+  },
+  "per_1000_words": {
+   "we": 19.74,
+   "our": 6.58,
+   "i": 0.0,
+   "passive": 6.58,
+   "hedges": 3.29,
+   "intensifiers": 0.0,
+   "em_dash": 0.0,
+   "en_dash": 0.0,
+   "semicolon": 0.0,
+   "colon": 0.0,
+   "parenthesis": 32.89,
+   "quote_marks": 0.0,
+   "comma": 46.05,
+   "ie": 0.0,
+   "eg": 0.0,
+   "question": 0.0
+  },
+  "sentence_initial_connective_share": 0.2,
+  "windows": {}
+ },
+ "grant": {
+  "words": 6506,
+  "sentence_length": {
+   "mean": 29.5,
+   "sd": 12.6,
+   "p10": 16.0,
+   "p50": 27.0,
+   "p90": 46.0,
+   "share_short_lt12": 0.059,
+   "share_long_gt40": 0.177,
+   "mean_abs_diff_consecutive": 13.1
+  },
+  "paragraph": {
+   "sentences_mean": 4.2,
+   "words_mean": 122.8,
+   "words_p10": 23,
+   "words_p90": 291
+  },
+  "per_1000_words": {
+   "we": 8.61,
+   "our": 1.69,
+   "i": 1.08,
+   "passive": 10.14,
+   "hedges": 8.76,
+   "intensifiers": 3.23,
+   "em_dash": 2.61,
+   "en_dash": 1.23,
+   "semicolon": 2.0,
+   "colon": 5.53,
+   "parenthesis": 16.91,
+   "quote_marks": 1.23,
+   "comma": 57.64,
+   "ie": 3.07,
+   "eg": 5.38,
+   "question": 0.77
+  },
+  "sentence_initial_connective_share": 0.164,
+  "windows": {
+   "window_words": 300,
+   "sentence_mean_p05": 23.4,
+   "sentence_mean_p95": 36.3,
+   "sentence_sd_p05": 7.1,
+   "sentence_sd_p95": 18.1
+  }
+ }
+}

@@ -1,0 +1,7 @@
+{"file": "chapters/abstract/abstract.tex", "line": 19, "category": "hyphenation", "before": "with near atomistic precision", "after": "with near-atomistic precision", "why": "compound modifier before noun"}
+{"file": "chapters/abstract/abstract.tex", "line": 21, "category": "hyphenation", "before": "concepts and state-of-the-art of the nanopore", "after": "concepts and state of the art of the nanopore", "why": "noun use takes no hyphens"}
+{"file": "chapters/abstract/abstract.tex", "line": 28, "category": "word-choice", "before": "\\item Mapping the transport", "after": "\\item Map the transport", "why": "parallel imperative with other objectives"}
+{"file": "chapters/abstract/abstract.tex", "line": 35, "category": "hyphenation", "before": "a single, charge reversal mutations", "after": "a single, charge-reversal mutations", "why": "compound modifier before noun"}
+{"file": "chapters/abstract/abstract.tex", "line": 41, "category": "word-order", "before": "translocation of DNA by either significantly reducing", "after": "translocation of DNA either by significantly reducing", "why": "either must precede the parallel 'by' phrases"}
+{"file": "chapters/abstract/abstract.tex", "line": 44, "category": "agreement", "before": "equilibrium electrostatics, it also revealed", "after": "equilibrium electrostatics, they also revealed", "why": "subject is 'the simulations' (plural)"}
+{"file": "chapters/abstract/abstract.tex", "line": 74, "category": "idiom", "before": "pave the road toward", "after": "pave the way toward", "why": "idiom is 'pave the way'"}
